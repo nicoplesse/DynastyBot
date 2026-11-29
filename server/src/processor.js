@@ -724,7 +724,11 @@ export async function buildProcessedData({ rawDir = defaultRawDir, processedDir 
   else await rm(join(outputRoot, 'ecosystems.json'), { force: true });
   await writeFile(join(outputRoot, 'analogs.json'), JSON.stringify(analogIndex, null, 2) + '\n');
   await writeFile(join(outputRoot, 'analogs-group.json'), JSON.stringify(groupAnalogIndex, null, 2) + '\n');
-  await writeFile(join(outputRoot, 'clamps.json'), JSON.stringify(buildClampIndex(profiles, clampDoc), null, 2) + '\n');
+  const clampIndex = buildClampIndex(profiles, clampDoc);
+  await writeFile(join(outputRoot, 'clamps.json'), JSON.stringify(clampIndex, null, 2) + '\n');
+  // The offline clamp table (standalone/clamp-table.html) loads this as a plain script, since a
+  // page opened from disk can't fetch JSON; so it is current after every processing run.
+  await writeFile(join(outputRoot, 'clamps.js'), `window.__CLAMPS__ = ${JSON.stringify(clampIndex)};\n`);
   // Compact: the web holds one small verdict per hunter, target and group setup.
   const foodWeb = buildFoodWeb(profiles, foodWebDoc, ecosystemIndex);
   if (foodWeb) await writeFile(join(outputRoot, 'foodweb.json'), JSON.stringify(foodWeb) + '\n');
