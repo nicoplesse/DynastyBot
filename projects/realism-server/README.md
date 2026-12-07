@@ -99,7 +99,7 @@ Erste Zuordnung, Seiten folgen.
 
 | Kreatur | Wasser-Ökosysteme | Rolle | Lebt wie |
 |---|---|---|---|
-| Tylosaurus | Küste, Ozean | Apex-Jäger im Meer | Weißer Hai |
+| Tylosaurus | Küste, Ozean | Apex-Jäger im Meer | Seeleopard und Weißer Hai |
 | Kaiwhekea | Küste, Ozean | Jäger | Seelöwe |
 | Eurhinosaurus | Küste | Futterquelle der Tropen | offen, Vorschlag: Spinnerdelfin |
 | Leedsichthys | Ozean | Filtrierer | Walhai |
