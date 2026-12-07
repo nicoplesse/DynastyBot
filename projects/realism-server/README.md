@@ -47,6 +47,10 @@ Jedes Gebiet gehört ganz zu einem Wasser-Ökosystem. Die Oasen der Wüste gehö
 
 Wer frisst am liebsten wen, geschätzt aus Größe (CW), Jagdweise und Angebot, mit den Lücken im Wald, in der Savanne und in den Tropen: [nahrungskette.md](nahrungskette.md)
 
+## Server-Stats
+
+Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachstumsstufe, Admin-Befehle), was es nicht gibt (Temperatur, Werte pro Gebiet, Treffer-Ort) und wie daraus Kreaturen und Jahreszeiten werden: [server-stats.md](server-stats.md)
+
 ## Kreaturen
 
 | Kreatur | Ökosysteme | Rolle | Lebt wie |
