@@ -19,6 +19,10 @@ Ideen und Vorlagen für einen eigenen Path-of-Titans-Realism-Server.
 
 Zuordnung in [karte/zonen-land.json](karte/zonen-land.json), neu bauen mit `python projects/realism-server/karte/build_map.py`.
 
+![Wasser-Ökosysteme auf Riparia](karte/oekosysteme-wasser.png)
+
+Zuordnung in [karte/zonen-wasser.json](karte/zonen-wasser.json), neu bauen mit `python projects/realism-server/karte/build_water_map.py`.
+
 ## Ökosysteme
 
 | Ökosystem | Apex-Jäger | Apex-Pflanzenfresser |
@@ -30,7 +34,14 @@ Zuordnung in [karte/zonen-land.json](karte/zonen-land.json), neu bauen mit `pyth
 | [Wüste](oekosysteme/wueste.md) | Daspletosaurus | Albertaceratops |
 | [Delta](oekosysteme/delta.md) | Torvosaurus (Vorschlag) | Amargasaurus |
 
-Wasser-Ökosysteme (eigene Karte, noch offen): Ozean, Küste, Brackwasser, Süßwasser.
+| Wasser-Ökosystem | Gebiete | Wasserfläche |
+|---|---|---|
+| Ozean | Kelp Vale, Abyssal Depths, Stonebed Shoal | 34 % |
+| Küste | Coastal Bluffs, Volcano Islands, Twisted Forest ohne den Westen, Palm Islands ohne den Süden | 26 % |
+| Brackwasser | Coastland Swamp, Mudflats, Stillwater Bog, Big Tree Overlook, Cedrus Forest, Tallbrush Coasts, Cliff Edge Falls, dazu der Westen von Twisted Forest und der Süden von Palm Islands | 30 % |
+| Süßwasser | alle übrigen Gewässer an Land: Redwoods, Hollow Hills, Wollemi Forest, Wind Tunnels, Crag Bluffs, East Passage, Black Fern Hills | 10 % |
+
+Die Oasen der Wüste gehören zu keinem Wasser-Ökosystem. Bewohner und Seiten der Wasser-Ökosysteme folgen.
 
 ## Nahrungskette
 
