@@ -3,6 +3,7 @@
 **Ökosysteme:** <Kerngebiet und weitere Ökosysteme>
 **Rolle:** <Apex-Jäger, Jäger, Apex-Pflanzenfresser, Pflanzenfresser, Kleintier …>
 **Rivale:** <falls es einen gibt>
+**Beute:** <bei Jägern: am liebsten …, dazu …, siehe [Nahrungskette](../nahrungskette.md)>
 **Lebt wie:** <reales Tier>
 
 ## Werte: so soll er sich anfühlen

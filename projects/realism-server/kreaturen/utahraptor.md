@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Berge](../oekosysteme/berge.md) (Kerngebiet)
 **Rolle:** Jäger
-**Beute:** [Pachycephalosaurus](pachycephalosaurus.md)
+**Beute:** am liebsten [Pachycephalosaurus](pachycephalosaurus.md), dazu [Camptosaurus](camptosaurus.md) und [Struthiomimus](struthiomimus.md) auf dem Durchzug
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md)
 **Lebt wie:** ein Schneeleopard
 

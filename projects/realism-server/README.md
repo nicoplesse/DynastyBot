@@ -32,6 +32,10 @@ Zuordnung in [karte/zonen-land.json](karte/zonen-land.json), neu bauen mit `pyth
 
 Wasser-Ökosysteme (eigene Karte, noch offen): Ozean, Küste, Brackwasser, Süßwasser.
 
+## Nahrungskette
+
+Wer frisst am liebsten wen, geschätzt aus Größe (CW), Jagdweise und Angebot, mit den Lücken im Wald, in der Savanne und in den Tropen: [nahrungskette.md](nahrungskette.md)
+
 ## Kreaturen
 
 | Kreatur | Ökosysteme | Rolle | Lebt wie |
@@ -82,7 +86,8 @@ Noch nicht entschieden:
 - Deinocheirus: kommt zu den Semi-Aquaten, der Plan folgt
 - Pycnonemosaurus: vielleicht der Gepard der Savanne
 - Bewusst ausgelassen: Dilophosaurus
-- Pflanzenfresser noch ohne Platz: Styracosaurus, Pachyrhinosaurus, Tenontosaurus, Kentrosaurus, Yunnanosaurus
+- Pflanzenfresser noch ohne Platz: Yunnanosaurus
+- Vorgeschlagen für die Lücken in der [Nahrungskette](nahrungskette.md): Tenontosaurus und Kentrosaurus im Wald, Pachyrhinosaurus und Styracosaurus in der Savanne
 
 ## Vorlagen
 

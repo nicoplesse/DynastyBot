@@ -29,7 +29,7 @@ Das Land zwischen Nordküste und Kartenmitte: eine buschige Küste, ein steiler 
 | Apex-Jäger | [Giganotosaurus](../kreaturen/giganotosaurus.md) | |
 | Apex-Pflanzenfresser | [Argentinosaurus](../kreaturen/argentinosaurus.md), ab Subadult | zieht durch die Wüste, Kinderstube in den Tropen |
 | Weitere Jäger | [Ceratosaurus](../kreaturen/ceratosaurus.md) | |
-| Weitere Pflanzenfresser | [Apatosaurus](../kreaturen/apatosaurus.md), ab Subadult | zieht durch die Wüste, Kinderstube in den Tropen |
+| Weitere Pflanzenfresser | [Apatosaurus](../kreaturen/apatosaurus.md), ab Subadult; Vorschlag: Pachyrhinosaurus und Styracosaurus, Beute für das ganze Jahr ([Nahrungskette](../nahrungskette.md)) | Apatosaurus zieht durch die Wüste, Kinderstube in den Tropen |
 | Kleintiere & Aasfresser | offen | |
 | Zu Hause in der Regenzeit | [Parasaurolophus](../kreaturen/parasaurolophus.md) | Delta |
 | Durchzug | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Iguanodon](../kreaturen/iguanodon.md), [Camptosaurus](../kreaturen/camptosaurus.md), [Struthiomimus](../kreaturen/struthiomimus.md) | alle außer Wüste |

@@ -3,6 +3,7 @@
 **Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
 **Rolle:** Apex-Jäger
 **Rivale:** [Albertaceratops](albertaceratops.md)
+**Beute:** am liebsten [Albertaceratops](albertaceratops.md), am besten zu zweit. Allein [Citipati](citipati.md) und junge Albertaceratops
 **Lebt wie:** ein Wüstenlöwe der Namib
 
 Der König der Wüste, aber ein kleiner König: kräftig gebaut, mit wuchtigem Schädel, kein Riese und kein Sprinter. Er beherrscht die Wüste, weil kein größerer Jäger ihre Hitze aushält.

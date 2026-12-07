@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
 **Rolle:** kleiner Jäger
-**Beute:** Kleintiere (offen), auf dem Durchzug der [Camptosaurus](camptosaurus.md)
+**Beute:** am liebsten [Camptosaurus](camptosaurus.md) auf dem Durchzug, dazu Jungtiere und Nestlinge. Kleintiere fehlen im Wald noch
 **Gefahr:** [Achillobator](achillobator.md), [Tyrannosaurus](tyrannosaurus.md), von oben der [Hatzegopteryx](hatzegopteryx.md)
 **Lebt wie:** eine Katze, mit dem Revierverhalten freilebender Hauskatzen
 

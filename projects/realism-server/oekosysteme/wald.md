@@ -27,7 +27,7 @@ Zwei große Wälder im Westen und Osten, verbunden durch die bewaldeten Hollow H
 | Apex-Jäger | [Tyrannosaurus](../kreaturen/tyrannosaurus.md) | Berge |
 | Apex-Pflanzenfresser | [Eotriceratops](../kreaturen/eotriceratops.md) | |
 | Weitere Jäger | [Achillobator](../kreaturen/achillobator.md), [Latenivenatrix](../kreaturen/latenivenatrix.md), [Yutyrannus](../kreaturen/yutyrannus.md) im Rudel | |
-| Weitere Pflanzenfresser | [Anodontosaurus](../kreaturen/anodontosaurus.md), hält in der Kältezeit Winterschlaf in Höhlen | Berge |
+| Weitere Pflanzenfresser | [Anodontosaurus](../kreaturen/anodontosaurus.md), hält in der Kältezeit Winterschlaf in Höhlen; Vorschlag: Tenontosaurus und Kentrosaurus, Beute in Achillobator-Größe ([Nahrungskette](../nahrungskette.md)) | Berge (Anodontosaurus) |
 | Kleintiere & Aasfresser | offen | |
 | Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, der Beute packt | Berge |
 | Zu Hause in der Regenzeit | [Iguanodon](../kreaturen/iguanodon.md) | Berge |

@@ -2,6 +2,7 @@
 
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Kerngebiet)
 **Rolle:** Allesfresser und Aasfresser
+**Nahrung:** am liebsten Aas, Pilze und Eier und Nestlinge aus den Nestern von [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md)
 **Gefahr:** die Rudel des [Torvosaurus](torvosaurus.md) (Vorschlag)
 **Lebt wie:** ein Wildschwein (Vorschlag)
 
