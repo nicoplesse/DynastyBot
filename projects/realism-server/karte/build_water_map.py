@@ -8,9 +8,8 @@ zonen-land.json. Schreibt:
   oekosysteme-wasser.html  eigenständige Seite: Karte mit Vektor-Zonen und Legende
   oekosysteme-wasser.png   Bild davon (2x), gerendert mit Chrome headless
 
-Jede Wasserfläche bekommt die Zone des POI, in dem sie liegt. Schnitte teilen einen POI
-entlang einer Linie (waagerecht: nord/süd, senkrecht: west/ost). Wasser außerhalb aller
-POI-Umrisse bekommt die nächstgelegene Zone.
+Jeder POI gehört ganz zu einem Wasser-Ökosystem: Eine Wasserfläche bekommt die Zone des POI,
+in dem sie liegt, Wasser außerhalb aller POI-Umrisse die nächstgelegene Zone.
 
 Aufruf:  python projects/realism-server/karte/build_water_map.py
 Braucht: numpy, opencv-python, pillow und Google Chrome.
@@ -24,12 +23,14 @@ from html import escape
 
 import cv2
 import numpy as np
+from PIL import Image
 
 from build_map import (CHROME, HERE, ROOT, H, S, W, base_image_uri, fill, lighten, shown,
                        smooth_partition, to_path, water_raster, zone_raster)
 
 OUT_HTML = HERE / 'oekosysteme-wasser.html'
 OUT_PNG = HERE / 'oekosysteme-wasser.png'
+DEPTHS = (4, 9, 16, 26, 40)   # Abstand zum Ufer in Kartenpixeln: ab hier wird das Wasser jeweils dunkler
 
 
 def load():
@@ -39,45 +40,36 @@ def load():
     return cfg, land, {r['id']: r for r in data['regions']}
 
 
-def cut_mask(cut, side):
-    """Eine Seite einer Schnittlinie (Original-Pixel). Die Linie wird bis zum Kartenrand verlängert."""
-    pts = [(round(x * S), round(y * S)) for x, y in cut['linie']]
-    if cut['richtung'] == 'senkrecht':          # von oben nach unten, Seiten west/ost
-        west = [(0, 0), (pts[0][0], 0)] + pts + [(pts[-1][0], H * S), (0, H * S)]
-        poly, first = west, side == 'west'
-    else:                                       # von links nach rechts, Seiten nord/süd
-        north = [(0, 0), (W * S, 0), (W * S, pts[-1][1])] + pts[::-1] + [(0, pts[0][1])]
-        poly, first = north, side == 'nord'
-    m = np.zeros((H * S, W * S), np.uint8)
-    cv2.fillPoly(m, [np.array(poly, np.int32)], 1)
-    return m if first else 1 - m
+def water_mask():
+    """Wasser der Karte, ohne die schwarzen POI-Grenzlinien, die die Grundkarte quer durchs Wasser zieht."""
+    water, _ = water_raster()
+    rgb = np.asarray(Image.open(ROOT / 'data/map/layers/base-clean.png').convert('RGB'))
+    dark = cv2.resize((rgb.max(-1) < 40).astype(np.uint8), (W * S, H * S), interpolation=cv2.INTER_NEAREST)
+    dark = cv2.dilate(dark, np.ones((3, 3), np.uint8)).astype(bool)
+    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5 * S + 1, 5 * S + 1))
+    closed = cv2.morphologyEx(water.astype(np.uint8), cv2.MORPH_CLOSE, k).astype(bool)
+    return water | (closed & dark)
 
 
-def water_zones(cfg, regions, water):
-    """Zonen-Raster der Wasserfläche: 1..n Ökosysteme, n+1 ausgenommen (Oasen), 0 kein Wasser."""
-    zones = cfg['zonen'] + [cfg['ausgenommen']]
+def zone_partition(zones, regions):
+    """Ganze Karte in Zonen geteilt: POI-Umrisse, Lücken und Ränder bekommen die nächste Zone."""
     lab = np.zeros((H * S, W * S), np.uint8)
     for i, zone in enumerate(zones, 1):
         for part in zone['teile']:
-            m = fill(regions[part['poi']]['shape']['points'])
-            if 'schnitt' in part:
-                m &= cut_mask(cfg['schnitte'][part['schnitt']], part['seite'])
-            lab[(m == 1) & (lab == 0)] = i
-    # Wasser außerhalb aller Umrisse (Ufer, Lücken an den Grenzlinien): die nächste Zone.
+            lab[(fill(regions[part['poi']]['shape']['points']) == 1) & (lab == 0)] = i
     dist = np.stack([cv2.distanceTransform((lab != i).astype(np.uint8), cv2.DIST_L2, 5)
                      for i in range(1, len(zones) + 1)])
     lab = np.where(lab == 0, (dist.argmin(0) + 1).astype(np.uint8), lab)
-    part = smooth_partition(lab, len(zones), 1.0 * S)
-    part[~water] = 0
-    return part
+    return smooth_partition(lab, len(zones), 1.0 * S)
 
 
 def build():
     cfg, land_cfg, regions = load()
     zones = cfg['zonen']
     excl = cfg['ausgenommen']
-    water, _ = water_raster()
-    part = water_zones(cfg, regions, water)
+    allz = zones + [excl]
+    water = water_mask()
+    part = zone_partition(allz, regions)
 
     land_lab, sea = zone_raster(land_cfg, regions)
     land_part = smooth_partition(land_lab, len(land_cfg['zonen']), 1.4 * S)
@@ -85,86 +77,110 @@ def build():
                           cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (4 * S + 1, 4 * S + 1)))
     playable = cv2.GaussianBlur(playable.astype(np.float32), (0, 0), 2 * S) > 0.5
 
-    counts = {i: int((part == i).sum()) for i in range(1, len(zones) + 2)}
+    counts = {i: int(((part == i) & water).sum()) for i in range(1, len(allz) + 1)}
     total = sum(counts[i] for i in range(1, len(zones) + 1))
 
-    fills, strokes, labels, legend = [], [], [], []
-    for i, z in enumerate(zones + [excl], 1):
-        d = to_path(part == i, eps=0.7, min_area=S * S)
-        color = z['farbe']
-        is_excl = z is excl
-        fills.append(f'<path d="{d}" fill="{color}" fill-opacity="{".9" if is_excl else ".86"}" '
-                     f'fill-rule="evenodd"/>')
-        strokes.append(f'<path d="{d}" fill="none" stroke="{lighten(color, .3)}" stroke-width=".7" '
-                       f'stroke-opacity="{".5" if is_excl else ".9"}" stroke-linejoin="round"/>')
+    # Zonen als ganze Flächen: weich überblendet und erst durch die Wassermaske zugeschnitten.
+    water_d = to_path(water, eps=0.6, min_area=S * S)
+    zone_fills, labels, legend = [], [], []
+    for i, z in enumerate(allz, 1):
+        zone_fills.append(f'<path d="{to_path(part == i, eps=1.0)}" fill="{z["farbe"]}"/>')
         if 'label' in z:
             labels.append(f'<text class="zl" x="{z["label"]["x"]}" y="{z["label"]["y"]}" '
-                          f'fill="{lighten(color, .45)}">{escape(z["name"].upper())}</text>')
-        pois = [p.get('anzeige') or regions[p['poi']]['name'] for p in z['teile']]
-        share = '' if is_excl else f'<span class="share">{round(100 * counts[i] / total)} % Wasserfläche</span>'
+                          f'fill="{lighten(z["farbe"], .55)}">{escape(z["name"].upper())}</text>')
+        pois = [regions[p['poi']]['name'] for p in z['teile']]
+        is_excl = z is excl
+        share = '' if is_excl else f'<span class="share">{round(100 * counts[i] / total)} %</span>'
         legend.append(
-            f'<section class="zone{" excl" if is_excl else ""}"><span class="sw" style="background:{color}"></span>'
-            f'<h2>{escape(z["name"])}{share}</h2>'
-            f'<p class="pois">{escape(" · ".join(pois))}</p>'
-            + (f'<p class="marks">{escape(z["text"])}</p>' if z.get('text') else '')
-            + '</section>')
+            f'<section class="zone{" excl" if is_excl else ""}" style="--c:{z["farbe"]}">'
+            f'<span class="sw"></span><h2>{escape(z["name"])}{share}</h2>'
+            f'<p class="desc">{escape(z["text"])}</p>'
+            f'<p class="pois">{escape(" · ".join(pois))}</p></section>')
+
+    # Tiefe: je weiter vom Ufer, desto dunkler; dazu feine Tiefenlinien.
+    dist = cv2.distanceTransform(water.astype(np.uint8), cv2.DIST_L2, 5)
+    shade, contours = [], []
+    for k, t in enumerate(DEPTHS):
+        d = to_path(dist > t * S, eps=1.0, min_area=(3 * S) ** 2)
+        if not d:
+            continue
+        shade.append(f'<path d="{d}" fill="#04102a" fill-opacity=".16"/>')
+        if k in (1, 3):
+            contours.append(f'<path d="{d}" fill="none" stroke="#dff4ff" stroke-width=".5" stroke-opacity=".16"/>')
 
     # Blasse Landgrenzen und Landnamen zur Orientierung.
     land_lines, land_labels = [], []
     for i, z in enumerate(land_cfg['zonen'], 1):
         land_lines.append(f'<path d="{to_path(land_part == i, eps=1.0)}" fill="none" stroke="#e9edf2" '
-                          f'stroke-width=".8" stroke-opacity=".28" stroke-dasharray="3 3"/>')
+                          f'stroke-width=".8" stroke-opacity=".22" stroke-dasharray="2 3"/>')
         land_labels.append(f'<text class="ll" x="{z["label"]["x"]}" y="{z["label"]["y"]}">'
                            f'{escape(z["name"].upper())}</text>')
 
     play_d = to_path(playable, eps=1.0)
+    ocean = zones[0]['farbe']
     svg = f'''<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}" xmlns="http://www.w3.org/2000/svg">
 <defs>
-  <filter id="tone"><feColorMatrix type="saturate" values=".45"/>
-    <feComponentTransfer><feFuncR type="linear" slope=".72"/><feFuncG type="linear" slope=".72"/><feFuncB type="linear" slope=".72"/></feComponentTransfer></filter>
+  <filter id="tone"><feColorMatrix type="saturate" values=".35"/>
+    <feComponentTransfer><feFuncR type="linear" slope=".62"/><feFuncG type="linear" slope=".64"/><feFuncB type="linear" slope=".7"/></feComponentTransfer></filter>
+  <filter id="soft" x="-2%" y="-2%" width="104%" height="104%"><feGaussianBlur stdDeviation="2.4"/></filter>
+  <filter id="deep" x="-2%" y="-2%" width="104%" height="104%"><feGaussianBlur stdDeviation="3.2"/></filter>
+  <filter id="glow" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <mask id="water" maskUnits="userSpaceOnUse" x="0" y="0" width="{W}" height="{H}">
+    <path d="{water_d}" fill="#fff" fill-rule="evenodd"/></mask>
+  <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+    <stop offset="60%" stop-color="#0e1116" stop-opacity="0"/><stop offset="100%" stop-color="#0e1116" stop-opacity=".55"/></radialGradient>
 </defs>
 <image href="{base_image_uri()}" width="{W}" height="{H}" filter="url(#tone)"/>
-<rect width="{W}" height="{H}" fill="#0e1116" fill-opacity=".28"/>
-<path d="M0 0H{W}V{H}H0Z{play_d}" fill="#0e1116" fill-opacity=".8" fill-rule="evenodd"/>
+<path d="M0 0H{W}V{H}H0Z{play_d}" fill="#0e1116" fill-opacity=".82" fill-rule="evenodd"/>
 <g>{''.join(land_lines)}</g>
-<g>{''.join(fills)}{''.join(strokes)}</g>
+<path d="{water_d}" fill="none" stroke="#9fe7ff" stroke-width="3" stroke-opacity=".18" filter="url(#glow)"/>
+<g mask="url(#water)">
+  <rect width="{W}" height="{H}" fill="{ocean}"/>
+  <g filter="url(#soft)">{''.join(zone_fills)}</g>
+  <g filter="url(#deep)">{''.join(shade)}</g>
+  <g>{''.join(contours)}</g>
+</g>
+<path d="{water_d}" fill="none" stroke="#eefaff" stroke-width=".55" stroke-opacity=".55" stroke-linejoin="round"/>
+<rect width="{W}" height="{H}" fill="url(#vignette)"/>
 <g>{''.join(land_labels)}</g>
 <g>{''.join(labels)}</g>
 <text class="compass" x="{W - 26}" y="{H - 24}" text-anchor="end">N ↑</text>
 </svg>'''
 
-    cuts = ' '.join(c['notiz'] for c in cfg['schnitte'].values())
     html = f'''<!doctype html>
 <html lang="de"><head><meta charset="utf-8">
 <title>{escape(cfg["titel"])} · {escape(cfg["untertitel"])}</title>
 <style>
-:root {{ --bg:#0e1116; --panel:#151a21; --line:#262d38; --ink:#e9edf2; --mute:#98a2ae; }}
+:root {{ --bg:#0b0f15; --panel:#121821; --line:#222b37; --ink:#e9edf2; --mute:#8e99a6; }}
 * {{ box-sizing:border-box; margin:0; }}
 body {{ background:var(--bg); color:var(--ink); font:14px/1.45 "Segoe UI", system-ui, sans-serif; }}
-.sheet {{ display:grid; grid-template-columns:{W}px 372px; gap:30px; padding:30px; width:max-content; }}
+.sheet {{ display:grid; grid-template-columns:{W}px 372px; gap:30px; padding:30px; width:max-content;
+          background:radial-gradient(120% 90% at 30% 20%, #111a26 0%, var(--bg) 60%); }}
 .map {{ width:{W}px; height:{H}px; border-radius:16px; overflow:hidden;
-        box-shadow:0 0 0 1px var(--line), 0 24px 70px rgba(0,0,0,.55); }}
+        box-shadow:0 0 0 1px var(--line), 0 24px 70px rgba(0,0,0,.6); }}
 svg {{ display:block; }}
-.zl {{ font:600 21px Bahnschrift, "Segoe UI", sans-serif; letter-spacing:.24em; text-anchor:middle;
-       paint-order:stroke; stroke:#0b0e12; stroke-width:5px; stroke-opacity:.85; stroke-linejoin:round; }}
-.ll {{ font:600 13px Bahnschrift, "Segoe UI", sans-serif; letter-spacing:.3em; text-anchor:middle;
-       fill:#e9edf2; fill-opacity:.38; paint-order:stroke; stroke:#0b0e12; stroke-width:3px; stroke-opacity:.6; }}
+.zl {{ font:600 21px Bahnschrift, "Segoe UI", sans-serif; letter-spacing:.28em; text-anchor:middle;
+       paint-order:stroke; stroke:#071020; stroke-width:5px; stroke-opacity:.8; stroke-linejoin:round; }}
+.ll {{ font:600 12px Bahnschrift, "Segoe UI", sans-serif; letter-spacing:.34em; text-anchor:middle;
+       fill:#e9edf2; fill-opacity:.32; paint-order:stroke; stroke:#0b0e12; stroke-width:3px; stroke-opacity:.5; }}
 .compass {{ font:600 13px Bahnschrift, sans-serif; fill:#c9d1da; letter-spacing:.1em; opacity:.8; }}
-aside {{ display:flex; flex-direction:column; gap:9px; height:{H}px; }}
+aside {{ display:flex; flex-direction:column; gap:10px; height:{H}px; }}
 .kicker {{ font:600 11px/1 Bahnschrift, "Segoe UI", sans-serif; letter-spacing:.2em; text-transform:uppercase;
            color:var(--mute); }}
 h1 {{ font:600 29px/1.08 Bahnschrift, "Segoe UI", sans-serif; margin-top:8px; }}
-.sub {{ color:var(--mute); margin-bottom:4px; }}
-.zone {{ display:grid; grid-template-columns:14px 1fr; gap:2px 12px; padding:9px 13px;
-         background:var(--panel); border:1px solid var(--line); border-radius:11px; }}
-.zone.excl {{ opacity:.8; }}
-.sw {{ width:14px; height:14px; border-radius:4px; margin-top:3px; grid-row:span 3; }}
-.zone h2 {{ font:600 16px/1.25 Bahnschrift, "Segoe UI", sans-serif; display:flex; justify-content:space-between;
+.sub {{ color:var(--mute); margin-bottom:6px; }}
+.zone {{ position:relative; display:grid; grid-template-columns:14px 1fr; gap:3px 12px; padding:11px 14px 11px 13px;
+         background:linear-gradient(90deg, color-mix(in srgb, var(--c) 14%, var(--panel)) 0%, var(--panel) 55%);
+         border:1px solid var(--line); border-left:3px solid var(--c); border-radius:11px; }}
+.zone.excl {{ opacity:.75; }}
+.sw {{ width:14px; height:14px; border-radius:50%; margin-top:3px; grid-row:span 3; background:var(--c);
+       box-shadow:0 0 0 3px color-mix(in srgb, var(--c) 25%, transparent), 0 0 12px color-mix(in srgb, var(--c) 60%, transparent); }}
+.zone h2 {{ font:600 17px/1.2 Bahnschrift, "Segoe UI", sans-serif; display:flex; justify-content:space-between;
             align-items:baseline; gap:8px; }}
-.share {{ font:400 12px "Segoe UI", sans-serif; color:var(--mute); white-space:nowrap; }}
-.pois {{ font-size:13px; line-height:1.38; }}
-.marks {{ font-size:11.5px; line-height:1.38; color:var(--mute); }}
-.note {{ margin-top:auto; font-size:11.5px; line-height:1.4; color:var(--mute); border-top:1px solid var(--line); padding-top:12px; }}
+.share {{ font:600 15px Bahnschrift, "Segoe UI", sans-serif; color:color-mix(in srgb, var(--c) 70%, white); }}
+.desc {{ font-size:12.5px; line-height:1.38; color:#c8d0d9; }}
+.pois {{ font-size:11.5px; line-height:1.4; color:var(--mute); }}
+.note {{ margin-top:auto; font-size:11.5px; line-height:1.45; color:var(--mute); border-top:1px solid var(--line); padding-top:12px; }}
 </style></head>
 <body><div class="sheet">
 <div class="map">{svg}</div>
@@ -173,7 +189,7 @@ h1 {{ font:600 29px/1.08 Bahnschrift, "Segoe UI", sans-serif; margin-top:8px; }}
   <h1>{escape(cfg["titel"])}</h1>
   <p class="sub">{escape(cfg["untertitel"])} · Stand {escape(cfg["stand"])}</p></div>
   {''.join(legend)}
-  <p class="note">{escape(cuts)}<br>
+  <p class="note">Jedes Gebiet gehört ganz zu einem Wasser-Ökosystem. Dunklere Töne = tieferes, offenes Wasser.<br>
   Grenzen = nachgezeichnete POI-Umrisse · gestrichelt die Land-Ökosysteme · Prozent = Anteil an der Wasserfläche ohne die Oasen.</p>
 </aside>
 </div></body></html>'''
@@ -181,7 +197,6 @@ h1 {{ font:600 29px/1.08 Bahnschrift, "Segoe UI", sans-serif; margin-top:8px; }}
     print(f'Wrote {shown(OUT_HTML)} ({len(html) // 1024} KB)')
     for i, z in enumerate(zones, 1):
         print(f"  {z['name']:<12} {round(100 * counts[i] / total):>3} %")
-    print(f"  {excl['name']}: {counts[len(zones) + 1] // (S * S)} px")
 
 
 def render():

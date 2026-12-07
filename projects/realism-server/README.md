@@ -37,11 +37,11 @@ Zuordnung in [karte/zonen-wasser.json](karte/zonen-wasser.json), neu bauen mit `
 | Wasser-Ökosystem | Gebiete | Wasserfläche |
 |---|---|---|
 | Ozean | Kelp Vale, Abyssal Depths, Stonebed Shoal | 34 % |
-| Küste | Coastal Bluffs, Volcano Islands, Twisted Forest ohne den Westen, Palm Islands ohne den Süden | 26 % |
-| Brackwasser | Coastland Swamp, Mudflats, Stillwater Bog, Big Tree Overlook, Cedrus Forest, Tallbrush Coasts, Cliff Edge Falls, dazu der Westen von Twisted Forest und der Süden von Palm Islands | 30 % |
+| Küste | Coastal Bluffs, Volcano Islands, Twisted Forest, Palm Islands | 31 % |
+| Brackwasser | Coastland Swamp, Mudflats, Stillwater Bog, Big Tree Overlook, Cedrus Forest, Tallbrush Coasts, Cliff Edge Falls | 25 % |
 | Süßwasser | alle übrigen Gewässer an Land: Redwoods, Hollow Hills, Wollemi Forest, Wind Tunnels, Crag Bluffs, East Passage, Black Fern Hills | 10 % |
 
-Die Oasen der Wüste gehören zu keinem Wasser-Ökosystem. Bewohner und Seiten der Wasser-Ökosysteme folgen.
+Jedes Gebiet gehört ganz zu einem Wasser-Ökosystem. Die Oasen der Wüste gehören zu keinem. Bewohner und Seiten der Wasser-Ökosysteme folgen.
 
 ## Nahrungskette
 

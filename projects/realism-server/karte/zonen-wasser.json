@@ -2,36 +2,38 @@
   "titel": "Wasser-Ökosysteme auf Riparia",
   "untertitel": "Ozean, Küste, Brackwasser, Süßwasser · erste Idee",
   "stand": "2026-12-07",
-  "quelle": "Vorgabe vom 2026-12-07, auf die nachgezeichneten POI-Umrisse (data/map/regions.json) und die Wasser-Ebene (data/map/layers/water.png) gelegt.",
+  "quelle": "Vorgabe vom 2026-12-07, auf die nachgezeichneten POI-Umrisse (data/map/regions.json) und die Wasser-Ebene (data/map/layers/water.png) gelegt. Jeder POI gehört ganz zu einem Wasser-Ökosystem.",
   "zonen": [
     {
       "id": "ozean",
       "name": "Ozean",
-      "farbe": "#3d74e6",
+      "farbe": "#2f66d8",
+      "text": "Offenes, tiefes Meer im Norden und Osten.",
       "teile": [
         { "poi": "kelp-vale" },
         { "poi": "abyssal-depths" },
-        { "poi": "stonebed-shoal" },
-        { "poi": "east-passage", "schnitt": "east-passage-kueste", "seite": "nord", "anzeige": "Meeresufer von East Passage" }
+        { "poi": "stonebed-shoal" }
       ],
       "label": { "x": 893, "y": 175 }
     },
     {
       "id": "kueste",
       "name": "Küste",
-      "farbe": "#2fd0d6",
+      "farbe": "#2ec4cc",
+      "text": "Salzwasser in den Kanälen zwischen den Inseln und im Überschwemmungswald.",
       "teile": [
         { "poi": "coastal-bluffs" },
         { "poi": "volcano-islands" },
-        { "poi": "twisted-forest", "schnitt": "twisted-links", "seite": "ost", "anzeige": "Twisted Forest ohne den Westen" },
-        { "poi": "palm-islands", "schnitt": "palm-unten", "seite": "nord", "anzeige": "Palm Islands ohne den Süden" }
+        { "poi": "twisted-forest" },
+        { "poi": "palm-islands" }
       ],
       "label": { "x": 702, "y": 118 }
     },
     {
       "id": "brack",
       "name": "Brackwasser",
-      "farbe": "#d8ac3c",
+      "farbe": "#cfa452",
+      "text": "Delta und Flussläufe, in denen sich Süß- und Salzwasser mischen.",
       "teile": [
         { "poi": "coastland-swamp" },
         { "poi": "mudflats" },
@@ -39,23 +41,22 @@
         { "poi": "big-tree-overlook" },
         { "poi": "cedrus-forest" },
         { "poi": "tallbrush-coasts" },
-        { "poi": "cliff-edge-falls" },
-        { "poi": "twisted-forest", "schnitt": "twisted-links", "seite": "west", "anzeige": "Westen von Twisted Forest" },
-        { "poi": "palm-islands", "schnitt": "palm-unten", "seite": "süd", "anzeige": "Süden von Palm Islands" }
+        { "poi": "cliff-edge-falls" }
       ],
       "label": { "x": 600, "y": 470 }
     },
     {
       "id": "suess",
       "name": "Süßwasser",
-      "farbe": "#6cdc72",
+      "farbe": "#5fd68b",
+      "text": "Flüsse, Bäche und Seen im Binnenland.",
       "teile": [
         { "poi": "redwoods" },
         { "poi": "hollow-hills" },
         { "poi": "wollemi-forest" },
         { "poi": "wind-tunnels" },
         { "poi": "crag-bluffs" },
-        { "poi": "east-passage", "schnitt": "east-passage-kueste", "seite": "süd", "anzeige": "East Passage" },
+        { "poi": "east-passage" },
         { "poi": "black-fern-hills" }
       ],
       "label": { "x": 312, "y": 702 }
@@ -69,23 +70,6 @@
       { "poi": "dry-fang-canyon" }
     ],
     "text": "Die Oasen der Wüste gehören zu keinem Wasser-Ökosystem."
-  },
-  "schnitte": {
-    "twisted-links": {
-      "richtung": "senkrecht",
-      "notiz": "Twisted Forest: Der Westen an Big Tree Overlook und Stillwater Bog wird Brackwasser, der Rest Küste.",
-      "linie": [[625, 200], [625, 420]]
-    },
-    "palm-unten": {
-      "richtung": "waagerecht",
-      "notiz": "Palm Islands: Der Süden um Castaway Isle wird Brackwasser, der Norden Küste.",
-      "linie": [[780, 252], [870, 258], [948, 268]]
-    },
-    "east-passage-kueste": {
-      "richtung": "waagerecht",
-      "notiz": "East Passage: Der Uferstreifen am Meer bei Rock Maze hängt am Ozean, der Rest ist Süßwasser.",
-      "linie": [[740, 440], [948, 440]]
-    }
   },
   "landzonen": "zonen-land.json",
   "meer": [
