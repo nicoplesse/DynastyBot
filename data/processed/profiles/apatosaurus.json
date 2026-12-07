@@ -10082,7 +10082,7 @@
   "matchups": {
     "schemaVersion": 3,
     "speedKnown": true,
-    "summary": "Played solo against their full legal groups, Apatosaurus has 1 high-priority matchup where fight maths, pursuit and profile intent align. None of those matchups offers a reliable speed-based disengage once contact is forced.",
+    "summary": "Played solo against their full legal groups, Apatosaurus has 2 high-priority matchups where fight maths, pursuit and profile intent align. None of those matchups offers a reliable speed-based disengage once contact is forced.",
     "threats": [
       {
         "id": "tyrannotitan",
@@ -10610,128 +10610,6 @@
         "confidence": "profile-specific"
       },
       {
-        "id": "therizinosaurus",
-        "name": "Therizinosaurus",
-        "family": "therizinosaurus",
-        "direction": "threat",
-        "band": "meaningful",
-        "kind": "territorial-rival",
-        "headline": "Therizinosaurus can create a credible fight",
-        "summary": "Therizinosaurus is linked by a specific profile rule. Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-        "score": 55,
-        "visible": true,
-        "intent": {
-          "allowed": true,
-          "explicit": true,
-          "reason": "The profile names a direct aggression or rivalry rule."
-        },
-        "chase": {
-          "mode": "land",
-          "verdict": "attacker-faster",
-          "attackerSpeed": 850,
-          "targetSpeed": 500,
-          "speedMarginPct": 70,
-          "attackerDurationSeconds": 68.966,
-          "targetDurationSeconds": 100,
-          "durationMarginPct": -31,
-          "label": "Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted."
-        },
-        "encounter": {
-          "level": "possible",
-          "sharedRegions": [
-            "steep-run",
-            "redwoods"
-          ],
-          "overlap": 0.154,
-          "label": "They overlap in 2 mapped areas, so the matchup is situational."
-        },
-        "facts": [
-          "The profile names a direct aggression or rivalry rule.",
-          "Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted.",
-          "1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-          "They overlap in 2 mapped areas, so the matchup is situational.",
-          "One-on-one, a Therizinosaurus claw attack lands 48 on Apatosaurus (43 to kill); a Apatosaurus tail attack lands 106 back (10 to kill).",
-          "Apatosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey."
-        ],
-        "fight": {
-          "attackers": 1,
-          "defenders": 1,
-          "attackerChoice": "max",
-          "defenderChoice": 1,
-          "bleed": "off",
-          "duel": {
-            "attackerHit": 48,
-            "defenderHit": 106,
-            "attackerBurst": 69,
-            "defenderBurst": 159,
-            "attackerHitsToKill": 43,
-            "defenderHitsToKill": 10,
-            "attackerDps": 36,
-            "defenderDps": 33.1,
-            "attackerTimeToKill": 56,
-            "defenderTimeToKill": 30,
-            "attackerBleed": 0,
-            "defenderBleed": 0.017,
-            "attackerBleedOutpacesHeal": false,
-            "defenderBleedOutpacesHeal": false
-          },
-          "verdict": "defender-advantage",
-          "sim": {
-            "winner": "defender",
-            "seconds": 30,
-            "attackersLeft": 0,
-            "defendersLeft": 1,
-            "attackerHpShare": 0,
-            "defenderHpShare": 0.46,
-            "firstDown": {
-              "side": "attacker",
-              "seconds": 30.25
-            }
-          },
-          "label": "1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-          "detail": "1 attacker vs 1 defender",
-          "attackerCombatWeight": 5500,
-          "targetCombatWeight": 8000,
-          "attackerGroupLimit": 1,
-          "targetDefenderLimit": 1,
-          "attackerGroupUnlimited": false,
-          "targetDefendersUnlimited": false,
-          "legal": {
-            "verdict": "defender-advantage",
-            "label": "1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-            "attackers": 1,
-            "defenders": 1
-          }
-        },
-        "attackerId": "therizinosaurus",
-        "targetId": "apatosaurus",
-        "core": {
-          "direction": "threat",
-          "attackerName": "Therizinosaurus",
-          "targetName": "Apatosaurus",
-          "chaseVerdict": "attacker-faster",
-          "chaseLabel": "Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted.",
-          "baseScore": 72,
-          "scoreCap": null,
-          "conditional": false,
-          "explicit": true,
-          "relationKind": "territorial-rival",
-          "summaryLead": "Therizinosaurus is linked by a specific profile rule."
-        },
-        "tags": [
-          "dangerous-defender"
-        ],
-        "evidence": [
-          {
-            "profileId": "therizinosaurus",
-            "profileName": "Therizinosaurus",
-            "section": "Territory/Resource Challenges",
-            "text": "Two of the herbivores that they hesitate in aggressing are Argentinosaurus & Apatosaurus – these gigantic sauropods are a formidable foe, so Therizinosaurus opt to screech and vocalize their protest, hoping this will be enough to move the sauropods on."
-          }
-        ],
-        "confidence": "profile-specific"
-      },
-      {
         "id": "giganotosaurus",
         "name": "Giganotosaurus",
         "family": "giganotosaurus",
@@ -10855,132 +10733,132 @@
           }
         ],
         "confidence": "profile-specific"
+      },
+      {
+        "id": "sarcosuchus",
+        "name": "Sarcosuchus",
+        "family": "sarcosuchus",
+        "direction": "threat",
+        "band": "severe",
+        "kind": "predator",
+        "headline": "Sarcosuchus can create a very narrow escape window",
+        "summary": "Sarcosuchus is inside the legal hunt range. Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted. 3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
+        "score": 90,
+        "visible": true,
+        "intent": {
+          "allowed": true,
+          "explicit": false,
+          "reason": "Its profile permits hunting through Apex tier."
+        },
+        "chase": {
+          "mode": "land",
+          "verdict": "attacker-faster",
+          "attackerSpeed": 900,
+          "targetSpeed": 500,
+          "speedMarginPct": 80,
+          "attackerDurationSeconds": 40,
+          "targetDurationSeconds": 100,
+          "durationMarginPct": -60,
+          "label": "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted."
+        },
+        "encounter": {
+          "level": "frequent",
+          "sharedRegions": [
+            "steep-run",
+            "black-fern-hills",
+            "mudflats",
+            "coastland-swamp",
+            "crag-bluffs",
+            "redwoods"
+          ],
+          "overlap": 0.545,
+          "label": "6 shared mapped areas make contact plausible."
+        },
+        "facts": [
+          "Its profile permits hunting through Apex tier.",
+          "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted.",
+          "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
+          "6 shared mapped areas make contact plausible.",
+          "One-on-one, a Sarcosuchus tail lands 17 on Apatosaurus (116 to kill); a Apatosaurus tail attack lands 142 back (5 to kill).",
+          "Apatosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey.",
+          "Sarcosuchus has an explicit ambush style, so raw top speed understates the opening danger."
+        ],
+        "fight": {
+          "attackers": 3,
+          "defenders": 1,
+          "attackerChoice": "max",
+          "defenderChoice": 1,
+          "bleed": "off",
+          "duel": {
+            "attackerHit": 17,
+            "defenderHit": 142,
+            "attackerBurst": 91,
+            "defenderBurst": 213,
+            "attackerHitsToKill": 116,
+            "defenderHitsToKill": 5,
+            "attackerDps": 39.2,
+            "defenderDps": 44.4,
+            "attackerTimeToKill": 51,
+            "defenderTimeToKill": 14,
+            "attackerBleed": 0,
+            "defenderBleed": 0.021,
+            "attackerBleedOutpacesHeal": false,
+            "defenderBleedOutpacesHeal": false
+          },
+          "verdict": "attacker-advantage",
+          "sim": {
+            "winner": "attacker",
+            "seconds": 19,
+            "attackersLeft": 2,
+            "defendersLeft": 0,
+            "attackerHpShare": 0.54,
+            "defenderHpShare": 0,
+            "firstDown": {
+              "side": "attacker",
+              "seconds": 13.75
+            }
+          },
+          "label": "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
+          "detail": "3 attackers vs 1 defender",
+          "attackerCombatWeight": 4500,
+          "targetCombatWeight": 8000,
+          "attackerGroupLimit": 3,
+          "targetDefenderLimit": 1,
+          "attackerGroupUnlimited": false,
+          "targetDefendersUnlimited": false,
+          "legal": {
+            "verdict": "attacker-advantage",
+            "label": "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
+            "attackers": 3,
+            "defenders": 1
+          }
+        },
+        "attackerId": "sarcosuchus",
+        "targetId": "apatosaurus",
+        "core": {
+          "direction": "threat",
+          "attackerName": "Sarcosuchus",
+          "targetName": "Apatosaurus",
+          "chaseVerdict": "attacker-faster",
+          "chaseLabel": "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted.",
+          "baseScore": 72,
+          "scoreCap": null,
+          "conditional": false,
+          "explicit": false,
+          "relationKind": null,
+          "summaryLead": "Sarcosuchus is inside the legal hunt range."
+        },
+        "tags": [
+          "ambush",
+          "dangerous-defender"
+        ],
+        "evidence": [],
+        "confidence": "derived"
       }
     ],
     "opportunities": [],
     "reserve": {
       "threats": [
-        {
-          "id": "sarcosuchus",
-          "name": "Sarcosuchus",
-          "family": "sarcosuchus",
-          "direction": "threat",
-          "band": "severe",
-          "kind": "predator",
-          "headline": "Sarcosuchus can create a very narrow escape window",
-          "summary": "Sarcosuchus is inside the legal hunt range. Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted. 3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
-          "score": 90,
-          "visible": true,
-          "intent": {
-            "allowed": true,
-            "explicit": false,
-            "reason": "Its profile permits hunting through Apex tier."
-          },
-          "chase": {
-            "mode": "land",
-            "verdict": "attacker-faster",
-            "attackerSpeed": 900,
-            "targetSpeed": 500,
-            "speedMarginPct": 80,
-            "attackerDurationSeconds": 40,
-            "targetDurationSeconds": 100,
-            "durationMarginPct": -60,
-            "label": "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted."
-          },
-          "encounter": {
-            "level": "frequent",
-            "sharedRegions": [
-              "steep-run",
-              "black-fern-hills",
-              "mudflats",
-              "coastland-swamp",
-              "crag-bluffs",
-              "redwoods"
-            ],
-            "overlap": 0.545,
-            "label": "6 shared mapped areas make contact plausible."
-          },
-          "facts": [
-            "Its profile permits hunting through Apex tier.",
-            "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted.",
-            "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
-            "6 shared mapped areas make contact plausible.",
-            "One-on-one, a Sarcosuchus tail lands 17 on Apatosaurus (116 to kill); a Apatosaurus tail attack lands 142 back (5 to kill).",
-            "Apatosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey.",
-            "Sarcosuchus has an explicit ambush style, so raw top speed understates the opening danger."
-          ],
-          "fight": {
-            "attackers": 3,
-            "defenders": 1,
-            "attackerChoice": "max",
-            "defenderChoice": 1,
-            "bleed": "off",
-            "duel": {
-              "attackerHit": 17,
-              "defenderHit": 142,
-              "attackerBurst": 91,
-              "defenderBurst": 213,
-              "attackerHitsToKill": 116,
-              "defenderHitsToKill": 5,
-              "attackerDps": 39.2,
-              "defenderDps": 44.4,
-              "attackerTimeToKill": 51,
-              "defenderTimeToKill": 14,
-              "attackerBleed": 0,
-              "defenderBleed": 0.021,
-              "attackerBleedOutpacesHeal": false,
-              "defenderBleedOutpacesHeal": false
-            },
-            "verdict": "attacker-advantage",
-            "sim": {
-              "winner": "attacker",
-              "seconds": 19,
-              "attackersLeft": 2,
-              "defendersLeft": 0,
-              "attackerHpShare": 0.54,
-              "defenderHpShare": 0,
-              "firstDown": {
-                "side": "attacker",
-                "seconds": 13.75
-              }
-            },
-            "label": "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
-            "detail": "3 attackers vs 1 defender",
-            "attackerCombatWeight": 4500,
-            "targetCombatWeight": 8000,
-            "attackerGroupLimit": 3,
-            "targetDefenderLimit": 1,
-            "attackerGroupUnlimited": false,
-            "targetDefendersUnlimited": false,
-            "legal": {
-              "verdict": "attacker-advantage",
-              "label": "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
-              "attackers": 3,
-              "defenders": 1
-            }
-          },
-          "attackerId": "sarcosuchus",
-          "targetId": "apatosaurus",
-          "core": {
-            "direction": "threat",
-            "attackerName": "Sarcosuchus",
-            "targetName": "Apatosaurus",
-            "chaseVerdict": "attacker-faster",
-            "chaseLabel": "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 72,
-            "scoreCap": null,
-            "conditional": false,
-            "explicit": false,
-            "relationKind": null,
-            "summaryLead": "Sarcosuchus is inside the legal hunt range."
-          },
-          "tags": [
-            "ambush",
-            "dangerous-defender"
-          ],
-          "evidence": [],
-          "confidence": "derived"
-        },
         {
           "id": "torvosaurus",
           "name": "Torvosaurus",
@@ -11574,6 +11452,125 @@
           ],
           "evidence": [],
           "confidence": "derived"
+        },
+        {
+          "id": "daspletosaurus",
+          "name": "Daspletosaurus",
+          "family": "daspletosaurus",
+          "direction": "threat",
+          "band": "meaningful",
+          "kind": "predator",
+          "headline": "Daspletosaurus can create a credible fight",
+          "summary": "Daspletosaurus is inside the legal hunt range. Daspletosaurus is 105% faster on land; a clean escape is unlikely once spotted. 1 Daspletosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 11 s with 92% of its health left.",
+          "score": 55,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": false,
+            "reason": "Its profile permits hunting through Apex tier."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "attacker-faster",
+            "attackerSpeed": 1025,
+            "targetSpeed": 500,
+            "speedMarginPct": 105,
+            "attackerDurationSeconds": 91,
+            "targetDurationSeconds": 100,
+            "durationMarginPct": -9,
+            "label": "Daspletosaurus is 105% faster on land; a clean escape is unlikely once spotted."
+          },
+          "encounter": {
+            "level": "frequent",
+            "sharedRegions": [
+              "steep-run",
+              "black-fern-hills",
+              "crag-bluffs",
+              "redwoods"
+            ],
+            "overlap": 0.308,
+            "label": "4 shared mapped areas make contact plausible."
+          },
+          "facts": [
+            "Its profile permits hunting through Apex tier.",
+            "Daspletosaurus is 105% faster on land; a clean escape is unlikely once spotted.",
+            "1 Daspletosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 11 s with 92% of its health left.",
+            "4 shared mapped areas make contact plausible.",
+            "One-on-one, a Daspletosaurus bite lands 20 on Apatosaurus (100 to kill); a Apatosaurus tail attack lands 183 back (4 to kill).",
+            "Apatosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey.",
+            "Daspletosaurus has an explicit ambush style, so raw top speed understates the opening danger."
+          ],
+          "fight": {
+            "attackers": 1,
+            "defenders": 1,
+            "attackerChoice": "max",
+            "defenderChoice": 1,
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 20,
+              "defenderHit": 183,
+              "attackerBurst": 30,
+              "defenderBurst": 274,
+              "attackerHitsToKill": 100,
+              "defenderHitsToKill": 4,
+              "attackerDps": 15.6,
+              "defenderDps": 57.1,
+              "attackerTimeToKill": 128,
+              "defenderTimeToKill": 11,
+              "attackerBleed": 0,
+              "defenderBleed": 0.027,
+              "attackerBleedOutpacesHeal": false,
+              "defenderBleedOutpacesHeal": false
+            },
+            "verdict": "defender-advantage",
+            "sim": {
+              "winner": "defender",
+              "seconds": 11,
+              "attackersLeft": 0,
+              "defendersLeft": 1,
+              "attackerHpShare": 0,
+              "defenderHpShare": 0.92,
+              "firstDown": {
+                "side": "attacker",
+                "seconds": 10.5
+              }
+            },
+            "label": "1 Daspletosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 11 s with 92% of its health left.",
+            "detail": "1 attacker vs 1 defender",
+            "attackerCombatWeight": 3500,
+            "targetCombatWeight": 8000,
+            "attackerGroupLimit": 1,
+            "targetDefenderLimit": 1,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "defender-advantage",
+              "label": "1 Daspletosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 11 s with 92% of its health left.",
+              "attackers": 1,
+              "defenders": 1
+            }
+          },
+          "attackerId": "daspletosaurus",
+          "targetId": "apatosaurus",
+          "core": {
+            "direction": "threat",
+            "attackerName": "Daspletosaurus",
+            "targetName": "Apatosaurus",
+            "chaseVerdict": "attacker-faster",
+            "chaseLabel": "Daspletosaurus is 105% faster on land; a clean escape is unlikely once spotted.",
+            "baseScore": 72,
+            "scoreCap": null,
+            "conditional": false,
+            "explicit": false,
+            "relationKind": null,
+            "summaryLead": "Daspletosaurus is inside the legal hunt range."
+          },
+          "tags": [
+            "ambush",
+            "dangerous-defender"
+          ],
+          "evidence": [],
+          "confidence": "derived"
         }
       ],
       "opportunities": []
@@ -11720,36 +11717,6 @@
         "huntLimit": 1,
         "huntUnlimited": false,
         "engagementLimit": 1,
-        "engagementUnlimited": false
-      },
-      "therizinosaurus": {
-        "id": "therizinosaurus",
-        "name": "Therizinosaurus",
-        "cw": 5500,
-        "hp": 1000,
-        "armor": 1.1,
-        "dps": 68,
-        "primary": {
-          "label": "Claw Attack",
-          "damage": 90,
-          "cooldown": 1.5
-        },
-        "burst": {
-          "label": "Claw Charged Attack",
-          "damage": 130,
-          "cooldown": 5,
-          "situational": false
-        },
-        "attacks": [
-          "Claw Attack",
-          "Claw Charged Attack"
-        ],
-        "bleedPerSecond": 0,
-        "bleedHealRate": 0.032,
-        "estimated": false,
-        "huntLimit": 1,
-        "huntUnlimited": false,
-        "engagementLimit": 2,
         "engagementUnlimited": false
       },
       "giganotosaurus": {
@@ -11961,6 +11928,37 @@
         "bleedHealRate": 0.032,
         "estimated": false,
         "huntLimit": 3,
+        "huntUnlimited": false,
+        "engagementLimit": 3,
+        "engagementUnlimited": false
+      },
+      "daspletosaurus": {
+        "id": "daspletosaurus",
+        "name": "Daspletosaurus",
+        "cw": 3500,
+        "hp": 600,
+        "armor": 1,
+        "dps": 46.25,
+        "primary": {
+          "label": "Bite",
+          "damage": 60,
+          "cooldown": 1.5
+        },
+        "burst": {
+          "label": "Crushing Bite",
+          "damage": 90,
+          "cooldown": 8,
+          "situational": false
+        },
+        "attacks": [
+          "Bite",
+          "Crushing Bite",
+          "Bone Snap Bite"
+        ],
+        "bleedPerSecond": 0,
+        "bleedHealRate": 0.032,
+        "estimated": false,
+        "huntLimit": 1,
         "huntUnlimited": false,
         "engagementLimit": 3,
         "engagementUnlimited": false

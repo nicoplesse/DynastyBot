@@ -63,7 +63,7 @@ Suche den Dino über Name, Alias oder Tier-Analog. Pfad: `references/dinos/<id>/
 | suchomimus | Suchomimus | Sucho | Large Cathemeral Semi-Aquatic Carnivore | Riesenotter + Kojote (Giant otter + Coyote) |
 | tenontosaurus | Tenontosaurus | – | Medium Cathemeral Terrestrial Herbivore | Weißbartpekari + Weißbüscheläffchen (White-lipped peccary + Common marmoset) |
 | thalassodromeus | Thalassodromeus | – | Small Diurnal Aerial Carnivore | Taube + Lachmöwe (Pigeon + Black-headed gull) |
-| therizinosaurus | Therizinosaurus | Theri, Therizino | Apex Nocturnal Terrestrial Herbivore | Kasuar (Cassowary) |
+| therizinosaurus | Therizinosaurus | Therizino, Theri | Apex Nocturnal Terrestrial Herbivore | Kasuar (Cassowary) |
 | torvosaurus | Torvosaurus | Torvo | Large Cathemeral Terrestrial Carnivore | Afrikanischer Löwe (African lion) |
 | tropeognathus | Tropeognathus | – | Small Cathemeral Aerial Carnivore | Basstölpel + Kormoran (Northern gannet + Great cormorant) |
 | tylosaurus | Tylosaurus | Ty, Tylo | Apex Cathemeral Aquatic Carnivore | Orca (Schwertwal) (Orca) |

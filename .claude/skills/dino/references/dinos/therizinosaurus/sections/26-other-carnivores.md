@@ -1,0 +1,3 @@
+# Therizinosaurus – Other Carnivores
+
+All other carnivores are tolerated, but monitored, even when drinking from or swimming in claimed water sources– unless the carnivore comes within 5 bodylengths of a chick or nest, or 3 bodylengths of an adult. Female Therizinosaurus may territory challenge these species if woken by them during the day and the requirements are met. At this point, the carnivores may be territory challenged, if a hunt does not start outright. At the completion of a hunt, Therizinosaurus does not challenge the carnivores out of the territory. Therizinosaurus always respect forfeits from species that are not Apex terrestrial carnivores.

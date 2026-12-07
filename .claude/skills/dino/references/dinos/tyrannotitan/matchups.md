@@ -14,6 +14,16 @@ Maip is linked by a specific profile rule. Maip is 14% faster on land; a clean e
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 40 pro Haupttreffer vom Angreifer (23 bis zum Kill), 55 zurück (12 bis zum Kill)
 - Profilbezug: Only a stated condition turns this into a legal hunt or attack.
 
+### Therizinosaurus – sehr hoch (territorial-rival)
+Therizinosaurus can create a very narrow escape window
+
+Therizinosaurus is linked by a specific profile rule. This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it. 1 Therizinosaurus vs 1 Tyrannotitan: the Therizinosaurus side wins in about 15 s with 59% of its health left.
+- Verfolgung: This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it.
+- Kampf (du solo gegen ihre volle legale Gruppe): 1 Therizinosaurus vs 1 Tyrannotitan: the Therizinosaurus side wins in about 15 s with 59% of its health left. (Kampfgewicht 5500 vs 5500)
+- Kampf (beide Seiten legal max): 1 Therizinosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 21 s with 27% of its health left, too narrow to call.
+- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 82 pro Haupttreffer vom Angreifer (11 bis zum Kill), 36 zurück (28 bis zum Kill)
+- Profilbezug: The profile names a direct aggression or rivalry rule.
+
 ### Tyrannosaurus – hoch (predator)
 Tyrannosaurus can create a real pursuit problem
 
@@ -53,16 +63,6 @@ Pycnonemosaurus is inside the legal hunt range. Pycnonemosaurus is 19% faster on
 - Kampf (beide Seiten legal max): 3 Pycnonemosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 30 s with 9% of its health left, too narrow to call.
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 29 pro Haupttreffer vom Angreifer (32 bis zum Kill), 63 zurück (11 bis zum Kill)
 - Profilbezug: Its profile permits hunting through Giant tier.
-
-### Allosaurus – sehr hoch (predator)
-Allosaurus can create a very narrow escape window
-
-Allosaurus is inside the legal hunt range. Allosaurus is 16% faster on land; a clean escape is unlikely once spotted. 3 Allosaurus vs 1 Tyrannotitan: the Allosaurus side wins in about 13 s with 71% of its health left.
-- Verfolgung: Allosaurus is 16% faster on land; a clean escape is unlikely once spotted.
-- Kampf (du solo gegen ihre volle legale Gruppe): 3 Allosaurus vs 1 Tyrannotitan: the Allosaurus side wins in about 13 s with 71% of its health left. (Kampfgewicht 3750 vs 5500)
-- Kampf (beide Seiten legal max): 3 Allosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 27 s with 35% of its health left.
-- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 31 pro Haupttreffer vom Angreifer (30 bis zum Kill), 59 zurück (12 bis zum Kill)
-- Profilbezug: Its profile permits hunting through Apex tier.
 
 ## Chancen (wen du jagen/schlagen kannst)
 

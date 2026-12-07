@@ -105,11 +105,12 @@ Alle Matchups mit Tempo- und Kampfvergleich: `matchups.md`. Alle Werte je Wachst
 | sections/08-orphaned-behavior-wild-spawn.md | Orphaned Behavior (Wild Spawn) | 246 |
 | sections/09-downtime-behavior.md | Downtime Behavior | 80 |
 | sections/10-herd-behavior.md | Herd Behavior | 165 |
-| sections/11-solitary-behavior.md | Solitary Behavior | 582 |
-| sections/12-solitary-predator-reaction.md | Solitary Predator Reaction | 144 |
-| sections/13-courtship.md | Courtship | 285 |
-| sections/14-nesting.md | Nesting | 93 |
-| sections/15-parenthood-adoption.md | Parenthood & Adoption | 184 |
-| sections/16-offspring-maturity.md | Offspring Maturity | 95 |
-| sections/17-death.md | Death | 176 |
-| sections/18-riparia-differences.md | Riparia Differences | 16 |
+| sections/11-solitary-behavior.md | Solitary Behavior | 141 |
+| sections/12-ampelosaurus-apatosaurus-argentinosaurus-camptosaurus-citipati-struthiomimus.md | Ampelosaurus, Apatosaurus, Argentinosaurus, Camptosaurus, Citipati, Struthiomimus | 434 |
+| sections/13-solitary-predator-reaction.md | Solitary Predator Reaction | 144 |
+| sections/14-courtship.md | Courtship | 285 |
+| sections/15-nesting.md | Nesting | 93 |
+| sections/16-parenthood-adoption.md | Parenthood & Adoption | 184 |
+| sections/17-offspring-maturity.md | Offspring Maturity | 95 |
+| sections/18-death.md | Death | 176 |
+| sections/19-riparia-differences.md | Riparia Differences | 16 |

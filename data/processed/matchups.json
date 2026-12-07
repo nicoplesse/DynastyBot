@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-19T17:23:55.942Z",
+  "generatedAt": "2026-12-07T12:42:55.223Z",
   "speedKnown": true,
   "methodology": "intent-contact-pursuit-groups",
   "dinos": {
@@ -18022,7 +18022,7 @@
     "apatosaurus": {
       "schemaVersion": 3,
       "speedKnown": true,
-      "summary": "Played solo against their full legal groups, Apatosaurus has 1 high-priority matchup where fight maths, pursuit and profile intent align. None of those matchups offers a reliable speed-based disengage once contact is forced.",
+      "summary": "Played solo against their full legal groups, Apatosaurus has 2 high-priority matchups where fight maths, pursuit and profile intent align. None of those matchups offers a reliable speed-based disengage once contact is forced.",
       "threats": [
         {
           "id": "tyrannotitan",
@@ -18550,128 +18550,6 @@
           "confidence": "profile-specific"
         },
         {
-          "id": "therizinosaurus",
-          "name": "Therizinosaurus",
-          "family": "therizinosaurus",
-          "direction": "threat",
-          "band": "meaningful",
-          "kind": "territorial-rival",
-          "headline": "Therizinosaurus can create a credible fight",
-          "summary": "Therizinosaurus is linked by a specific profile rule. Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-          "score": 55,
-          "visible": true,
-          "intent": {
-            "allowed": true,
-            "explicit": true,
-            "reason": "The profile names a direct aggression or rivalry rule."
-          },
-          "chase": {
-            "mode": "land",
-            "verdict": "attacker-faster",
-            "attackerSpeed": 850,
-            "targetSpeed": 500,
-            "speedMarginPct": 70,
-            "attackerDurationSeconds": 68.966,
-            "targetDurationSeconds": 100,
-            "durationMarginPct": -31,
-            "label": "Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted."
-          },
-          "encounter": {
-            "level": "possible",
-            "sharedRegions": [
-              "steep-run",
-              "redwoods"
-            ],
-            "overlap": 0.154,
-            "label": "They overlap in 2 mapped areas, so the matchup is situational."
-          },
-          "facts": [
-            "The profile names a direct aggression or rivalry rule.",
-            "Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted.",
-            "1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-            "They overlap in 2 mapped areas, so the matchup is situational.",
-            "One-on-one, a Therizinosaurus claw attack lands 48 on Apatosaurus (43 to kill); a Apatosaurus tail attack lands 106 back (10 to kill).",
-            "Apatosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey."
-          ],
-          "fight": {
-            "attackers": 1,
-            "defenders": 1,
-            "attackerChoice": "max",
-            "defenderChoice": 1,
-            "bleed": "off",
-            "duel": {
-              "attackerHit": 48,
-              "defenderHit": 106,
-              "attackerBurst": 69,
-              "defenderBurst": 159,
-              "attackerHitsToKill": 43,
-              "defenderHitsToKill": 10,
-              "attackerDps": 36,
-              "defenderDps": 33.1,
-              "attackerTimeToKill": 56,
-              "defenderTimeToKill": 30,
-              "attackerBleed": 0,
-              "defenderBleed": 0.017,
-              "attackerBleedOutpacesHeal": false,
-              "defenderBleedOutpacesHeal": false
-            },
-            "verdict": "defender-advantage",
-            "sim": {
-              "winner": "defender",
-              "seconds": 30,
-              "attackersLeft": 0,
-              "defendersLeft": 1,
-              "attackerHpShare": 0,
-              "defenderHpShare": 0.46,
-              "firstDown": {
-                "side": "attacker",
-                "seconds": 30.25
-              }
-            },
-            "label": "1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-            "detail": "1 attacker vs 1 defender",
-            "attackerCombatWeight": 5500,
-            "targetCombatWeight": 8000,
-            "attackerGroupLimit": 1,
-            "targetDefenderLimit": 1,
-            "attackerGroupUnlimited": false,
-            "targetDefendersUnlimited": false,
-            "legal": {
-              "verdict": "defender-advantage",
-              "label": "1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-              "attackers": 1,
-              "defenders": 1
-            }
-          },
-          "attackerId": "therizinosaurus",
-          "targetId": "apatosaurus",
-          "core": {
-            "direction": "threat",
-            "attackerName": "Therizinosaurus",
-            "targetName": "Apatosaurus",
-            "chaseVerdict": "attacker-faster",
-            "chaseLabel": "Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 72,
-            "scoreCap": null,
-            "conditional": false,
-            "explicit": true,
-            "relationKind": "territorial-rival",
-            "summaryLead": "Therizinosaurus is linked by a specific profile rule."
-          },
-          "tags": [
-            "dangerous-defender"
-          ],
-          "evidence": [
-            {
-              "profileId": "therizinosaurus",
-              "profileName": "Therizinosaurus",
-              "section": "Territory/Resource Challenges",
-              "text": "Two of the herbivores that they hesitate in aggressing are Argentinosaurus & Apatosaurus – these gigantic sauropods are a formidable foe, so Therizinosaurus opt to screech and vocalize their protest, hoping this will be enough to move the sauropods on."
-            }
-          ],
-          "confidence": "profile-specific"
-        },
-        {
           "id": "giganotosaurus",
           "name": "Giganotosaurus",
           "family": "giganotosaurus",
@@ -18795,132 +18673,132 @@
             }
           ],
           "confidence": "profile-specific"
+        },
+        {
+          "id": "sarcosuchus",
+          "name": "Sarcosuchus",
+          "family": "sarcosuchus",
+          "direction": "threat",
+          "band": "severe",
+          "kind": "predator",
+          "headline": "Sarcosuchus can create a very narrow escape window",
+          "summary": "Sarcosuchus is inside the legal hunt range. Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted. 3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
+          "score": 90,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": false,
+            "reason": "Its profile permits hunting through Apex tier."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "attacker-faster",
+            "attackerSpeed": 900,
+            "targetSpeed": 500,
+            "speedMarginPct": 80,
+            "attackerDurationSeconds": 40,
+            "targetDurationSeconds": 100,
+            "durationMarginPct": -60,
+            "label": "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted."
+          },
+          "encounter": {
+            "level": "frequent",
+            "sharedRegions": [
+              "steep-run",
+              "black-fern-hills",
+              "mudflats",
+              "coastland-swamp",
+              "crag-bluffs",
+              "redwoods"
+            ],
+            "overlap": 0.545,
+            "label": "6 shared mapped areas make contact plausible."
+          },
+          "facts": [
+            "Its profile permits hunting through Apex tier.",
+            "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted.",
+            "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
+            "6 shared mapped areas make contact plausible.",
+            "One-on-one, a Sarcosuchus tail lands 17 on Apatosaurus (116 to kill); a Apatosaurus tail attack lands 142 back (5 to kill).",
+            "Apatosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey.",
+            "Sarcosuchus has an explicit ambush style, so raw top speed understates the opening danger."
+          ],
+          "fight": {
+            "attackers": 3,
+            "defenders": 1,
+            "attackerChoice": "max",
+            "defenderChoice": 1,
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 17,
+              "defenderHit": 142,
+              "attackerBurst": 91,
+              "defenderBurst": 213,
+              "attackerHitsToKill": 116,
+              "defenderHitsToKill": 5,
+              "attackerDps": 39.2,
+              "defenderDps": 44.4,
+              "attackerTimeToKill": 51,
+              "defenderTimeToKill": 14,
+              "attackerBleed": 0,
+              "defenderBleed": 0.021,
+              "attackerBleedOutpacesHeal": false,
+              "defenderBleedOutpacesHeal": false
+            },
+            "verdict": "attacker-advantage",
+            "sim": {
+              "winner": "attacker",
+              "seconds": 19,
+              "attackersLeft": 2,
+              "defendersLeft": 0,
+              "attackerHpShare": 0.54,
+              "defenderHpShare": 0,
+              "firstDown": {
+                "side": "attacker",
+                "seconds": 13.75
+              }
+            },
+            "label": "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
+            "detail": "3 attackers vs 1 defender",
+            "attackerCombatWeight": 4500,
+            "targetCombatWeight": 8000,
+            "attackerGroupLimit": 3,
+            "targetDefenderLimit": 1,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "attacker-advantage",
+              "label": "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
+              "attackers": 3,
+              "defenders": 1
+            }
+          },
+          "attackerId": "sarcosuchus",
+          "targetId": "apatosaurus",
+          "core": {
+            "direction": "threat",
+            "attackerName": "Sarcosuchus",
+            "targetName": "Apatosaurus",
+            "chaseVerdict": "attacker-faster",
+            "chaseLabel": "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted.",
+            "baseScore": 72,
+            "scoreCap": null,
+            "conditional": false,
+            "explicit": false,
+            "relationKind": null,
+            "summaryLead": "Sarcosuchus is inside the legal hunt range."
+          },
+          "tags": [
+            "ambush",
+            "dangerous-defender"
+          ],
+          "evidence": [],
+          "confidence": "derived"
         }
       ],
       "opportunities": [],
       "reserve": {
         "threats": [
-          {
-            "id": "sarcosuchus",
-            "name": "Sarcosuchus",
-            "family": "sarcosuchus",
-            "direction": "threat",
-            "band": "severe",
-            "kind": "predator",
-            "headline": "Sarcosuchus can create a very narrow escape window",
-            "summary": "Sarcosuchus is inside the legal hunt range. Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted. 3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
-            "score": 90,
-            "visible": true,
-            "intent": {
-              "allowed": true,
-              "explicit": false,
-              "reason": "Its profile permits hunting through Apex tier."
-            },
-            "chase": {
-              "mode": "land",
-              "verdict": "attacker-faster",
-              "attackerSpeed": 900,
-              "targetSpeed": 500,
-              "speedMarginPct": 80,
-              "attackerDurationSeconds": 40,
-              "targetDurationSeconds": 100,
-              "durationMarginPct": -60,
-              "label": "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted."
-            },
-            "encounter": {
-              "level": "frequent",
-              "sharedRegions": [
-                "steep-run",
-                "black-fern-hills",
-                "mudflats",
-                "coastland-swamp",
-                "crag-bluffs",
-                "redwoods"
-              ],
-              "overlap": 0.545,
-              "label": "6 shared mapped areas make contact plausible."
-            },
-            "facts": [
-              "Its profile permits hunting through Apex tier.",
-              "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted.",
-              "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
-              "6 shared mapped areas make contact plausible.",
-              "One-on-one, a Sarcosuchus tail lands 17 on Apatosaurus (116 to kill); a Apatosaurus tail attack lands 142 back (5 to kill).",
-              "Apatosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey.",
-              "Sarcosuchus has an explicit ambush style, so raw top speed understates the opening danger."
-            ],
-            "fight": {
-              "attackers": 3,
-              "defenders": 1,
-              "attackerChoice": "max",
-              "defenderChoice": 1,
-              "bleed": "off",
-              "duel": {
-                "attackerHit": 17,
-                "defenderHit": 142,
-                "attackerBurst": 91,
-                "defenderBurst": 213,
-                "attackerHitsToKill": 116,
-                "defenderHitsToKill": 5,
-                "attackerDps": 39.2,
-                "defenderDps": 44.4,
-                "attackerTimeToKill": 51,
-                "defenderTimeToKill": 14,
-                "attackerBleed": 0,
-                "defenderBleed": 0.021,
-                "attackerBleedOutpacesHeal": false,
-                "defenderBleedOutpacesHeal": false
-              },
-              "verdict": "attacker-advantage",
-              "sim": {
-                "winner": "attacker",
-                "seconds": 19,
-                "attackersLeft": 2,
-                "defendersLeft": 0,
-                "attackerHpShare": 0.54,
-                "defenderHpShare": 0,
-                "firstDown": {
-                  "side": "attacker",
-                  "seconds": 13.75
-                }
-              },
-              "label": "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
-              "detail": "3 attackers vs 1 defender",
-              "attackerCombatWeight": 4500,
-              "targetCombatWeight": 8000,
-              "attackerGroupLimit": 3,
-              "targetDefenderLimit": 1,
-              "attackerGroupUnlimited": false,
-              "targetDefendersUnlimited": false,
-              "legal": {
-                "verdict": "attacker-advantage",
-                "label": "3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.",
-                "attackers": 3,
-                "defenders": 1
-              }
-            },
-            "attackerId": "sarcosuchus",
-            "targetId": "apatosaurus",
-            "core": {
-              "direction": "threat",
-              "attackerName": "Sarcosuchus",
-              "targetName": "Apatosaurus",
-              "chaseVerdict": "attacker-faster",
-              "chaseLabel": "Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted.",
-              "baseScore": 72,
-              "scoreCap": null,
-              "conditional": false,
-              "explicit": false,
-              "relationKind": null,
-              "summaryLead": "Sarcosuchus is inside the legal hunt range."
-            },
-            "tags": [
-              "ambush",
-              "dangerous-defender"
-            ],
-            "evidence": [],
-            "confidence": "derived"
-          },
           {
             "id": "torvosaurus",
             "name": "Torvosaurus",
@@ -19514,6 +19392,125 @@
             ],
             "evidence": [],
             "confidence": "derived"
+          },
+          {
+            "id": "daspletosaurus",
+            "name": "Daspletosaurus",
+            "family": "daspletosaurus",
+            "direction": "threat",
+            "band": "meaningful",
+            "kind": "predator",
+            "headline": "Daspletosaurus can create a credible fight",
+            "summary": "Daspletosaurus is inside the legal hunt range. Daspletosaurus is 105% faster on land; a clean escape is unlikely once spotted. 1 Daspletosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 11 s with 92% of its health left.",
+            "score": 55,
+            "visible": true,
+            "intent": {
+              "allowed": true,
+              "explicit": false,
+              "reason": "Its profile permits hunting through Apex tier."
+            },
+            "chase": {
+              "mode": "land",
+              "verdict": "attacker-faster",
+              "attackerSpeed": 1025,
+              "targetSpeed": 500,
+              "speedMarginPct": 105,
+              "attackerDurationSeconds": 91,
+              "targetDurationSeconds": 100,
+              "durationMarginPct": -9,
+              "label": "Daspletosaurus is 105% faster on land; a clean escape is unlikely once spotted."
+            },
+            "encounter": {
+              "level": "frequent",
+              "sharedRegions": [
+                "steep-run",
+                "black-fern-hills",
+                "crag-bluffs",
+                "redwoods"
+              ],
+              "overlap": 0.308,
+              "label": "4 shared mapped areas make contact plausible."
+            },
+            "facts": [
+              "Its profile permits hunting through Apex tier.",
+              "Daspletosaurus is 105% faster on land; a clean escape is unlikely once spotted.",
+              "1 Daspletosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 11 s with 92% of its health left.",
+              "4 shared mapped areas make contact plausible.",
+              "One-on-one, a Daspletosaurus bite lands 20 on Apatosaurus (100 to kill); a Apatosaurus tail attack lands 183 back (4 to kill).",
+              "Apatosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey.",
+              "Daspletosaurus has an explicit ambush style, so raw top speed understates the opening danger."
+            ],
+            "fight": {
+              "attackers": 1,
+              "defenders": 1,
+              "attackerChoice": "max",
+              "defenderChoice": 1,
+              "bleed": "off",
+              "duel": {
+                "attackerHit": 20,
+                "defenderHit": 183,
+                "attackerBurst": 30,
+                "defenderBurst": 274,
+                "attackerHitsToKill": 100,
+                "defenderHitsToKill": 4,
+                "attackerDps": 15.6,
+                "defenderDps": 57.1,
+                "attackerTimeToKill": 128,
+                "defenderTimeToKill": 11,
+                "attackerBleed": 0,
+                "defenderBleed": 0.027,
+                "attackerBleedOutpacesHeal": false,
+                "defenderBleedOutpacesHeal": false
+              },
+              "verdict": "defender-advantage",
+              "sim": {
+                "winner": "defender",
+                "seconds": 11,
+                "attackersLeft": 0,
+                "defendersLeft": 1,
+                "attackerHpShare": 0,
+                "defenderHpShare": 0.92,
+                "firstDown": {
+                  "side": "attacker",
+                  "seconds": 10.5
+                }
+              },
+              "label": "1 Daspletosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 11 s with 92% of its health left.",
+              "detail": "1 attacker vs 1 defender",
+              "attackerCombatWeight": 3500,
+              "targetCombatWeight": 8000,
+              "attackerGroupLimit": 1,
+              "targetDefenderLimit": 1,
+              "attackerGroupUnlimited": false,
+              "targetDefendersUnlimited": false,
+              "legal": {
+                "verdict": "defender-advantage",
+                "label": "1 Daspletosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 11 s with 92% of its health left.",
+                "attackers": 1,
+                "defenders": 1
+              }
+            },
+            "attackerId": "daspletosaurus",
+            "targetId": "apatosaurus",
+            "core": {
+              "direction": "threat",
+              "attackerName": "Daspletosaurus",
+              "targetName": "Apatosaurus",
+              "chaseVerdict": "attacker-faster",
+              "chaseLabel": "Daspletosaurus is 105% faster on land; a clean escape is unlikely once spotted.",
+              "baseScore": 72,
+              "scoreCap": null,
+              "conditional": false,
+              "explicit": false,
+              "relationKind": null,
+              "summaryLead": "Daspletosaurus is inside the legal hunt range."
+            },
+            "tags": [
+              "ambush",
+              "dangerous-defender"
+            ],
+            "evidence": [],
+            "confidence": "derived"
           }
         ],
         "opportunities": []
@@ -19660,36 +19657,6 @@
           "huntLimit": 1,
           "huntUnlimited": false,
           "engagementLimit": 1,
-          "engagementUnlimited": false
-        },
-        "therizinosaurus": {
-          "id": "therizinosaurus",
-          "name": "Therizinosaurus",
-          "cw": 5500,
-          "hp": 1000,
-          "armor": 1.1,
-          "dps": 68,
-          "primary": {
-            "label": "Claw Attack",
-            "damage": 90,
-            "cooldown": 1.5
-          },
-          "burst": {
-            "label": "Claw Charged Attack",
-            "damage": 130,
-            "cooldown": 5,
-            "situational": false
-          },
-          "attacks": [
-            "Claw Attack",
-            "Claw Charged Attack"
-          ],
-          "bleedPerSecond": 0,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 1,
-          "huntUnlimited": false,
-          "engagementLimit": 2,
           "engagementUnlimited": false
         },
         "giganotosaurus": {
@@ -19901,6 +19868,37 @@
           "bleedHealRate": 0.032,
           "estimated": false,
           "huntLimit": 3,
+          "huntUnlimited": false,
+          "engagementLimit": 3,
+          "engagementUnlimited": false
+        },
+        "daspletosaurus": {
+          "id": "daspletosaurus",
+          "name": "Daspletosaurus",
+          "cw": 3500,
+          "hp": 600,
+          "armor": 1,
+          "dps": 46.25,
+          "primary": {
+            "label": "Bite",
+            "damage": 60,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Crushing Bite",
+            "damage": 90,
+            "cooldown": 8,
+            "situational": false
+          },
+          "attacks": [
+            "Bite",
+            "Crushing Bite",
+            "Bone Snap Bite"
+          ],
+          "bleedPerSecond": 0,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 1,
           "huntUnlimited": false,
           "engagementLimit": 3,
           "engagementUnlimited": false
@@ -20330,133 +20328,6 @@
           "confidence": "profile-specific"
         },
         {
-          "id": "therizinosaurus",
-          "name": "Therizinosaurus",
-          "family": "therizinosaurus",
-          "direction": "threat",
-          "band": "meaningful",
-          "kind": "territorial-rival",
-          "headline": "Therizinosaurus can create a credible fight",
-          "summary": "Therizinosaurus is linked by a specific profile rule. Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
-          "score": 55,
-          "visible": true,
-          "intent": {
-            "allowed": true,
-            "explicit": true,
-            "reason": "The profile names a direct aggression or rivalry rule."
-          },
-          "chase": {
-            "mode": "land",
-            "verdict": "attacker-faster",
-            "attackerSpeed": 850,
-            "targetSpeed": 350,
-            "speedMarginPct": 142.9,
-            "attackerDurationSeconds": 68.966,
-            "targetDurationSeconds": 100,
-            "durationMarginPct": -31,
-            "label": "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted."
-          },
-          "encounter": {
-            "level": "possible",
-            "sharedRegions": [
-              "redwoods"
-            ],
-            "overlap": 0.077,
-            "label": "They overlap in 1 mapped area, so the matchup is situational."
-          },
-          "facts": [
-            "The profile names a direct aggression or rivalry rule.",
-            "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
-            "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
-            "They overlap in 1 mapped area, so the matchup is situational.",
-            "One-on-one, a Therizinosaurus claw attack lands 42 on Argentinosaurus (60 to kill); a Argentinosaurus stomp lands 126 back (8 to kill).",
-            "Argentinosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey."
-          ],
-          "fight": {
-            "attackers": 1,
-            "defenders": 1,
-            "attackerChoice": "max",
-            "defenderChoice": 1,
-            "bleed": "off",
-            "duel": {
-              "attackerHit": 42,
-              "defenderHit": 126,
-              "attackerBurst": 61,
-              "defenderBurst": 2975,
-              "attackerHitsToKill": 60,
-              "defenderHitsToKill": 8,
-              "attackerDps": 32,
-              "defenderDps": 133.9,
-              "attackerTimeToKill": 78,
-              "defenderTimeToKill": 7,
-              "attackerBleed": 0,
-              "defenderBleed": 0,
-              "attackerBleedOutpacesHeal": false,
-              "defenderBleedOutpacesHeal": false
-            },
-            "verdict": "defender-advantage",
-            "sim": {
-              "winner": "defender",
-              "seconds": 8,
-              "attackersLeft": 0,
-              "defendersLeft": 1,
-              "attackerHpShare": 0,
-              "defenderHpShare": 0.9,
-              "firstDown": {
-                "side": "attacker",
-                "seconds": 7.5
-              }
-            },
-            "label": "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
-            "detail": "1 attacker vs 1 defender",
-            "attackerCombatWeight": 5500,
-            "targetCombatWeight": 9000,
-            "attackerGroupLimit": 1,
-            "targetDefenderLimit": 1,
-            "attackerGroupUnlimited": false,
-            "targetDefendersUnlimited": false,
-            "legal": {
-              "verdict": "defender-advantage",
-              "label": "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
-              "attackers": 1,
-              "defenders": 1
-            }
-          },
-          "attackerId": "therizinosaurus",
-          "targetId": "argentinosaurus",
-          "core": {
-            "direction": "threat",
-            "attackerName": "Therizinosaurus",
-            "targetName": "Argentinosaurus",
-            "chaseVerdict": "attacker-faster",
-            "chaseLabel": "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 72,
-            "scoreCap": null,
-            "conditional": false,
-            "explicit": true,
-            "relationKind": "territorial-rival",
-            "summaryLead": "Therizinosaurus is linked by a specific profile rule."
-          },
-          "tags": [
-            "dangerous-defender"
-          ],
-          "evidence": [
-            {
-              "profileId": "therizinosaurus",
-              "profileName": "Therizinosaurus",
-              "section": "Territory/Resource Challenges",
-              "text": "Two of the herbivores that they hesitate in aggressing are Argentinosaurus & Apatosaurus – these gigantic sauropods are a formidable foe, so Therizinosaurus opt to screech and vocalize their protest, hoping this will be enough to move the sauropods on."
-            },
-            {
-              "profileId": "therizinosaurus",
-              "profileName": "Therizinosaurus",
-              "section": "Territory/Resource Challenges",
-              "text": "This is done by following at a distance where the Therizinosaurus may avoid the Argentinosaurus’s tail."
-            }
-          ],
-          "confidence": "profile-specific"
-        },
-        {
           "id": "giganotosaurus",
           "name": "Giganotosaurus",
           "family": "giganotosaurus",
@@ -20576,6 +20447,134 @@
               "profileName": "Giganotosaurus",
               "section": "Engagement Limits",
               "text": "Solitary Giganotosaurus do not hunt Apatosaurus or Argentinosaurus unless a kill seems likely (the individual is deathscarred, Adolescent or below, or Albino)."
+            }
+          ],
+          "confidence": "profile-specific"
+        },
+        {
+          "id": "therizinosaurus",
+          "name": "Therizinosaurus",
+          "family": "therizinosaurus",
+          "direction": "threat",
+          "band": "conditional",
+          "kind": "conditional",
+          "headline": "Therizinosaurus matters only if it gets the right opening",
+          "summary": "Therizinosaurus is linked by a specific profile rule. Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
+          "score": 39,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": true,
+            "conditional": true,
+            "reason": "Only a stated condition turns this into a legal hunt or attack."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "attacker-faster",
+            "attackerSpeed": 850,
+            "targetSpeed": 350,
+            "speedMarginPct": 142.9,
+            "attackerDurationSeconds": 68.966,
+            "targetDurationSeconds": 100,
+            "durationMarginPct": -31,
+            "label": "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted."
+          },
+          "encounter": {
+            "level": "possible",
+            "sharedRegions": [
+              "redwoods"
+            ],
+            "overlap": 0.077,
+            "label": "They overlap in 1 mapped area, so the matchup is situational."
+          },
+          "facts": [
+            "Only a stated condition turns this into a legal hunt or attack.",
+            "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
+            "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
+            "They overlap in 1 mapped area, so the matchup is situational.",
+            "One-on-one, a Therizinosaurus claw attack lands 42 on Argentinosaurus (60 to kill); a Argentinosaurus stomp lands 126 back (8 to kill).",
+            "Argentinosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey."
+          ],
+          "fight": {
+            "attackers": 1,
+            "defenders": 1,
+            "attackerChoice": "max",
+            "defenderChoice": 1,
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 42,
+              "defenderHit": 126,
+              "attackerBurst": 61,
+              "defenderBurst": 2975,
+              "attackerHitsToKill": 60,
+              "defenderHitsToKill": 8,
+              "attackerDps": 32,
+              "defenderDps": 133.9,
+              "attackerTimeToKill": 78,
+              "defenderTimeToKill": 7,
+              "attackerBleed": 0,
+              "defenderBleed": 0,
+              "attackerBleedOutpacesHeal": false,
+              "defenderBleedOutpacesHeal": false
+            },
+            "verdict": "defender-advantage",
+            "sim": {
+              "winner": "defender",
+              "seconds": 8,
+              "attackersLeft": 0,
+              "defendersLeft": 1,
+              "attackerHpShare": 0,
+              "defenderHpShare": 0.9,
+              "firstDown": {
+                "side": "attacker",
+                "seconds": 7.5
+              }
+            },
+            "label": "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
+            "detail": "1 attacker vs 1 defender",
+            "attackerCombatWeight": 5500,
+            "targetCombatWeight": 9000,
+            "attackerGroupLimit": 1,
+            "targetDefenderLimit": 1,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "defender-advantage",
+              "label": "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
+              "attackers": 1,
+              "defenders": 1
+            }
+          },
+          "attackerId": "therizinosaurus",
+          "targetId": "argentinosaurus",
+          "core": {
+            "direction": "threat",
+            "attackerName": "Therizinosaurus",
+            "targetName": "Argentinosaurus",
+            "chaseVerdict": "attacker-faster",
+            "chaseLabel": "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
+            "baseScore": 56,
+            "scoreCap": null,
+            "conditional": true,
+            "explicit": true,
+            "relationKind": "conditional",
+            "summaryLead": "Therizinosaurus is linked by a specific profile rule."
+          },
+          "tags": [
+            "dangerous-defender"
+          ],
+          "evidence": [
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Engagement Limits",
+              "text": "Territory Challenges toward other species Therizinosaurus females will territory challenge any herbivorous species that is not Struthiomimus or Argentinosaurus who is within their claimed territory."
+            },
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Engagement Limits",
+              "text": "Argentinosaurus may be challenged under specific circumstances."
             }
           ],
           "confidence": "profile-specific"
@@ -21058,36 +21057,6 @@
           "engagementLimit": 2,
           "engagementUnlimited": false
         },
-        "therizinosaurus": {
-          "id": "therizinosaurus",
-          "name": "Therizinosaurus",
-          "cw": 5500,
-          "hp": 1000,
-          "armor": 1.1,
-          "dps": 68,
-          "primary": {
-            "label": "Claw Attack",
-            "damage": 90,
-            "cooldown": 1.5
-          },
-          "burst": {
-            "label": "Claw Charged Attack",
-            "damage": 130,
-            "cooldown": 5,
-            "situational": false
-          },
-          "attacks": [
-            "Claw Attack",
-            "Claw Charged Attack"
-          ],
-          "bleedPerSecond": 0,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 1,
-          "huntUnlimited": false,
-          "engagementLimit": 2,
-          "engagementUnlimited": false
-        },
         "giganotosaurus": {
           "id": "giganotosaurus",
           "name": "Giganotosaurus",
@@ -21112,6 +21081,36 @@
             "Charged Bite"
           ],
           "bleedPerSecond": 0.142,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 1,
+          "huntUnlimited": false,
+          "engagementLimit": 2,
+          "engagementUnlimited": false
+        },
+        "therizinosaurus": {
+          "id": "therizinosaurus",
+          "name": "Therizinosaurus",
+          "cw": 5500,
+          "hp": 1000,
+          "armor": 1.1,
+          "dps": 68,
+          "primary": {
+            "label": "Claw Attack",
+            "damage": 90,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Claw Charged Attack",
+            "damage": 130,
+            "cooldown": 5,
+            "situational": false
+          },
+          "attacks": [
+            "Claw Attack",
+            "Claw Charged Attack"
+          ],
+          "bleedPerSecond": 0,
           "bleedHealRate": 0.032,
           "estimated": false,
           "huntLimit": 1,
@@ -66341,6 +66340,134 @@
           "confidence": "profile-specific"
         },
         {
+          "id": "therizinosaurus",
+          "name": "Therizinosaurus",
+          "family": "therizinosaurus",
+          "direction": "threat",
+          "band": "severe",
+          "kind": "territorial-rival",
+          "headline": "Therizinosaurus can create a very narrow escape window",
+          "summary": "Therizinosaurus is linked by a specific profile rule. The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land. 1 Therizinosaurus vs 1 Giganotosaurus: the Therizinosaurus side wins in about 16 s with 39% of its health left.",
+          "score": 83,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": true,
+            "reason": "The profile names a direct aggression or rivalry rule."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "attacker-edge",
+            "attackerSpeed": 850,
+            "targetSpeed": 850,
+            "speedMarginPct": 0,
+            "attackerDurationSeconds": 68.966,
+            "targetDurationSeconds": 50,
+            "durationMarginPct": 37.9,
+            "label": "The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land."
+          },
+          "encounter": {
+            "level": "possible",
+            "sharedRegions": [
+              "steep-run",
+              "cedrus-forest",
+              "cliff-edge-falls"
+            ],
+            "overlap": 0.273,
+            "label": "They overlap in 3 mapped areas, so the matchup is situational."
+          },
+          "facts": [
+            "The profile names a direct aggression or rivalry rule.",
+            "The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land.",
+            "1 Therizinosaurus vs 1 Giganotosaurus: the Therizinosaurus side wins in about 16 s with 39% of its health left.",
+            "They overlap in 3 mapped areas, so the matchup is situational.",
+            "One-on-one, a Therizinosaurus claw attack lands 82 on Giganotosaurus (13 to kill); a Giganotosaurus bite lands 41 back (25 to kill)."
+          ],
+          "fight": {
+            "attackers": 1,
+            "defenders": 1,
+            "attackerChoice": "max",
+            "defenderChoice": 1,
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 82,
+              "defenderHit": 41,
+              "attackerBurst": 118,
+              "defenderBurst": 82,
+              "attackerHitsToKill": 13,
+              "defenderHitsToKill": 25,
+              "attackerDps": 61.8,
+              "defenderDps": 37.7,
+              "attackerTimeToKill": 16,
+              "defenderTimeToKill": 27,
+              "attackerBleed": 0,
+              "defenderBleed": 0.142,
+              "attackerBleedOutpacesHeal": false,
+              "defenderBleedOutpacesHeal": true
+            },
+            "verdict": "attacker-advantage",
+            "sim": {
+              "winner": "attacker",
+              "seconds": 16,
+              "attackersLeft": 1,
+              "defendersLeft": 0,
+              "attackerHpShare": 0.39,
+              "defenderHpShare": 0,
+              "firstDown": {
+                "side": "defender",
+                "seconds": 16.25
+              }
+            },
+            "label": "1 Therizinosaurus vs 1 Giganotosaurus: the Therizinosaurus side wins in about 16 s with 39% of its health left.",
+            "detail": "1 attacker vs 1 defender",
+            "attackerCombatWeight": 5500,
+            "targetCombatWeight": 5500,
+            "attackerGroupLimit": 1,
+            "targetDefenderLimit": 2,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "defender-advantage",
+              "label": "1 Therizinosaurus vs 2 Giganotosaurus: the Giganotosaurus side wins in about 14 s with 58% of its health left.",
+              "attackers": 1,
+              "defenders": 2
+            }
+          },
+          "attackerId": "therizinosaurus",
+          "targetId": "giganotosaurus",
+          "core": {
+            "direction": "threat",
+            "attackerName": "Therizinosaurus",
+            "targetName": "Giganotosaurus",
+            "chaseVerdict": "attacker-edge",
+            "chaseLabel": "The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land.",
+            "baseScore": 65,
+            "scoreCap": null,
+            "conditional": false,
+            "explicit": true,
+            "relationKind": "territorial-rival",
+            "summaryLead": "Therizinosaurus is linked by a specific profile rule."
+          },
+          "tags": [
+            "dangerous-defender"
+          ],
+          "evidence": [
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Quick View",
+              "text": "Female Therizinosaurus have competition with Apex terrestrial carnivores (Tyrannosaurus, Giganotosaurus, and Tyrannotitan), and will not tolerate them in their territory. Males, on the other hand, prefer to avoid them."
+            },
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Engagement Limits",
+              "text": "Rivalry with Apex Terrestrial Carnivores Once spotting one of these rivals (Tyrannosaurus, Giganotosaurus, and Tyrannotitan) within their territory, female Therizinosaurus must immediately territory challenge them or leave the POI."
+            }
+          ],
+          "confidence": "profile-specific"
+        },
+        {
           "id": "tyrannosaurus",
           "name": "Tyrannosaurus",
           "family": "tyrannosaurus",
@@ -66816,124 +66943,6 @@
           },
           "tags": [
             "ambush"
-          ],
-          "evidence": [],
-          "confidence": "derived"
-        },
-        {
-          "id": "maip",
-          "name": "Maip",
-          "family": "maip",
-          "direction": "threat",
-          "band": "severe",
-          "kind": "predator",
-          "headline": "Maip can create a very narrow escape window",
-          "summary": "Maip is inside the legal hunt range. Maip is 21% faster on land; a clean escape is unlikely once spotted. 3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
-          "score": 89,
-          "visible": true,
-          "intent": {
-            "allowed": true,
-            "explicit": false,
-            "reason": "Its profile permits hunting through Apex tier."
-          },
-          "chase": {
-            "mode": "land",
-            "verdict": "attacker-faster",
-            "attackerSpeed": 1025,
-            "targetSpeed": 850,
-            "speedMarginPct": 20.6,
-            "attackerDurationSeconds": 90.909,
-            "targetDurationSeconds": 50,
-            "durationMarginPct": 81.8,
-            "label": "Maip is 21% faster on land; a clean escape is unlikely once spotted."
-          },
-          "encounter": {
-            "level": "frequent",
-            "sharedRegions": [
-              "steep-run",
-              "cedrus-forest",
-              "black-fern-hills",
-              "cliff-edge-falls"
-            ],
-            "overlap": 0.333,
-            "label": "4 shared mapped areas make contact plausible."
-          },
-          "facts": [
-            "Its profile permits hunting through Apex tier.",
-            "Maip is 21% faster on land; a clean escape is unlikely once spotted.",
-            "3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
-            "4 shared mapped areas make contact plausible.",
-            "One-on-one, a Maip claw lands 40 on Giganotosaurus (26 to kill); a Giganotosaurus bite lands 62 back (11 to kill).",
-            "Maip's bleed builds faster than Giganotosaurus heals it, blocks its healing and ignores armour; that pressure comes on top of the direct damage."
-          ],
-          "fight": {
-            "attackers": 3,
-            "defenders": 1,
-            "attackerChoice": "max",
-            "defenderChoice": 1,
-            "bleed": "off",
-            "duel": {
-              "attackerHit": 40,
-              "defenderHit": 62,
-              "attackerBurst": 60,
-              "defenderBurst": 124,
-              "attackerHitsToKill": 26,
-              "defenderHitsToKill": 11,
-              "attackerDps": 30.4,
-              "defenderDps": 57.1,
-              "attackerTimeToKill": 33,
-              "defenderTimeToKill": 11,
-              "attackerBleed": 0.231,
-              "defenderBleed": 0.195,
-              "attackerBleedOutpacesHeal": true,
-              "defenderBleedOutpacesHeal": true
-            },
-            "verdict": "attacker-advantage",
-            "sim": {
-              "winner": "attacker",
-              "seconds": 11,
-              "attackersLeft": 3,
-              "defendersLeft": 0,
-              "attackerHpShare": 0.68,
-              "defenderHpShare": 0,
-              "firstDown": {
-                "side": "defender",
-                "seconds": 11
-              }
-            },
-            "label": "3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
-            "detail": "3 attackers vs 1 defender",
-            "attackerCombatWeight": 4000,
-            "targetCombatWeight": 5500,
-            "attackerGroupLimit": 3,
-            "targetDefenderLimit": 2,
-            "attackerGroupUnlimited": false,
-            "targetDefendersUnlimited": false,
-            "legal": {
-              "verdict": "defender-advantage",
-              "label": "3 Maip vs 2 Giganotosaurus: the Giganotosaurus side wins in about 19 s with 46% of its health left.",
-              "attackers": 3,
-              "defenders": 2
-            }
-          },
-          "attackerId": "maip",
-          "targetId": "giganotosaurus",
-          "core": {
-            "direction": "threat",
-            "attackerName": "Maip",
-            "targetName": "Giganotosaurus",
-            "chaseVerdict": "attacker-faster",
-            "chaseLabel": "Maip is 21% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 71,
-            "scoreCap": null,
-            "conditional": false,
-            "explicit": false,
-            "relationKind": null,
-            "summaryLead": "Maip is inside the legal hunt range."
-          },
-          "tags": [
-            "bleed",
-            "endurance"
           ],
           "evidence": [],
           "confidence": "derived"
@@ -67917,6 +67926,124 @@
       "reserve": {
         "threats": [
           {
+            "id": "maip",
+            "name": "Maip",
+            "family": "maip",
+            "direction": "threat",
+            "band": "severe",
+            "kind": "predator",
+            "headline": "Maip can create a very narrow escape window",
+            "summary": "Maip is inside the legal hunt range. Maip is 21% faster on land; a clean escape is unlikely once spotted. 3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
+            "score": 89,
+            "visible": true,
+            "intent": {
+              "allowed": true,
+              "explicit": false,
+              "reason": "Its profile permits hunting through Apex tier."
+            },
+            "chase": {
+              "mode": "land",
+              "verdict": "attacker-faster",
+              "attackerSpeed": 1025,
+              "targetSpeed": 850,
+              "speedMarginPct": 20.6,
+              "attackerDurationSeconds": 90.909,
+              "targetDurationSeconds": 50,
+              "durationMarginPct": 81.8,
+              "label": "Maip is 21% faster on land; a clean escape is unlikely once spotted."
+            },
+            "encounter": {
+              "level": "frequent",
+              "sharedRegions": [
+                "steep-run",
+                "cedrus-forest",
+                "black-fern-hills",
+                "cliff-edge-falls"
+              ],
+              "overlap": 0.333,
+              "label": "4 shared mapped areas make contact plausible."
+            },
+            "facts": [
+              "Its profile permits hunting through Apex tier.",
+              "Maip is 21% faster on land; a clean escape is unlikely once spotted.",
+              "3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
+              "4 shared mapped areas make contact plausible.",
+              "One-on-one, a Maip claw lands 40 on Giganotosaurus (26 to kill); a Giganotosaurus bite lands 62 back (11 to kill).",
+              "Maip's bleed builds faster than Giganotosaurus heals it, blocks its healing and ignores armour; that pressure comes on top of the direct damage."
+            ],
+            "fight": {
+              "attackers": 3,
+              "defenders": 1,
+              "attackerChoice": "max",
+              "defenderChoice": 1,
+              "bleed": "off",
+              "duel": {
+                "attackerHit": 40,
+                "defenderHit": 62,
+                "attackerBurst": 60,
+                "defenderBurst": 124,
+                "attackerHitsToKill": 26,
+                "defenderHitsToKill": 11,
+                "attackerDps": 30.4,
+                "defenderDps": 57.1,
+                "attackerTimeToKill": 33,
+                "defenderTimeToKill": 11,
+                "attackerBleed": 0.231,
+                "defenderBleed": 0.195,
+                "attackerBleedOutpacesHeal": true,
+                "defenderBleedOutpacesHeal": true
+              },
+              "verdict": "attacker-advantage",
+              "sim": {
+                "winner": "attacker",
+                "seconds": 11,
+                "attackersLeft": 3,
+                "defendersLeft": 0,
+                "attackerHpShare": 0.68,
+                "defenderHpShare": 0,
+                "firstDown": {
+                  "side": "defender",
+                  "seconds": 11
+                }
+              },
+              "label": "3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
+              "detail": "3 attackers vs 1 defender",
+              "attackerCombatWeight": 4000,
+              "targetCombatWeight": 5500,
+              "attackerGroupLimit": 3,
+              "targetDefenderLimit": 2,
+              "attackerGroupUnlimited": false,
+              "targetDefendersUnlimited": false,
+              "legal": {
+                "verdict": "defender-advantage",
+                "label": "3 Maip vs 2 Giganotosaurus: the Giganotosaurus side wins in about 19 s with 46% of its health left.",
+                "attackers": 3,
+                "defenders": 2
+              }
+            },
+            "attackerId": "maip",
+            "targetId": "giganotosaurus",
+            "core": {
+              "direction": "threat",
+              "attackerName": "Maip",
+              "targetName": "Giganotosaurus",
+              "chaseVerdict": "attacker-faster",
+              "chaseLabel": "Maip is 21% faster on land; a clean escape is unlikely once spotted.",
+              "baseScore": 71,
+              "scoreCap": null,
+              "conditional": false,
+              "explicit": false,
+              "relationKind": null,
+              "summaryLead": "Maip is inside the legal hunt range."
+            },
+            "tags": [
+              "bleed",
+              "endurance"
+            ],
+            "evidence": [],
+            "confidence": "derived"
+          },
+          {
             "id": "torvosaurus",
             "name": "Torvosaurus",
             "family": "torvosaurus",
@@ -68488,122 +68615,6 @@
               "summaryLead": "Concavenator is inside the legal hunt range."
             },
             "tags": [],
-            "evidence": [],
-            "confidence": "derived"
-          },
-          {
-            "id": "latenivenatrix",
-            "name": "Latenivenatrix",
-            "family": "latenivenatrix",
-            "direction": "threat",
-            "band": "high",
-            "kind": "predator",
-            "headline": "Latenivenatrix can create a real pursuit problem",
-            "summary": "Latenivenatrix is inside the legal hunt range. Latenivenatrix is 26% faster on land; a clean escape is unlikely once spotted. 8 Latenivenatrix vs 1 Giganotosaurus: the Latenivenatrix side wins in about 22 s with 12% of its health left, too narrow to call.",
-            "score": 64,
-            "visible": true,
-            "intent": {
-              "allowed": true,
-              "explicit": false,
-              "reason": "Its profile permits hunting through Apex tier."
-            },
-            "chase": {
-              "mode": "land",
-              "verdict": "attacker-faster",
-              "attackerSpeed": 1075,
-              "targetSpeed": 850,
-              "speedMarginPct": 26.5,
-              "attackerDurationSeconds": 250,
-              "targetDurationSeconds": 50,
-              "durationMarginPct": 400,
-              "label": "Latenivenatrix is 26% faster on land; a clean escape is unlikely once spotted."
-            },
-            "encounter": {
-              "level": "possible",
-              "sharedRegions": [
-                "steep-run",
-                "cedrus-forest",
-                "cliff-edge-falls"
-              ],
-              "overlap": 0.214,
-              "label": "They overlap in 3 mapped areas, so the matchup is situational."
-            },
-            "facts": [
-              "Its profile permits hunting through Apex tier.",
-              "Latenivenatrix is 26% faster on land; a clean escape is unlikely once spotted.",
-              "8 Latenivenatrix vs 1 Giganotosaurus: the Latenivenatrix side wins in about 22 s with 12% of its health left, too narrow to call.",
-              "They overlap in 3 mapped areas, so the matchup is situational.",
-              "One-on-one, a Latenivenatrix bite lands 9 on Giganotosaurus (109 to kill); a Giganotosaurus bite lands 177 back (3 to kill).",
-              "Its maximum hunting setup includes 2 Achillobator companions; the model never assumes an unlimited swarm."
-            ],
-            "fight": {
-              "attackers": 8,
-              "defenders": 1,
-              "attackerChoice": "max",
-              "defenderChoice": 1,
-              "bleed": "off",
-              "duel": {
-                "attackerHit": 9,
-                "defenderHit": 177,
-                "attackerBurst": 21,
-                "defenderBurst": 354,
-                "attackerHitsToKill": 109,
-                "defenderHitsToKill": 3,
-                "attackerDps": 9.3,
-                "defenderDps": 163,
-                "attackerTimeToKill": 108,
-                "defenderTimeToKill": 3,
-                "attackerBleed": 0,
-                "defenderBleed": 0.558,
-                "attackerBleedOutpacesHeal": false,
-                "defenderBleedOutpacesHeal": true
-              },
-              "verdict": "close",
-              "sim": {
-                "winner": "attacker",
-                "seconds": 22,
-                "attackersLeft": 1,
-                "defendersLeft": 0,
-                "attackerHpShare": 0.12,
-                "defenderHpShare": 0,
-                "firstDown": {
-                  "side": "attacker",
-                  "seconds": 3.25
-                }
-              },
-              "label": "8 Latenivenatrix vs 1 Giganotosaurus: the Latenivenatrix side wins in about 22 s with 12% of its health left, too narrow to call.",
-              "detail": "8 attackers vs 1 defender",
-              "attackerCombatWeight": 1400,
-              "targetCombatWeight": 5500,
-              "attackerGroupLimit": 8,
-              "targetDefenderLimit": 2,
-              "attackerGroupUnlimited": false,
-              "targetDefendersUnlimited": false,
-              "legal": {
-                "verdict": "defender-advantage",
-                "label": "8 Latenivenatrix vs 2 Giganotosaurus: the Giganotosaurus side wins in about 13 s with 74% of its health left.",
-                "attackers": 8,
-                "defenders": 2
-              }
-            },
-            "attackerId": "latenivenatrix",
-            "targetId": "giganotosaurus",
-            "core": {
-              "direction": "threat",
-              "attackerName": "Latenivenatrix",
-              "targetName": "Giganotosaurus",
-              "chaseVerdict": "attacker-faster",
-              "chaseLabel": "Latenivenatrix is 26% faster on land; a clean escape is unlikely once spotted.",
-              "baseScore": 56,
-              "scoreCap": null,
-              "conditional": false,
-              "explicit": false,
-              "relationKind": null,
-              "summaryLead": "Latenivenatrix is inside the legal hunt range."
-            },
-            "tags": [
-              "pounce"
-            ],
             "evidence": [],
             "confidence": "derived"
           }
@@ -69256,6 +69267,36 @@
           "engagementLimit": 2,
           "engagementUnlimited": false
         },
+        "therizinosaurus": {
+          "id": "therizinosaurus",
+          "name": "Therizinosaurus",
+          "cw": 5500,
+          "hp": 1000,
+          "armor": 1.1,
+          "dps": 68,
+          "primary": {
+            "label": "Claw Attack",
+            "damage": 90,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Claw Charged Attack",
+            "damage": 130,
+            "cooldown": 5,
+            "situational": false
+          },
+          "attacks": [
+            "Claw Attack",
+            "Claw Charged Attack"
+          ],
+          "bleedPerSecond": 0,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 1,
+          "huntUnlimited": false,
+          "engagementLimit": 2,
+          "engagementUnlimited": false
+        },
         "tyrannosaurus": {
           "id": "tyrannosaurus",
           "name": "Tyrannosaurus",
@@ -69372,36 +69413,6 @@
           "bleedPerSecond": 0.113,
           "bleedHealRate": 0.032,
           "estimated": false,
-          "huntLimit": 3,
-          "huntUnlimited": false,
-          "engagementLimit": 3,
-          "engagementUnlimited": false
-        },
-        "maip": {
-          "id": "maip",
-          "name": "Maip",
-          "cw": 4000,
-          "hp": 650,
-          "armor": 1,
-          "dps": 46,
-          "primary": {
-            "label": "Claw",
-            "damage": 60,
-            "cooldown": 1.5
-          },
-          "burst": {
-            "label": "Claw Charged",
-            "damage": 90,
-            "cooldown": 5,
-            "situational": false
-          },
-          "attacks": [
-            "Claw",
-            "Claw Charged"
-          ],
-          "bleedPerSecond": 0.317,
-          "bleedHealRate": 0.032,
-          "estimated": true,
           "huntLimit": 3,
           "huntUnlimited": false,
           "engagementLimit": 3,
@@ -69586,6 +69597,36 @@
           "engagementLimit": 10,
           "engagementUnlimited": false
         },
+        "maip": {
+          "id": "maip",
+          "name": "Maip",
+          "cw": 4000,
+          "hp": 650,
+          "armor": 1,
+          "dps": 46,
+          "primary": {
+            "label": "Claw",
+            "damage": 60,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Claw Charged",
+            "damage": 90,
+            "cooldown": 5,
+            "situational": false
+          },
+          "attacks": [
+            "Claw",
+            "Claw Charged"
+          ],
+          "bleedPerSecond": 0.317,
+          "bleedHealRate": 0.032,
+          "estimated": true,
+          "huntLimit": 3,
+          "huntUnlimited": false,
+          "engagementLimit": 3,
+          "engagementUnlimited": false
+        },
         "torvosaurus": {
           "id": "torvosaurus",
           "name": "Torvosaurus",
@@ -69737,35 +69778,6 @@
           "huntLimit": 4,
           "huntUnlimited": false,
           "engagementLimit": 4,
-          "engagementUnlimited": false
-        },
-        "latenivenatrix": {
-          "id": "latenivenatrix",
-          "name": "Latenivenatrix",
-          "cw": 1400,
-          "hp": 500,
-          "armor": 1,
-          "dps": 40,
-          "primary": {
-            "label": "Bite",
-            "damage": 40,
-            "cooldown": 1
-          },
-          "burst": {
-            "label": "Shred",
-            "damage": 90,
-            "cooldown": 1.5,
-            "situational": true
-          },
-          "attacks": [
-            "Bite"
-          ],
-          "bleedPerSecond": 0,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 8,
-          "huntUnlimited": false,
-          "engagementLimit": 6,
           "engagementUnlimited": false
         },
         "amargasaurus": {
@@ -148662,135 +148674,8 @@
     "struthiomimus": {
       "schemaVersion": 3,
       "speedKnown": true,
-      "summary": "Played solo against their full legal groups, Struthiomimus has 3 high-priority matchups where fight maths, pursuit and profile intent align. Against 6 listed threats, speed still provides a reliable disengage option.",
+      "summary": "Played solo against their full legal groups, Struthiomimus has 2 high-priority matchups where fight maths, pursuit and profile intent align. Against 6 listed threats, speed still provides a reliable disengage option.",
       "threats": [
-        {
-          "id": "therizinosaurus",
-          "name": "Therizinosaurus",
-          "family": "therizinosaurus",
-          "direction": "threat",
-          "band": "high",
-          "kind": "territorial-rival",
-          "headline": "Therizinosaurus can create a real pursuit problem",
-          "summary": "Therizinosaurus is linked by a specific profile rule. Struthiomimus is 26% faster on land and can normally refuse this fight. 1 Therizinosaurus vs 1 Struthiomimus: the Therizinosaurus side wins in about 2 s with 99% of its health left.",
-          "score": 65,
-          "visible": true,
-          "intent": {
-            "allowed": true,
-            "explicit": true,
-            "reason": "The profile names a direct aggression or rivalry rule."
-          },
-          "chase": {
-            "mode": "land",
-            "verdict": "target-can-disengage",
-            "attackerSpeed": 850,
-            "targetSpeed": 1150,
-            "speedMarginPct": -26.1,
-            "attackerDurationSeconds": 68.966,
-            "targetDurationSeconds": 323,
-            "durationMarginPct": -78.6,
-            "label": "Struthiomimus is 26% faster on land and can normally refuse this fight."
-          },
-          "encounter": {
-            "level": "frequent",
-            "sharedRegions": [
-              "steep-run",
-              "cedrus-forest",
-              "stillwater-bog",
-              "cliff-edge-falls",
-              "east-passage",
-              "redwoods",
-              "hollow-hills",
-              "wollemi-forest"
-            ],
-            "overlap": 0.4,
-            "label": "8 shared mapped areas make contact plausible."
-          },
-          "facts": [
-            "The profile names a direct aggression or rivalry rule.",
-            "Struthiomimus is 26% faster on land and can normally refuse this fight.",
-            "1 Therizinosaurus vs 1 Struthiomimus: the Therizinosaurus side wins in about 2 s with 99% of its health left.",
-            "8 shared mapped areas make contact plausible.",
-            "One-on-one, a Therizinosaurus claw attack lands 354 on Struthiomimus (2 to kill); a Struthiomimus kick lands 12 back (87 to kill)."
-          ],
-          "fight": {
-            "attackers": 1,
-            "defenders": 1,
-            "attackerChoice": "max",
-            "defenderChoice": 1,
-            "bleed": "off",
-            "duel": {
-              "attackerHit": 354,
-              "defenderHit": 12,
-              "attackerBurst": 511,
-              "defenderBurst": 12,
-              "attackerHitsToKill": 2,
-              "defenderHitsToKill": 87,
-              "attackerDps": 267.1,
-              "defenderDps": 5.8,
-              "attackerTimeToKill": 2,
-              "defenderTimeToKill": 173,
-              "attackerBleed": 0,
-              "defenderBleed": 0.127,
-              "attackerBleedOutpacesHeal": false,
-              "defenderBleedOutpacesHeal": true
-            },
-            "verdict": "attacker-advantage",
-            "sim": {
-              "winner": "attacker",
-              "seconds": 2,
-              "attackersLeft": 1,
-              "defendersLeft": 0,
-              "attackerHpShare": 0.99,
-              "defenderHpShare": 0,
-              "firstDown": {
-                "side": "defender",
-                "seconds": 1.75
-              }
-            },
-            "label": "1 Therizinosaurus vs 1 Struthiomimus: the Therizinosaurus side wins in about 2 s with 99% of its health left.",
-            "detail": "1 attacker vs 1 defender",
-            "attackerCombatWeight": 5500,
-            "targetCombatWeight": 1400,
-            "attackerGroupLimit": 1,
-            "targetDefenderLimit": 5,
-            "attackerGroupUnlimited": false,
-            "targetDefendersUnlimited": false,
-            "legal": {
-              "verdict": "attacker-advantage",
-              "label": "1 Therizinosaurus vs 5 Struthiomimus: the Therizinosaurus side wins in about 9 s with 85% of its health left.",
-              "attackers": 1,
-              "defenders": 5
-            }
-          },
-          "attackerId": "therizinosaurus",
-          "targetId": "struthiomimus",
-          "core": {
-            "direction": "threat",
-            "attackerName": "Therizinosaurus",
-            "targetName": "Struthiomimus",
-            "chaseVerdict": "target-can-disengage",
-            "chaseLabel": "Struthiomimus is 26% faster on land and can normally refuse this fight.",
-            "baseScore": 47,
-            "scoreCap": null,
-            "conditional": false,
-            "explicit": true,
-            "relationKind": "territorial-rival",
-            "summaryLead": "Therizinosaurus is linked by a specific profile rule."
-          },
-          "tags": [
-            "dangerous-defender"
-          ],
-          "evidence": [
-            {
-              "profileId": "therizinosaurus",
-              "profileName": "Therizinosaurus",
-              "section": "Engagement Limits",
-              "text": "Therizinosaurus do not challenge Struthiomimus over resources."
-            }
-          ],
-          "confidence": "profile-specific"
-        },
         {
           "id": "microraptor-gui",
           "name": "Microraptor (Gui)",
@@ -149717,6 +149602,129 @@
           ],
           "evidence": [],
           "confidence": "derived"
+        },
+        {
+          "id": "daspletosaurus",
+          "name": "Daspletosaurus",
+          "family": "daspletosaurus",
+          "direction": "threat",
+          "band": "conditional",
+          "kind": "predator",
+          "headline": "Daspletosaurus matters only if it gets the right opening",
+          "summary": "Daspletosaurus is inside the legal hunt range. Struthiomimus is 11% faster on land and can normally refuse this fight. 1 Daspletosaurus vs 1 Struthiomimus: the Daspletosaurus side wins in about 4 s with 93% of its health left.",
+          "score": 56,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": false,
+            "reason": "Its profile permits hunting through Apex tier."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "target-can-disengage",
+            "attackerSpeed": 1025,
+            "targetSpeed": 1150,
+            "speedMarginPct": -10.9,
+            "attackerDurationSeconds": 91,
+            "targetDurationSeconds": 323,
+            "durationMarginPct": -71.8,
+            "label": "Struthiomimus is 11% faster on land and can normally refuse this fight."
+          },
+          "encounter": {
+            "level": "frequent",
+            "sharedRegions": [
+              "steep-run",
+              "cedrus-forest",
+              "black-fern-hills",
+              "cliff-edge-falls",
+              "crag-bluffs",
+              "east-passage",
+              "redwoods",
+              "wind-tunnels",
+              "hollow-hills",
+              "wollemi-forest"
+            ],
+            "overlap": 0.5,
+            "label": "10 shared mapped areas make contact plausible."
+          },
+          "facts": [
+            "Its profile permits hunting through Apex tier.",
+            "Struthiomimus is 11% faster on land and can normally refuse this fight.",
+            "1 Daspletosaurus vs 1 Struthiomimus: the Daspletosaurus side wins in about 4 s with 93% of its health left.",
+            "10 shared mapped areas make contact plausible.",
+            "One-on-one, a Daspletosaurus bite lands 150 on Struthiomimus (3 to kill); a Struthiomimus kick lands 20 back (30 to kill).",
+            "Daspletosaurus has an explicit ambush style, so raw top speed understates the opening danger."
+          ],
+          "fight": {
+            "attackers": 1,
+            "defenders": 1,
+            "attackerChoice": "max",
+            "defenderChoice": 1,
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 150,
+              "defenderHit": 20,
+              "attackerBurst": 225,
+              "defenderBurst": 20,
+              "attackerHitsToKill": 3,
+              "defenderHitsToKill": 30,
+              "attackerDps": 115.6,
+              "defenderDps": 10,
+              "attackerTimeToKill": 4,
+              "defenderTimeToKill": 60,
+              "attackerBleed": 0,
+              "defenderBleed": 0.2,
+              "attackerBleedOutpacesHeal": false,
+              "defenderBleedOutpacesHeal": true
+            },
+            "verdict": "attacker-advantage",
+            "sim": {
+              "winner": "attacker",
+              "seconds": 4,
+              "attackersLeft": 1,
+              "defendersLeft": 0,
+              "attackerHpShare": 0.93,
+              "defenderHpShare": 0,
+              "firstDown": {
+                "side": "defender",
+                "seconds": 4
+              }
+            },
+            "label": "1 Daspletosaurus vs 1 Struthiomimus: the Daspletosaurus side wins in about 4 s with 93% of its health left.",
+            "detail": "1 attacker vs 1 defender",
+            "attackerCombatWeight": 3500,
+            "targetCombatWeight": 1400,
+            "attackerGroupLimit": 1,
+            "targetDefenderLimit": 5,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "close",
+              "label": "1 Daspletosaurus vs 5 Struthiomimus: the Daspletosaurus side wins in about 20 s with 2% of its health left, too narrow to call.",
+              "attackers": 1,
+              "defenders": 5
+            }
+          },
+          "attackerId": "daspletosaurus",
+          "targetId": "struthiomimus",
+          "core": {
+            "direction": "threat",
+            "attackerName": "Daspletosaurus",
+            "targetName": "Struthiomimus",
+            "chaseVerdict": "target-can-disengage",
+            "chaseLabel": "Struthiomimus is 11% faster on land and can normally refuse this fight.",
+            "baseScore": 38,
+            "scoreCap": null,
+            "conditional": true,
+            "explicit": false,
+            "relationKind": null,
+            "summaryLead": "Daspletosaurus is inside the legal hunt range."
+          },
+          "tags": [
+            "ambush"
+          ],
+          "evidence": [],
+          "confidence": "derived"
         }
       ],
       "opportunities": [
@@ -149984,129 +149992,6 @@
       ],
       "reserve": {
         "threats": [
-          {
-            "id": "daspletosaurus",
-            "name": "Daspletosaurus",
-            "family": "daspletosaurus",
-            "direction": "threat",
-            "band": "conditional",
-            "kind": "predator",
-            "headline": "Daspletosaurus matters only if it gets the right opening",
-            "summary": "Daspletosaurus is inside the legal hunt range. Struthiomimus is 11% faster on land and can normally refuse this fight. 1 Daspletosaurus vs 1 Struthiomimus: the Daspletosaurus side wins in about 4 s with 93% of its health left.",
-            "score": 56,
-            "visible": true,
-            "intent": {
-              "allowed": true,
-              "explicit": false,
-              "reason": "Its profile permits hunting through Apex tier."
-            },
-            "chase": {
-              "mode": "land",
-              "verdict": "target-can-disengage",
-              "attackerSpeed": 1025,
-              "targetSpeed": 1150,
-              "speedMarginPct": -10.9,
-              "attackerDurationSeconds": 91,
-              "targetDurationSeconds": 323,
-              "durationMarginPct": -71.8,
-              "label": "Struthiomimus is 11% faster on land and can normally refuse this fight."
-            },
-            "encounter": {
-              "level": "frequent",
-              "sharedRegions": [
-                "steep-run",
-                "cedrus-forest",
-                "black-fern-hills",
-                "cliff-edge-falls",
-                "crag-bluffs",
-                "east-passage",
-                "redwoods",
-                "wind-tunnels",
-                "hollow-hills",
-                "wollemi-forest"
-              ],
-              "overlap": 0.5,
-              "label": "10 shared mapped areas make contact plausible."
-            },
-            "facts": [
-              "Its profile permits hunting through Apex tier.",
-              "Struthiomimus is 11% faster on land and can normally refuse this fight.",
-              "1 Daspletosaurus vs 1 Struthiomimus: the Daspletosaurus side wins in about 4 s with 93% of its health left.",
-              "10 shared mapped areas make contact plausible.",
-              "One-on-one, a Daspletosaurus bite lands 150 on Struthiomimus (3 to kill); a Struthiomimus kick lands 20 back (30 to kill).",
-              "Daspletosaurus has an explicit ambush style, so raw top speed understates the opening danger."
-            ],
-            "fight": {
-              "attackers": 1,
-              "defenders": 1,
-              "attackerChoice": "max",
-              "defenderChoice": 1,
-              "bleed": "off",
-              "duel": {
-                "attackerHit": 150,
-                "defenderHit": 20,
-                "attackerBurst": 225,
-                "defenderBurst": 20,
-                "attackerHitsToKill": 3,
-                "defenderHitsToKill": 30,
-                "attackerDps": 115.6,
-                "defenderDps": 10,
-                "attackerTimeToKill": 4,
-                "defenderTimeToKill": 60,
-                "attackerBleed": 0,
-                "defenderBleed": 0.2,
-                "attackerBleedOutpacesHeal": false,
-                "defenderBleedOutpacesHeal": true
-              },
-              "verdict": "attacker-advantage",
-              "sim": {
-                "winner": "attacker",
-                "seconds": 4,
-                "attackersLeft": 1,
-                "defendersLeft": 0,
-                "attackerHpShare": 0.93,
-                "defenderHpShare": 0,
-                "firstDown": {
-                  "side": "defender",
-                  "seconds": 4
-                }
-              },
-              "label": "1 Daspletosaurus vs 1 Struthiomimus: the Daspletosaurus side wins in about 4 s with 93% of its health left.",
-              "detail": "1 attacker vs 1 defender",
-              "attackerCombatWeight": 3500,
-              "targetCombatWeight": 1400,
-              "attackerGroupLimit": 1,
-              "targetDefenderLimit": 5,
-              "attackerGroupUnlimited": false,
-              "targetDefendersUnlimited": false,
-              "legal": {
-                "verdict": "close",
-                "label": "1 Daspletosaurus vs 5 Struthiomimus: the Daspletosaurus side wins in about 20 s with 2% of its health left, too narrow to call.",
-                "attackers": 1,
-                "defenders": 5
-              }
-            },
-            "attackerId": "daspletosaurus",
-            "targetId": "struthiomimus",
-            "core": {
-              "direction": "threat",
-              "attackerName": "Daspletosaurus",
-              "targetName": "Struthiomimus",
-              "chaseVerdict": "target-can-disengage",
-              "chaseLabel": "Struthiomimus is 11% faster on land and can normally refuse this fight.",
-              "baseScore": 38,
-              "scoreCap": null,
-              "conditional": true,
-              "explicit": false,
-              "relationKind": null,
-              "summaryLead": "Daspletosaurus is inside the legal hunt range."
-            },
-            "tags": [
-              "ambush"
-            ],
-            "evidence": [],
-            "confidence": "derived"
-          },
           {
             "id": "yutyrannus",
             "name": "Yutyrannus",
@@ -150719,6 +150604,130 @@
             "tags": [],
             "evidence": [],
             "confidence": "derived"
+          },
+          {
+            "id": "achillobator",
+            "name": "Achillobator",
+            "family": "achillobator",
+            "direction": "threat",
+            "band": "conditional",
+            "kind": "predator",
+            "headline": "Achillobator matters only if it gets the right opening",
+            "summary": "Achillobator is inside the legal hunt range. Struthiomimus is 9% faster on land and can normally refuse this fight. 5 Achillobator vs 1 Struthiomimus: the Achillobator side wins in about 1 s with 100% of its health left.",
+            "score": 49,
+            "visible": true,
+            "intent": {
+              "allowed": true,
+              "explicit": false,
+              "reason": "Its profile permits hunting through Apex tier."
+            },
+            "chase": {
+              "mode": "land",
+              "verdict": "target-can-disengage",
+              "attackerSpeed": 1050,
+              "targetSpeed": 1150,
+              "speedMarginPct": -8.7,
+              "attackerDurationSeconds": 154,
+              "targetDurationSeconds": 323,
+              "durationMarginPct": -52.3,
+              "label": "Struthiomimus is 9% faster on land and can normally refuse this fight."
+            },
+            "encounter": {
+              "level": "frequent",
+              "sharedRegions": [
+                "steep-run",
+                "big-tree-overlook",
+                "cedrus-forest",
+                "twisted-forest",
+                "mudflats",
+                "cliff-edge-falls",
+                "east-passage",
+                "redwoods",
+                "wind-tunnels",
+                "hollow-hills",
+                "wollemi-forest"
+              ],
+              "overlap": 0.55,
+              "label": "11 shared mapped areas make contact plausible."
+            },
+            "facts": [
+              "Its profile permits hunting through Apex tier.",
+              "Struthiomimus is 9% faster on land and can normally refuse this fight.",
+              "5 Achillobator vs 1 Struthiomimus: the Achillobator side wins in about 1 s with 100% of its health left.",
+              "11 shared mapped areas make contact plausible.",
+              "One-on-one, a Achillobator bite lands 140 on Struthiomimus (4 to kill); a Struthiomimus kick lands 25 back (24 to kill).",
+              "Its maximum hunting setup includes 3 Latenivenatrix companions; the model never assumes an unlimited swarm."
+            ],
+            "fight": {
+              "attackers": 5,
+              "defenders": 1,
+              "attackerChoice": "max",
+              "defenderChoice": 1,
+              "bleed": "off",
+              "duel": {
+                "attackerHit": 140,
+                "defenderHit": 25,
+                "attackerBurst": 280,
+                "defenderBurst": 25,
+                "attackerHitsToKill": 4,
+                "defenderHitsToKill": 24,
+                "attackerDps": 100,
+                "defenderDps": 12.5,
+                "attackerTimeToKill": 5,
+                "defenderTimeToKill": 48,
+                "attackerBleed": 0,
+                "defenderBleed": 0.25,
+                "attackerBleedOutpacesHeal": false,
+                "defenderBleedOutpacesHeal": true
+              },
+              "verdict": "attacker-advantage",
+              "sim": {
+                "winner": "attacker",
+                "seconds": 1,
+                "attackersLeft": 5,
+                "defendersLeft": 0,
+                "attackerHpShare": 1,
+                "defenderHpShare": 0,
+                "firstDown": {
+                  "side": "defender",
+                  "seconds": 1
+                }
+              },
+              "label": "5 Achillobator vs 1 Struthiomimus: the Achillobator side wins in about 1 s with 100% of its health left.",
+              "detail": "5 attackers vs 1 defender",
+              "attackerCombatWeight": 2800,
+              "targetCombatWeight": 1400,
+              "attackerGroupLimit": 5,
+              "targetDefenderLimit": 5,
+              "attackerGroupUnlimited": false,
+              "targetDefendersUnlimited": false,
+              "legal": {
+                "verdict": "attacker-advantage",
+                "label": "5 Achillobator vs 5 Struthiomimus: the Achillobator side wins in about 5 s with 94% of its health left.",
+                "attackers": 5,
+                "defenders": 5
+              }
+            },
+            "attackerId": "achillobator",
+            "targetId": "struthiomimus",
+            "core": {
+              "direction": "threat",
+              "attackerName": "Achillobator",
+              "targetName": "Struthiomimus",
+              "chaseVerdict": "target-can-disengage",
+              "chaseLabel": "Struthiomimus is 9% faster on land and can normally refuse this fight.",
+              "baseScore": 31,
+              "scoreCap": null,
+              "conditional": true,
+              "explicit": false,
+              "relationKind": null,
+              "summaryLead": "Achillobator is inside the legal hunt range."
+            },
+            "tags": [
+              "pounce"
+            ],
+            "evidence": [],
+            "confidence": "derived"
           }
         ],
         "opportunities": []
@@ -150755,36 +150764,6 @@
           "huntLimit": 1,
           "huntUnlimited": false,
           "engagementLimit": 5,
-          "engagementUnlimited": false
-        },
-        "therizinosaurus": {
-          "id": "therizinosaurus",
-          "name": "Therizinosaurus",
-          "cw": 5500,
-          "hp": 1000,
-          "armor": 1.1,
-          "dps": 68,
-          "primary": {
-            "label": "Claw Attack",
-            "damage": 90,
-            "cooldown": 1.5
-          },
-          "burst": {
-            "label": "Claw Charged Attack",
-            "damage": 130,
-            "cooldown": 5,
-            "situational": false
-          },
-          "attacks": [
-            "Claw Attack",
-            "Claw Charged Attack"
-          ],
-          "bleedPerSecond": 0,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 1,
-          "huntUnlimited": false,
-          "engagementLimit": 2,
           "engagementUnlimited": false
         },
         "microraptor-gui": {
@@ -150995,6 +150974,37 @@
           "engagementLimit": 3,
           "engagementUnlimited": false
         },
+        "daspletosaurus": {
+          "id": "daspletosaurus",
+          "name": "Daspletosaurus",
+          "cw": 3500,
+          "hp": 600,
+          "armor": 1,
+          "dps": 46.25,
+          "primary": {
+            "label": "Bite",
+            "damage": 60,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Crushing Bite",
+            "damage": 90,
+            "cooldown": 8,
+            "situational": false
+          },
+          "attacks": [
+            "Bite",
+            "Crushing Bite",
+            "Bone Snap Bite"
+          ],
+          "bleedPerSecond": 0,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 1,
+          "huntUnlimited": false,
+          "engagementLimit": 3,
+          "engagementUnlimited": false
+        },
         "psittacosaurus": {
           "id": "psittacosaurus",
           "name": "Psittacosaurus",
@@ -151053,37 +151063,6 @@
           "huntLimit": 1,
           "huntUnlimited": false,
           "engagementLimit": 8,
-          "engagementUnlimited": false
-        },
-        "daspletosaurus": {
-          "id": "daspletosaurus",
-          "name": "Daspletosaurus",
-          "cw": 3500,
-          "hp": 600,
-          "armor": 1,
-          "dps": 46.25,
-          "primary": {
-            "label": "Bite",
-            "damage": 60,
-            "cooldown": 1.5
-          },
-          "burst": {
-            "label": "Crushing Bite",
-            "damage": 90,
-            "cooldown": 8,
-            "situational": false
-          },
-          "attacks": [
-            "Bite",
-            "Crushing Bite",
-            "Bone Snap Bite"
-          ],
-          "bleedPerSecond": 0,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 1,
-          "huntUnlimited": false,
-          "engagementLimit": 3,
           "engagementUnlimited": false
         },
         "yutyrannus": {
@@ -151233,6 +151212,36 @@
           "huntLimit": 8,
           "huntUnlimited": false,
           "engagementLimit": 8,
+          "engagementUnlimited": false
+        },
+        "achillobator": {
+          "id": "achillobator",
+          "name": "Achillobator",
+          "cw": 2800,
+          "hp": 600,
+          "armor": 1,
+          "dps": 50,
+          "primary": {
+            "label": "Bite",
+            "damage": 70,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Shred",
+            "damage": 140,
+            "cooldown": 1.5,
+            "situational": true
+          },
+          "attacks": [
+            "Bite",
+            "Claw Attack"
+          ],
+          "bleedPerSecond": 0,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 5,
+          "huntUnlimited": false,
+          "engagementLimit": 2,
           "engagementUnlimited": false
         }
       },
@@ -161964,15 +161973,15 @@
       ],
       "opportunities": [
         {
-          "id": "struthiomimus",
-          "name": "Struthiomimus",
-          "family": "struthiomimus",
+          "id": "tyrannotitan",
+          "name": "Tyrannotitan",
+          "family": "tyrannotitan",
           "direction": "opportunity",
           "band": "high",
           "kind": "territorial-rival",
-          "headline": "Struthiomimus can usually refuse the chase",
-          "summary": "A profile rule names or prioritises this matchup. Struthiomimus is 26% faster on land and can normally refuse this fight. 1 Therizinosaurus vs 5 Struthiomimus: the Therizinosaurus side wins in about 9 s with 85% of its health left.",
-          "score": 65,
+          "headline": "Tyrannotitan is a realistic hunting opportunity",
+          "summary": "A profile rule names or prioritises this matchup. This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it. 1 Therizinosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 21 s with 27% of its health left, too narrow to call.",
+          "score": 76,
           "visible": true,
           "intent": {
             "allowed": true,
@@ -161981,14 +161990,14 @@
           },
           "chase": {
             "mode": "land",
-            "verdict": "target-can-disengage",
+            "verdict": "close-chase",
             "attackerSpeed": 850,
-            "targetSpeed": 1150,
-            "speedMarginPct": -26.1,
+            "targetSpeed": 900,
+            "speedMarginPct": -5.6,
             "attackerDurationSeconds": 68.966,
-            "targetDurationSeconds": 323,
-            "durationMarginPct": -78.6,
-            "label": "Struthiomimus is 26% faster on land and can normally refuse this fight."
+            "targetDurationSeconds": 63,
+            "durationMarginPct": 9.5,
+            "label": "This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it."
           },
           "encounter": {
             "level": "frequent",
@@ -161996,81 +162005,78 @@
               "steep-run",
               "cedrus-forest",
               "stillwater-bog",
-              "cliff-edge-falls",
-              "east-passage",
-              "redwoods",
-              "hollow-hills",
-              "wollemi-forest"
+              "cliff-edge-falls"
             ],
-            "overlap": 0.4,
-            "label": "8 shared mapped areas make contact plausible."
+            "overlap": 0.286,
+            "label": "4 shared mapped areas make contact plausible."
           },
           "facts": [
             "The profile names a direct aggression or rivalry rule.",
-            "Struthiomimus is 26% faster on land and can normally refuse this fight.",
-            "1 Therizinosaurus vs 5 Struthiomimus: the Therizinosaurus side wins in about 9 s with 85% of its health left.",
-            "8 shared mapped areas make contact plausible.",
-            "One-on-one, a Therizinosaurus claw attack lands 354 on Struthiomimus (2 to kill); a Struthiomimus kick lands 12 back (87 to kill)."
+            "This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it.",
+            "1 Therizinosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 21 s with 27% of its health left, too narrow to call.",
+            "4 shared mapped areas make contact plausible.",
+            "One-on-one, a Therizinosaurus claw attack lands 82 on Tyrannotitan (11 to kill); a Tyrannotitan bite lands 36 back (28 to kill).",
+            "Tyrannotitan's profile describes a committed or dangerous defence; it should not be treated as passive prey."
           ],
           "fight": {
             "attackers": 1,
-            "defenders": 5,
+            "defenders": 2,
             "attackerChoice": 1,
             "defenderChoice": "max",
             "bleed": "off",
             "duel": {
-              "attackerHit": 354,
-              "defenderHit": 12,
-              "attackerBurst": 511,
-              "defenderBurst": 12,
-              "attackerHitsToKill": 2,
-              "defenderHitsToKill": 87,
-              "attackerDps": 267.1,
-              "defenderDps": 5.8,
-              "attackerTimeToKill": 2,
-              "defenderTimeToKill": 173,
+              "attackerHit": 82,
+              "defenderHit": 36,
+              "attackerBurst": 118,
+              "defenderBurst": 91,
+              "attackerHitsToKill": 11,
+              "defenderHitsToKill": 28,
+              "attackerDps": 61.8,
+              "defenderDps": 27.9,
+              "attackerTimeToKill": 15,
+              "defenderTimeToKill": 36,
               "attackerBleed": 0,
-              "defenderBleed": 0.127,
+              "defenderBleed": 0.24,
               "attackerBleedOutpacesHeal": false,
               "defenderBleedOutpacesHeal": true
             },
-            "verdict": "attacker-advantage",
+            "verdict": "close",
             "sim": {
-              "winner": "attacker",
-              "seconds": 9,
-              "attackersLeft": 1,
-              "defendersLeft": 0,
-              "attackerHpShare": 0.85,
-              "defenderHpShare": 0,
+              "winner": "defender",
+              "seconds": 21,
+              "attackersLeft": 0,
+              "defendersLeft": 1,
+              "attackerHpShare": 0,
+              "defenderHpShare": 0.27,
               "firstDown": {
                 "side": "defender",
-                "seconds": 1.75
+                "seconds": 14.75
               }
             },
-            "label": "1 Therizinosaurus vs 5 Struthiomimus: the Therizinosaurus side wins in about 9 s with 85% of its health left.",
-            "detail": "1 attacker vs 5 defenders",
+            "label": "1 Therizinosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 21 s with 27% of its health left, too narrow to call.",
+            "detail": "1 attacker vs 2 defenders",
             "attackerCombatWeight": 5500,
-            "targetCombatWeight": 1400,
+            "targetCombatWeight": 5500,
             "attackerGroupLimit": 1,
-            "targetDefenderLimit": 5,
+            "targetDefenderLimit": 2,
             "attackerGroupUnlimited": false,
             "targetDefendersUnlimited": false,
             "legal": {
-              "verdict": "attacker-advantage",
-              "label": "1 Therizinosaurus vs 5 Struthiomimus: the Therizinosaurus side wins in about 9 s with 85% of its health left.",
+              "verdict": "close",
+              "label": "1 Therizinosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 21 s with 27% of its health left, too narrow to call.",
               "attackers": 1,
-              "defenders": 5
+              "defenders": 2
             }
           },
           "attackerId": "therizinosaurus",
-          "targetId": "struthiomimus",
+          "targetId": "tyrannotitan",
           "core": {
             "direction": "opportunity",
             "attackerName": "Therizinosaurus",
-            "targetName": "Struthiomimus",
-            "chaseVerdict": "target-can-disengage",
-            "chaseLabel": "Struthiomimus is 26% faster on land and can normally refuse this fight.",
-            "baseScore": 47,
+            "targetName": "Tyrannotitan",
+            "chaseVerdict": "close-chase",
+            "chaseLabel": "This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it.",
+            "baseScore": 68,
             "scoreCap": null,
             "conditional": false,
             "explicit": true,
@@ -162084,22 +162090,28 @@
             {
               "profileId": "therizinosaurus",
               "profileName": "Therizinosaurus",
+              "section": "Quick View",
+              "text": "Female Therizinosaurus have competition with Apex terrestrial carnivores (Tyrannosaurus, Giganotosaurus, and Tyrannotitan), and will not tolerate them in their territory. Males, on the other hand, prefer to avoid them."
+            },
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
               "section": "Engagement Limits",
-              "text": "Therizinosaurus do not challenge Struthiomimus over resources."
+              "text": "Rivalry with Apex Terrestrial Carnivores Once spotting one of these rivals (Tyrannosaurus, Giganotosaurus, and Tyrannotitan) within their territory, female Therizinosaurus must immediately territory challenge them or leave the POI."
             }
           ],
           "confidence": "profile-specific"
         },
         {
-          "id": "apatosaurus",
-          "name": "Apatosaurus",
-          "family": "apatosaurus",
+          "id": "tyrannosaurus",
+          "name": "Tyrannosaurus",
+          "family": "tyrannosaurus",
           "direction": "opportunity",
           "band": "meaningful",
           "kind": "territorial-rival",
-          "headline": "Apatosaurus is legal quarry, but not a comfortable fight",
-          "summary": "A profile rule names or prioritises this matchup. Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-          "score": 55,
+          "headline": "Tyrannosaurus is legal quarry, but not a comfortable fight",
+          "summary": "A profile rule names or prioritises this matchup. The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land. 1 Therizinosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 10 s with 73% of its health left.",
+          "score": 57,
           "visible": true,
           "intent": {
             "allowed": true,
@@ -162108,91 +162120,93 @@
           },
           "chase": {
             "mode": "land",
-            "verdict": "attacker-faster",
+            "verdict": "attacker-edge",
             "attackerSpeed": 850,
-            "targetSpeed": 500,
-            "speedMarginPct": 70,
+            "targetSpeed": 800,
+            "speedMarginPct": 6.3,
             "attackerDurationSeconds": 68.966,
-            "targetDurationSeconds": 100,
-            "durationMarginPct": -31,
-            "label": "Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted."
+            "targetDurationSeconds": 45,
+            "durationMarginPct": 53.3,
+            "label": "The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land."
           },
           "encounter": {
-            "level": "possible",
+            "level": "frequent",
             "sharedRegions": [
-              "steep-run",
-              "redwoods"
+              "cliff-edge-falls",
+              "east-passage",
+              "redwoods",
+              "hollow-hills",
+              "wollemi-forest"
             ],
-            "overlap": 0.154,
-            "label": "They overlap in 2 mapped areas, so the matchup is situational."
+            "overlap": 0.5,
+            "label": "5 shared mapped areas make contact plausible."
           },
           "facts": [
             "The profile names a direct aggression or rivalry rule.",
-            "Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted.",
-            "1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-            "They overlap in 2 mapped areas, so the matchup is situational.",
-            "One-on-one, a Therizinosaurus claw attack lands 48 on Apatosaurus (43 to kill); a Apatosaurus tail attack lands 106 back (10 to kill).",
-            "Apatosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey."
+            "The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land.",
+            "1 Therizinosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 10 s with 73% of its health left.",
+            "5 shared mapped areas make contact plausible.",
+            "One-on-one, a Therizinosaurus claw attack lands 75 on Tyrannosaurus (14 to kill); a Tyrannosaurus bite lands 69 back (15 to kill)."
           ],
           "fight": {
             "attackers": 1,
-            "defenders": 1,
+            "defenders": 2,
             "attackerChoice": 1,
             "defenderChoice": "max",
             "bleed": "off",
             "duel": {
-              "attackerHit": 48,
-              "defenderHit": 106,
-              "attackerBurst": 69,
-              "defenderBurst": 159,
-              "attackerHitsToKill": 43,
-              "defenderHitsToKill": 10,
-              "attackerDps": 36,
-              "defenderDps": 33.1,
-              "attackerTimeToKill": 56,
-              "defenderTimeToKill": 30,
+              "attackerHit": 75,
+              "defenderHit": 69,
+              "attackerBurst": 108,
+              "defenderBurst": 119,
+              "attackerHitsToKill": 14,
+              "defenderHitsToKill": 15,
+              "attackerDps": 56.7,
+              "defenderDps": 53.7,
+              "attackerTimeToKill": 18,
+              "defenderTimeToKill": 19,
               "attackerBleed": 0,
-              "defenderBleed": 0.017,
+              "defenderBleed": 0,
               "attackerBleedOutpacesHeal": false,
               "defenderBleedOutpacesHeal": false
             },
             "verdict": "defender-advantage",
             "sim": {
               "winner": "defender",
-              "seconds": 30,
+              "seconds": 10,
               "attackersLeft": 0,
-              "defendersLeft": 1,
+              "defendersLeft": 2,
               "attackerHpShare": 0,
-              "defenderHpShare": 0.46,
+              "defenderHpShare": 0.73,
               "firstDown": {
                 "side": "attacker",
-                "seconds": 30.25
+                "seconds": 9.5
               }
             },
-            "label": "1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
-            "detail": "1 attacker vs 1 defender",
+            "label": "1 Therizinosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 10 s with 73% of its health left.",
+            "detail": "1 attacker vs 2 defenders",
             "attackerCombatWeight": 5500,
-            "targetCombatWeight": 8000,
+            "targetCombatWeight": 6000,
             "attackerGroupLimit": 1,
-            "targetDefenderLimit": 1,
+            "targetDefenderLimit": 2,
             "attackerGroupUnlimited": false,
             "targetDefendersUnlimited": false,
             "legal": {
               "verdict": "defender-advantage",
-              "label": "1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.",
+              "label": "1 Therizinosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 10 s with 73% of its health left.",
               "attackers": 1,
-              "defenders": 1
+              "defenders": 2
             }
           },
           "attackerId": "therizinosaurus",
-          "targetId": "apatosaurus",
+          "targetId": "tyrannosaurus",
           "core": {
             "direction": "opportunity",
             "attackerName": "Therizinosaurus",
-            "targetName": "Apatosaurus",
-            "chaseVerdict": "attacker-faster",
-            "chaseLabel": "Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 72,
+            "targetName": "Tyrannosaurus",
+            "chaseVerdict": "attacker-edge",
+            "chaseLabel": "The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land.",
+            "baseScore": 74,
             "scoreCap": null,
             "conditional": false,
             "explicit": true,
@@ -162206,8 +162220,142 @@
             {
               "profileId": "therizinosaurus",
               "profileName": "Therizinosaurus",
-              "section": "Territory/Resource Challenges",
-              "text": "Two of the herbivores that they hesitate in aggressing are Argentinosaurus & Apatosaurus – these gigantic sauropods are a formidable foe, so Therizinosaurus opt to screech and vocalize their protest, hoping this will be enough to move the sauropods on."
+              "section": "Quick View",
+              "text": "Female Therizinosaurus have competition with Apex terrestrial carnivores (Tyrannosaurus, Giganotosaurus, and Tyrannotitan), and will not tolerate them in their territory. Males, on the other hand, prefer to avoid them."
+            },
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Engagement Limits",
+              "text": "Rivalry with Apex Terrestrial Carnivores Once spotting one of these rivals (Tyrannosaurus, Giganotosaurus, and Tyrannotitan) within their territory, female Therizinosaurus must immediately territory challenge them or leave the POI."
+            }
+          ],
+          "confidence": "profile-specific"
+        },
+        {
+          "id": "giganotosaurus",
+          "name": "Giganotosaurus",
+          "family": "giganotosaurus",
+          "direction": "opportunity",
+          "band": "meaningful",
+          "kind": "territorial-rival",
+          "headline": "Giganotosaurus is legal quarry, but not a comfortable fight",
+          "summary": "A profile rule names or prioritises this matchup. The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land. 1 Therizinosaurus vs 2 Giganotosaurus: the Giganotosaurus side wins in about 14 s with 58% of its health left.",
+          "score": 48,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": true,
+            "reason": "The profile names a direct aggression or rivalry rule."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "attacker-edge",
+            "attackerSpeed": 850,
+            "targetSpeed": 850,
+            "speedMarginPct": 0,
+            "attackerDurationSeconds": 68.966,
+            "targetDurationSeconds": 50,
+            "durationMarginPct": 37.9,
+            "label": "The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land."
+          },
+          "encounter": {
+            "level": "possible",
+            "sharedRegions": [
+              "steep-run",
+              "cedrus-forest",
+              "cliff-edge-falls"
+            ],
+            "overlap": 0.273,
+            "label": "They overlap in 3 mapped areas, so the matchup is situational."
+          },
+          "facts": [
+            "The profile names a direct aggression or rivalry rule.",
+            "The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land.",
+            "1 Therizinosaurus vs 2 Giganotosaurus: the Giganotosaurus side wins in about 14 s with 58% of its health left.",
+            "They overlap in 3 mapped areas, so the matchup is situational.",
+            "One-on-one, a Therizinosaurus claw attack lands 82 on Giganotosaurus (13 to kill); a Giganotosaurus bite lands 41 back (25 to kill)."
+          ],
+          "fight": {
+            "attackers": 1,
+            "defenders": 2,
+            "attackerChoice": 1,
+            "defenderChoice": "max",
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 82,
+              "defenderHit": 41,
+              "attackerBurst": 118,
+              "defenderBurst": 82,
+              "attackerHitsToKill": 13,
+              "defenderHitsToKill": 25,
+              "attackerDps": 61.8,
+              "defenderDps": 37.7,
+              "attackerTimeToKill": 16,
+              "defenderTimeToKill": 27,
+              "attackerBleed": 0,
+              "defenderBleed": 0.142,
+              "attackerBleedOutpacesHeal": false,
+              "defenderBleedOutpacesHeal": true
+            },
+            "verdict": "defender-advantage",
+            "sim": {
+              "winner": "defender",
+              "seconds": 14,
+              "attackersLeft": 0,
+              "defendersLeft": 2,
+              "attackerHpShare": 0,
+              "defenderHpShare": 0.58,
+              "firstDown": {
+                "side": "attacker",
+                "seconds": 13.5
+              }
+            },
+            "label": "1 Therizinosaurus vs 2 Giganotosaurus: the Giganotosaurus side wins in about 14 s with 58% of its health left.",
+            "detail": "1 attacker vs 2 defenders",
+            "attackerCombatWeight": 5500,
+            "targetCombatWeight": 5500,
+            "attackerGroupLimit": 1,
+            "targetDefenderLimit": 2,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "defender-advantage",
+              "label": "1 Therizinosaurus vs 2 Giganotosaurus: the Giganotosaurus side wins in about 14 s with 58% of its health left.",
+              "attackers": 1,
+              "defenders": 2
+            }
+          },
+          "attackerId": "therizinosaurus",
+          "targetId": "giganotosaurus",
+          "core": {
+            "direction": "opportunity",
+            "attackerName": "Therizinosaurus",
+            "targetName": "Giganotosaurus",
+            "chaseVerdict": "attacker-edge",
+            "chaseLabel": "The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land.",
+            "baseScore": 65,
+            "scoreCap": null,
+            "conditional": false,
+            "explicit": true,
+            "relationKind": "territorial-rival",
+            "summaryLead": "A profile rule names or prioritises this matchup."
+          },
+          "tags": [
+            "dangerous-defender"
+          ],
+          "evidence": [
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Quick View",
+              "text": "Female Therizinosaurus have competition with Apex terrestrial carnivores (Tyrannosaurus, Giganotosaurus, and Tyrannotitan), and will not tolerate them in their territory. Males, on the other hand, prefer to avoid them."
+            },
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Engagement Limits",
+              "text": "Rivalry with Apex Terrestrial Carnivores Once spotting one of these rivals (Tyrannosaurus, Giganotosaurus, and Tyrannotitan) within their territory, female Therizinosaurus must immediately territory challenge them or leave the POI."
             }
           ],
           "confidence": "profile-specific"
@@ -162217,16 +162365,17 @@
           "name": "Argentinosaurus",
           "family": "argentinosaurus",
           "direction": "opportunity",
-          "band": "meaningful",
-          "kind": "territorial-rival",
+          "band": "conditional",
+          "kind": "conditional",
           "headline": "Argentinosaurus is legal quarry, but not a comfortable fight",
           "summary": "A profile rule names or prioritises this matchup. Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
-          "score": 55,
+          "score": 39,
           "visible": true,
           "intent": {
             "allowed": true,
             "explicit": true,
-            "reason": "The profile names a direct aggression or rivalry rule."
+            "conditional": true,
+            "reason": "Only a stated condition turns this into a legal hunt or attack."
           },
           "chase": {
             "mode": "land",
@@ -162248,7 +162397,7 @@
             "label": "They overlap in 1 mapped area, so the matchup is situational."
           },
           "facts": [
-            "The profile names a direct aggression or rivalry rule.",
+            "Only a stated condition turns this into a legal hunt or attack.",
             "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
             "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
             "They overlap in 1 mapped area, so the matchup is situational.",
@@ -162313,11 +162462,11 @@
             "targetName": "Argentinosaurus",
             "chaseVerdict": "attacker-faster",
             "chaseLabel": "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 72,
+            "baseScore": 56,
             "scoreCap": null,
-            "conditional": false,
+            "conditional": true,
             "explicit": true,
-            "relationKind": "territorial-rival",
+            "relationKind": "conditional",
             "summaryLead": "A profile rule names or prioritises this matchup."
           },
           "tags": [
@@ -162327,14 +162476,14 @@
             {
               "profileId": "therizinosaurus",
               "profileName": "Therizinosaurus",
-              "section": "Territory/Resource Challenges",
-              "text": "Two of the herbivores that they hesitate in aggressing are Argentinosaurus & Apatosaurus – these gigantic sauropods are a formidable foe, so Therizinosaurus opt to screech and vocalize their protest, hoping this will be enough to move the sauropods on."
+              "section": "Engagement Limits",
+              "text": "Territory Challenges toward other species Therizinosaurus females will territory challenge any herbivorous species that is not Struthiomimus or Argentinosaurus who is within their claimed territory."
             },
             {
               "profileId": "therizinosaurus",
               "profileName": "Therizinosaurus",
-              "section": "Territory/Resource Challenges",
-              "text": "This is done by following at a distance where the Therizinosaurus may avoid the Argentinosaurus’s tail."
+              "section": "Engagement Limits",
+              "text": "Argentinosaurus may be challenged under specific circumstances."
             }
           ],
           "confidence": "profile-specific"
@@ -163264,46 +163413,17 @@
           "engagementLimit": 5,
           "engagementUnlimited": false
         },
-        "struthiomimus": {
-          "id": "struthiomimus",
-          "name": "Struthiomimus",
-          "cw": 1400,
-          "hp": 450,
-          "armor": 1,
-          "dps": 25,
+        "tyrannosaurus": {
+          "id": "tyrannosaurus",
+          "name": "Tyrannosaurus",
+          "cw": 6000,
+          "hp": 1000,
+          "armor": 1.1,
+          "dps": 54.17,
           "primary": {
-            "label": "Kick",
-            "damage": 50,
-            "cooldown": 2
-          },
-          "burst": {
-            "label": "Kick",
-            "damage": 50,
-            "cooldown": 2,
-            "situational": false
-          },
-          "attacks": [
-            "Kick"
-          ],
-          "bleedPerSecond": 0.5,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 1,
-          "huntUnlimited": false,
-          "engagementLimit": 5,
-          "engagementUnlimited": false
-        },
-        "apatosaurus": {
-          "id": "apatosaurus",
-          "name": "Apatosaurus",
-          "cw": 8000,
-          "hp": 2000,
-          "armor": 1.3,
-          "dps": 25,
-          "primary": {
-            "label": "Tail Attack",
-            "damage": 80,
-            "cooldown": 4
+            "label": "Bite",
+            "damage": 70,
+            "cooldown": 1.5
           },
           "burst": {
             "label": "Stomp",
@@ -163312,16 +163432,47 @@
             "situational": false
           },
           "attacks": [
-            "Tail Attack",
+            "Bite",
             "Stomp",
-            "Headslam"
+            "Bone Snap"
           ],
-          "bleedPerSecond": 0.012,
-          "bleedHealRate": 0.024,
+          "bleedPerSecond": 0,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 2,
+          "huntUnlimited": false,
+          "engagementLimit": 2,
+          "engagementUnlimited": false
+        },
+        "giganotosaurus": {
+          "id": "giganotosaurus",
+          "name": "Giganotosaurus",
+          "cw": 5500,
+          "hp": 1000,
+          "armor": 1.1,
+          "dps": 41.5,
+          "primary": {
+            "label": "Bite",
+            "damage": 45,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Charged Bite",
+            "damage": 90,
+            "cooldown": 10,
+            "situational": false
+          },
+          "attacks": [
+            "Bite",
+            "Bulldoze",
+            "Charged Bite"
+          ],
+          "bleedPerSecond": 0.142,
+          "bleedHealRate": 0.032,
           "estimated": false,
           "huntLimit": 1,
           "huntUnlimited": false,
-          "engagementLimit": 1,
+          "engagementLimit": 2,
           "engagementUnlimited": false
         },
         "argentinosaurus": {
@@ -163539,22 +163690,22 @@
       "specialRisks": [
         {
           "title": "Same-species territory risk",
-          "summary": "Therizinosaurus do not initiate an engagement, unless the engagement is a challenge, or the other party in the engagement gets within 3 bodylengths of the Therizinosaurus.",
+          "summary": "Territory Challenges toward other species Therizinosaurus females will territory challenge any herbivorous species that is not Struthiomimus or Argentinosaurus who is within their claimed territory.",
           "evidence": {
             "profileId": "therizinosaurus",
             "profileName": "Therizinosaurus",
             "section": "Engagement Limits",
-            "text": "Therizinosaurus do not initiate an engagement, unless the engagement is a challenge, or the other party in the engagement gets within 3 bodylengths of the Therizinosaurus."
+            "text": "Territory Challenges toward other species Therizinosaurus females will territory challenge any herbivorous species that is not Struthiomimus or Argentinosaurus who is within their claimed territory."
           }
         },
         {
           "title": "Same-species territory risk",
-          "summary": "Therizinosaurus females may chase another herbivore during territory challenges, and will only stop if the herbivore forfeits or if the said herbivore or Therizinosaurus do not land an attack on each other for 15 seconds.",
+          "summary": "Males will not territory challenge other species.",
           "evidence": {
             "profileId": "therizinosaurus",
             "profileName": "Therizinosaurus",
-            "section": "Territory/Resource Challenges",
-            "text": "Therizinosaurus females may chase another herbivore during territory challenges, and will only stop if the herbivore forfeits or if the said herbivore or Therizinosaurus do not land an attack on each other for 15 seconds."
+            "section": "Engagement Limits",
+            "text": "Males will not territory challenge other species."
           }
         }
       ],
@@ -173256,6 +173407,136 @@
           "confidence": "profile-specific"
         },
         {
+          "id": "therizinosaurus",
+          "name": "Therizinosaurus",
+          "family": "therizinosaurus",
+          "direction": "threat",
+          "band": "severe",
+          "kind": "territorial-rival",
+          "headline": "Therizinosaurus can create a very narrow escape window",
+          "summary": "Therizinosaurus is linked by a specific profile rule. The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land. 1 Therizinosaurus vs 1 Tyrannosaurus: the Therizinosaurus side wins in about 18 s with 5% of its health left, too narrow to call.",
+          "score": 82,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": true,
+            "reason": "The profile names a direct aggression or rivalry rule."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "attacker-edge",
+            "attackerSpeed": 850,
+            "targetSpeed": 800,
+            "speedMarginPct": 6.3,
+            "attackerDurationSeconds": 68.966,
+            "targetDurationSeconds": 45,
+            "durationMarginPct": 53.3,
+            "label": "The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land."
+          },
+          "encounter": {
+            "level": "frequent",
+            "sharedRegions": [
+              "cliff-edge-falls",
+              "east-passage",
+              "redwoods",
+              "hollow-hills",
+              "wollemi-forest"
+            ],
+            "overlap": 0.5,
+            "label": "5 shared mapped areas make contact plausible."
+          },
+          "facts": [
+            "The profile names a direct aggression or rivalry rule.",
+            "The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land.",
+            "1 Therizinosaurus vs 1 Tyrannosaurus: the Therizinosaurus side wins in about 18 s with 5% of its health left, too narrow to call.",
+            "5 shared mapped areas make contact plausible.",
+            "One-on-one, a Therizinosaurus claw attack lands 75 on Tyrannosaurus (14 to kill); a Tyrannosaurus bite lands 69 back (15 to kill)."
+          ],
+          "fight": {
+            "attackers": 1,
+            "defenders": 1,
+            "attackerChoice": "max",
+            "defenderChoice": 1,
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 75,
+              "defenderHit": 69,
+              "attackerBurst": 108,
+              "defenderBurst": 119,
+              "attackerHitsToKill": 14,
+              "defenderHitsToKill": 15,
+              "attackerDps": 56.7,
+              "defenderDps": 53.7,
+              "attackerTimeToKill": 18,
+              "defenderTimeToKill": 19,
+              "attackerBleed": 0,
+              "defenderBleed": 0,
+              "attackerBleedOutpacesHeal": false,
+              "defenderBleedOutpacesHeal": false
+            },
+            "verdict": "close",
+            "sim": {
+              "winner": "attacker",
+              "seconds": 18,
+              "attackersLeft": 1,
+              "defendersLeft": 0,
+              "attackerHpShare": 0.05,
+              "defenderHpShare": 0,
+              "firstDown": {
+                "side": "defender",
+                "seconds": 17.75
+              }
+            },
+            "label": "1 Therizinosaurus vs 1 Tyrannosaurus: the Therizinosaurus side wins in about 18 s with 5% of its health left, too narrow to call.",
+            "detail": "1 attacker vs 1 defender",
+            "attackerCombatWeight": 5500,
+            "targetCombatWeight": 6000,
+            "attackerGroupLimit": 1,
+            "targetDefenderLimit": 2,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "defender-advantage",
+              "label": "1 Therizinosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 10 s with 73% of its health left.",
+              "attackers": 1,
+              "defenders": 2
+            }
+          },
+          "attackerId": "therizinosaurus",
+          "targetId": "tyrannosaurus",
+          "core": {
+            "direction": "threat",
+            "attackerName": "Therizinosaurus",
+            "targetName": "Tyrannosaurus",
+            "chaseVerdict": "attacker-edge",
+            "chaseLabel": "The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land.",
+            "baseScore": 74,
+            "scoreCap": null,
+            "conditional": false,
+            "explicit": true,
+            "relationKind": "territorial-rival",
+            "summaryLead": "Therizinosaurus is linked by a specific profile rule."
+          },
+          "tags": [
+            "dangerous-defender"
+          ],
+          "evidence": [
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Quick View",
+              "text": "Female Therizinosaurus have competition with Apex terrestrial carnivores (Tyrannosaurus, Giganotosaurus, and Tyrannotitan), and will not tolerate them in their territory. Males, on the other hand, prefer to avoid them."
+            },
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Engagement Limits",
+              "text": "Rivalry with Apex Terrestrial Carnivores Once spotting one of these rivals (Tyrannosaurus, Giganotosaurus, and Tyrannotitan) within their territory, female Therizinosaurus must immediately territory challenge them or leave the POI."
+            }
+          ],
+          "confidence": "profile-specific"
+        },
+        {
           "id": "giganotosaurus",
           "name": "Giganotosaurus",
           "family": "giganotosaurus",
@@ -173615,120 +173896,6 @@
             "bleed",
             "endurance"
           ],
-          "evidence": [],
-          "confidence": "derived"
-        },
-        {
-          "id": "pycnonemosaurus",
-          "name": "Pycnonemosaurus",
-          "family": "pycnonemosaurus",
-          "direction": "threat",
-          "band": "severe",
-          "kind": "predator",
-          "headline": "Pycnonemosaurus can create a very narrow escape window",
-          "summary": "Pycnonemosaurus is inside the legal hunt range. Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted. 3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
-          "score": 85,
-          "visible": true,
-          "intent": {
-            "allowed": true,
-            "explicit": false,
-            "reason": "Its profile permits hunting through Giant tier."
-          },
-          "chase": {
-            "mode": "land",
-            "verdict": "attacker-faster",
-            "attackerSpeed": 1075,
-            "targetSpeed": 800,
-            "speedMarginPct": 34.4,
-            "attackerDurationSeconds": 91,
-            "targetDurationSeconds": 45,
-            "durationMarginPct": 102.2,
-            "label": "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted."
-          },
-          "encounter": {
-            "level": "frequent",
-            "sharedRegions": [
-              "cliff-edge-falls",
-              "crag-bluffs",
-              "wind-tunnels",
-              "hollow-hills"
-            ],
-            "overlap": 0.364,
-            "label": "4 shared mapped areas make contact plausible."
-          },
-          "facts": [
-            "Its profile permits hunting through Giant tier.",
-            "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted.",
-            "3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
-            "4 shared mapped areas make contact plausible.",
-            "One-on-one, a Pycnonemosaurus bite lands 27 on Tyrannosaurus (38 to kill); a Tyrannosaurus bite lands 120 back (6 to kill)."
-          ],
-          "fight": {
-            "attackers": 3,
-            "defenders": 1,
-            "attackerChoice": "max",
-            "defenderChoice": 1,
-            "bleed": "off",
-            "duel": {
-              "attackerHit": 27,
-              "defenderHit": 120,
-              "attackerBurst": 64,
-              "defenderBurst": 206,
-              "attackerHitsToKill": 38,
-              "defenderHitsToKill": 6,
-              "attackerDps": 28.8,
-              "defenderDps": 92.9,
-              "attackerTimeToKill": 35,
-              "defenderTimeToKill": 7,
-              "attackerBleed": 0,
-              "defenderBleed": 0,
-              "attackerBleedOutpacesHeal": false,
-              "defenderBleedOutpacesHeal": false
-            },
-            "verdict": "close",
-            "sim": {
-              "winner": "attacker",
-              "seconds": 14,
-              "attackersLeft": 1,
-              "defendersLeft": 0,
-              "attackerHpShare": 0.33,
-              "defenderHpShare": 0,
-              "firstDown": {
-                "side": "attacker",
-                "seconds": 7
-              }
-            },
-            "label": "3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
-            "detail": "3 attackers vs 1 defender",
-            "attackerCombatWeight": 3500,
-            "targetCombatWeight": 6000,
-            "attackerGroupLimit": 3,
-            "targetDefenderLimit": 2,
-            "attackerGroupUnlimited": false,
-            "targetDefendersUnlimited": false,
-            "legal": {
-              "verdict": "defender-advantage",
-              "label": "3 Pycnonemosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 11 s with 70% of its health left.",
-              "attackers": 3,
-              "defenders": 2
-            }
-          },
-          "attackerId": "pycnonemosaurus",
-          "targetId": "tyrannosaurus",
-          "core": {
-            "direction": "threat",
-            "attackerName": "Pycnonemosaurus",
-            "targetName": "Tyrannosaurus",
-            "chaseVerdict": "attacker-faster",
-            "chaseLabel": "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 77,
-            "scoreCap": null,
-            "conditional": false,
-            "explicit": false,
-            "relationKind": null,
-            "summaryLead": "Pycnonemosaurus is inside the legal hunt range."
-          },
-          "tags": [],
           "evidence": [],
           "confidence": "derived"
         }
@@ -174575,6 +174742,120 @@
       "reserve": {
         "threats": [
           {
+            "id": "pycnonemosaurus",
+            "name": "Pycnonemosaurus",
+            "family": "pycnonemosaurus",
+            "direction": "threat",
+            "band": "severe",
+            "kind": "predator",
+            "headline": "Pycnonemosaurus can create a very narrow escape window",
+            "summary": "Pycnonemosaurus is inside the legal hunt range. Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted. 3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
+            "score": 85,
+            "visible": true,
+            "intent": {
+              "allowed": true,
+              "explicit": false,
+              "reason": "Its profile permits hunting through Giant tier."
+            },
+            "chase": {
+              "mode": "land",
+              "verdict": "attacker-faster",
+              "attackerSpeed": 1075,
+              "targetSpeed": 800,
+              "speedMarginPct": 34.4,
+              "attackerDurationSeconds": 91,
+              "targetDurationSeconds": 45,
+              "durationMarginPct": 102.2,
+              "label": "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted."
+            },
+            "encounter": {
+              "level": "frequent",
+              "sharedRegions": [
+                "cliff-edge-falls",
+                "crag-bluffs",
+                "wind-tunnels",
+                "hollow-hills"
+              ],
+              "overlap": 0.364,
+              "label": "4 shared mapped areas make contact plausible."
+            },
+            "facts": [
+              "Its profile permits hunting through Giant tier.",
+              "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted.",
+              "3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
+              "4 shared mapped areas make contact plausible.",
+              "One-on-one, a Pycnonemosaurus bite lands 27 on Tyrannosaurus (38 to kill); a Tyrannosaurus bite lands 120 back (6 to kill)."
+            ],
+            "fight": {
+              "attackers": 3,
+              "defenders": 1,
+              "attackerChoice": "max",
+              "defenderChoice": 1,
+              "bleed": "off",
+              "duel": {
+                "attackerHit": 27,
+                "defenderHit": 120,
+                "attackerBurst": 64,
+                "defenderBurst": 206,
+                "attackerHitsToKill": 38,
+                "defenderHitsToKill": 6,
+                "attackerDps": 28.8,
+                "defenderDps": 92.9,
+                "attackerTimeToKill": 35,
+                "defenderTimeToKill": 7,
+                "attackerBleed": 0,
+                "defenderBleed": 0,
+                "attackerBleedOutpacesHeal": false,
+                "defenderBleedOutpacesHeal": false
+              },
+              "verdict": "close",
+              "sim": {
+                "winner": "attacker",
+                "seconds": 14,
+                "attackersLeft": 1,
+                "defendersLeft": 0,
+                "attackerHpShare": 0.33,
+                "defenderHpShare": 0,
+                "firstDown": {
+                  "side": "attacker",
+                  "seconds": 7
+                }
+              },
+              "label": "3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
+              "detail": "3 attackers vs 1 defender",
+              "attackerCombatWeight": 3500,
+              "targetCombatWeight": 6000,
+              "attackerGroupLimit": 3,
+              "targetDefenderLimit": 2,
+              "attackerGroupUnlimited": false,
+              "targetDefendersUnlimited": false,
+              "legal": {
+                "verdict": "defender-advantage",
+                "label": "3 Pycnonemosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 11 s with 70% of its health left.",
+                "attackers": 3,
+                "defenders": 2
+              }
+            },
+            "attackerId": "pycnonemosaurus",
+            "targetId": "tyrannosaurus",
+            "core": {
+              "direction": "threat",
+              "attackerName": "Pycnonemosaurus",
+              "targetName": "Tyrannosaurus",
+              "chaseVerdict": "attacker-faster",
+              "chaseLabel": "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted.",
+              "baseScore": 77,
+              "scoreCap": null,
+              "conditional": false,
+              "explicit": false,
+              "relationKind": null,
+              "summaryLead": "Pycnonemosaurus is inside the legal hunt range."
+            },
+            "tags": [],
+            "evidence": [],
+            "confidence": "derived"
+          },
+          {
             "id": "ceratosaurus",
             "name": "Ceratosaurus",
             "family": "ceratosaurus",
@@ -175147,121 +175428,6 @@
             },
             "tags": [
               "dangerous-defender"
-            ],
-            "evidence": [],
-            "confidence": "derived"
-          },
-          {
-            "id": "allosaurus",
-            "name": "Allosaurus",
-            "family": "allosaurus",
-            "direction": "threat",
-            "band": "high",
-            "kind": "predator",
-            "headline": "Allosaurus can create a real pursuit problem",
-            "summary": "Allosaurus is inside the legal hunt range. Allosaurus is 30% faster on land; a clean escape is unlikely once spotted. 3 Allosaurus vs 1 Tyrannosaurus: the Tyrannosaurus side wins in about 23 s with 2% of its health left, too narrow to call.",
-            "score": 71,
-            "visible": true,
-            "intent": {
-              "allowed": true,
-              "explicit": false,
-              "reason": "Its profile permits hunting through Apex tier."
-            },
-            "chase": {
-              "mode": "land",
-              "verdict": "attacker-faster",
-              "attackerSpeed": 1040,
-              "targetSpeed": 800,
-              "speedMarginPct": 30,
-              "attackerDurationSeconds": 91,
-              "targetDurationSeconds": 45,
-              "durationMarginPct": 102.2,
-              "label": "Allosaurus is 30% faster on land; a clean escape is unlikely once spotted."
-            },
-            "encounter": {
-              "level": "possible",
-              "sharedRegions": [
-                "crag-bluffs"
-              ],
-              "overlap": 0.063,
-              "label": "They overlap in 1 mapped area, so the matchup is situational."
-            },
-            "facts": [
-              "Its profile permits hunting through Apex tier.",
-              "Allosaurus is 30% faster on land; a clean escape is unlikely once spotted.",
-              "3 Allosaurus vs 1 Tyrannosaurus: the Tyrannosaurus side wins in about 23 s with 2% of its health left, too narrow to call.",
-              "They overlap in 1 mapped area, so the matchup is situational.",
-              "One-on-one, a Allosaurus bite lands 28 on Tyrannosaurus (36 to kill); a Tyrannosaurus bite lands 112 back (6 to kill).",
-              "Allosaurus's bleed builds faster than Tyrannosaurus heals it, blocks its healing and ignores armour; that pressure comes on top of the direct damage.",
-              "Allosaurus has an explicit ambush style, so raw top speed understates the opening danger."
-            ],
-            "fight": {
-              "attackers": 3,
-              "defenders": 1,
-              "attackerChoice": "max",
-              "defenderChoice": 1,
-              "bleed": "off",
-              "duel": {
-                "attackerHit": 28,
-                "defenderHit": 112,
-                "attackerBurst": 40,
-                "defenderBurst": 192,
-                "attackerHitsToKill": 36,
-                "defenderHitsToKill": 6,
-                "attackerDps": 21.8,
-                "defenderDps": 86.7,
-                "attackerTimeToKill": 46,
-                "defenderTimeToKill": 7,
-                "attackerBleed": 0.071,
-                "defenderBleed": 0,
-                "attackerBleedOutpacesHeal": true,
-                "defenderBleedOutpacesHeal": false
-              },
-              "verdict": "close",
-              "sim": {
-                "winner": "defender",
-                "seconds": 23,
-                "attackersLeft": 0,
-                "defendersLeft": 1,
-                "attackerHpShare": 0,
-                "defenderHpShare": 0.02,
-                "firstDown": {
-                  "side": "attacker",
-                  "seconds": 7.5
-                }
-              },
-              "label": "3 Allosaurus vs 1 Tyrannosaurus: the Tyrannosaurus side wins in about 23 s with 2% of its health left, too narrow to call.",
-              "detail": "3 attackers vs 1 defender",
-              "attackerCombatWeight": 3750,
-              "targetCombatWeight": 6000,
-              "attackerGroupLimit": 3,
-              "targetDefenderLimit": 2,
-              "attackerGroupUnlimited": false,
-              "targetDefendersUnlimited": false,
-              "legal": {
-                "verdict": "defender-advantage",
-                "label": "3 Allosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 11 s with 75% of its health left.",
-                "attackers": 3,
-                "defenders": 2
-              }
-            },
-            "attackerId": "allosaurus",
-            "targetId": "tyrannosaurus",
-            "core": {
-              "direction": "threat",
-              "attackerName": "Allosaurus",
-              "targetName": "Tyrannosaurus",
-              "chaseVerdict": "attacker-faster",
-              "chaseLabel": "Allosaurus is 30% faster on land; a clean escape is unlikely once spotted.",
-              "baseScore": 63,
-              "scoreCap": null,
-              "conditional": false,
-              "explicit": false,
-              "relationKind": null,
-              "summaryLead": "Allosaurus is inside the legal hunt range."
-            },
-            "tags": [
-              "ambush"
             ],
             "evidence": [],
             "confidence": "derived"
@@ -176080,6 +176246,36 @@
           "engagementLimit": 2,
           "engagementUnlimited": false
         },
+        "therizinosaurus": {
+          "id": "therizinosaurus",
+          "name": "Therizinosaurus",
+          "cw": 5500,
+          "hp": 1000,
+          "armor": 1.1,
+          "dps": 68,
+          "primary": {
+            "label": "Claw Attack",
+            "damage": 90,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Claw Charged Attack",
+            "damage": 130,
+            "cooldown": 5,
+            "situational": false
+          },
+          "attacks": [
+            "Claw Attack",
+            "Claw Charged Attack"
+          ],
+          "bleedPerSecond": 0,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 1,
+          "huntUnlimited": false,
+          "engagementLimit": 2,
+          "engagementUnlimited": false
+        },
         "giganotosaurus": {
           "id": "giganotosaurus",
           "name": "Giganotosaurus",
@@ -176167,37 +176363,6 @@
           "bleedPerSecond": 0.317,
           "bleedHealRate": 0.032,
           "estimated": true,
-          "huntLimit": 3,
-          "huntUnlimited": false,
-          "engagementLimit": 3,
-          "engagementUnlimited": false
-        },
-        "pycnonemosaurus": {
-          "id": "pycnonemosaurus",
-          "name": "Pycnonemosaurus",
-          "cw": 3500,
-          "hp": 650,
-          "armor": 1,
-          "dps": 54.33,
-          "primary": {
-            "label": "Bite",
-            "damage": 50,
-            "cooldown": 1.2
-          },
-          "burst": {
-            "label": "Trick Shot Headbutt",
-            "damage": 120,
-            "cooldown": 7.5,
-            "situational": false
-          },
-          "attacks": [
-            "Bite",
-            "Trick Shot Headbutt",
-            "Headbutt"
-          ],
-          "bleedPerSecond": 0,
-          "bleedHealRate": 0.032,
-          "estimated": false,
           "huntLimit": 3,
           "huntUnlimited": false,
           "engagementLimit": 3,
@@ -176358,6 +176523,37 @@
           "engagementLimit": 1,
           "engagementUnlimited": false
         },
+        "pycnonemosaurus": {
+          "id": "pycnonemosaurus",
+          "name": "Pycnonemosaurus",
+          "cw": 3500,
+          "hp": 650,
+          "armor": 1,
+          "dps": 54.33,
+          "primary": {
+            "label": "Bite",
+            "damage": 50,
+            "cooldown": 1.2
+          },
+          "burst": {
+            "label": "Trick Shot Headbutt",
+            "damage": 120,
+            "cooldown": 7.5,
+            "situational": false
+          },
+          "attacks": [
+            "Bite",
+            "Trick Shot Headbutt",
+            "Headbutt"
+          ],
+          "bleedPerSecond": 0,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 3,
+          "huntUnlimited": false,
+          "engagementLimit": 3,
+          "engagementUnlimited": false
+        },
         "ceratosaurus": {
           "id": "ceratosaurus",
           "name": "Ceratosaurus",
@@ -176506,36 +176702,6 @@
           "huntLimit": 5,
           "huntUnlimited": false,
           "engagementLimit": 5,
-          "engagementUnlimited": false
-        },
-        "allosaurus": {
-          "id": "allosaurus",
-          "name": "Allosaurus",
-          "cw": 3750,
-          "hp": 650,
-          "armor": 1,
-          "dps": 38.33,
-          "primary": {
-            "label": "Bite",
-            "damage": 50,
-            "cooldown": 1.5
-          },
-          "burst": {
-            "label": "Hatchet Bite",
-            "damage": 70,
-            "cooldown": 4,
-            "situational": false
-          },
-          "attacks": [
-            "Bite",
-            "Hatchet Bite"
-          ],
-          "bleedPerSecond": 0.113,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 3,
-          "huntUnlimited": false,
-          "engagementLimit": 3,
           "engagementUnlimited": false
         },
         "argentinosaurus": {
@@ -176868,6 +177034,136 @@
               "profileName": "Maip",
               "section": "Engagement Limits",
               "text": "Maip flee from Adult Tyrannotitan."
+            }
+          ],
+          "confidence": "profile-specific"
+        },
+        {
+          "id": "therizinosaurus",
+          "name": "Therizinosaurus",
+          "family": "therizinosaurus",
+          "direction": "threat",
+          "band": "severe",
+          "kind": "territorial-rival",
+          "headline": "Therizinosaurus can create a very narrow escape window",
+          "summary": "Therizinosaurus is linked by a specific profile rule. This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it. 1 Therizinosaurus vs 1 Tyrannotitan: the Therizinosaurus side wins in about 15 s with 59% of its health left.",
+          "score": 86,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": true,
+            "reason": "The profile names a direct aggression or rivalry rule."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "close-chase",
+            "attackerSpeed": 850,
+            "targetSpeed": 900,
+            "speedMarginPct": -5.6,
+            "attackerDurationSeconds": 68.966,
+            "targetDurationSeconds": 63,
+            "durationMarginPct": 9.5,
+            "label": "This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it."
+          },
+          "encounter": {
+            "level": "frequent",
+            "sharedRegions": [
+              "steep-run",
+              "cedrus-forest",
+              "stillwater-bog",
+              "cliff-edge-falls"
+            ],
+            "overlap": 0.286,
+            "label": "4 shared mapped areas make contact plausible."
+          },
+          "facts": [
+            "The profile names a direct aggression or rivalry rule.",
+            "This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it.",
+            "1 Therizinosaurus vs 1 Tyrannotitan: the Therizinosaurus side wins in about 15 s with 59% of its health left.",
+            "4 shared mapped areas make contact plausible.",
+            "One-on-one, a Therizinosaurus claw attack lands 82 on Tyrannotitan (11 to kill); a Tyrannotitan bite lands 36 back (28 to kill).",
+            "Tyrannotitan's profile describes a committed or dangerous defence; it should not be treated as passive prey."
+          ],
+          "fight": {
+            "attackers": 1,
+            "defenders": 1,
+            "attackerChoice": "max",
+            "defenderChoice": 1,
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 82,
+              "defenderHit": 36,
+              "attackerBurst": 118,
+              "defenderBurst": 91,
+              "attackerHitsToKill": 11,
+              "defenderHitsToKill": 28,
+              "attackerDps": 61.8,
+              "defenderDps": 27.9,
+              "attackerTimeToKill": 15,
+              "defenderTimeToKill": 36,
+              "attackerBleed": 0,
+              "defenderBleed": 0.24,
+              "attackerBleedOutpacesHeal": false,
+              "defenderBleedOutpacesHeal": true
+            },
+            "verdict": "attacker-advantage",
+            "sim": {
+              "winner": "attacker",
+              "seconds": 15,
+              "attackersLeft": 1,
+              "defendersLeft": 0,
+              "attackerHpShare": 0.59,
+              "defenderHpShare": 0,
+              "firstDown": {
+                "side": "defender",
+                "seconds": 14.75
+              }
+            },
+            "label": "1 Therizinosaurus vs 1 Tyrannotitan: the Therizinosaurus side wins in about 15 s with 59% of its health left.",
+            "detail": "1 attacker vs 1 defender",
+            "attackerCombatWeight": 5500,
+            "targetCombatWeight": 5500,
+            "attackerGroupLimit": 1,
+            "targetDefenderLimit": 2,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "close",
+              "label": "1 Therizinosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 21 s with 27% of its health left, too narrow to call.",
+              "attackers": 1,
+              "defenders": 2
+            }
+          },
+          "attackerId": "therizinosaurus",
+          "targetId": "tyrannotitan",
+          "core": {
+            "direction": "threat",
+            "attackerName": "Therizinosaurus",
+            "targetName": "Tyrannotitan",
+            "chaseVerdict": "close-chase",
+            "chaseLabel": "This is a close chase on land: 850 vs 900 units/s, with stamina likely deciding it.",
+            "baseScore": 68,
+            "scoreCap": null,
+            "conditional": false,
+            "explicit": true,
+            "relationKind": "territorial-rival",
+            "summaryLead": "Therizinosaurus is linked by a specific profile rule."
+          },
+          "tags": [
+            "dangerous-defender"
+          ],
+          "evidence": [
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Quick View",
+              "text": "Female Therizinosaurus have competition with Apex terrestrial carnivores (Tyrannosaurus, Giganotosaurus, and Tyrannotitan), and will not tolerate them in their territory. Males, on the other hand, prefer to avoid them."
+            },
+            {
+              "profileId": "therizinosaurus",
+              "profileName": "Therizinosaurus",
+              "section": "Engagement Limits",
+              "text": "Rivalry with Apex Terrestrial Carnivores Once spotting one of these rivals (Tyrannosaurus, Giganotosaurus, and Tyrannotitan) within their territory, female Therizinosaurus must immediately territory challenge them or leave the POI."
             }
           ],
           "confidence": "profile-specific"
@@ -177367,129 +177663,6 @@
             "summaryLead": "Pycnonemosaurus is inside the legal hunt range."
           },
           "tags": [
-            "dangerous-defender"
-          ],
-          "evidence": [],
-          "confidence": "derived"
-        },
-        {
-          "id": "allosaurus",
-          "name": "Allosaurus",
-          "family": "allosaurus",
-          "direction": "threat",
-          "band": "severe",
-          "kind": "predator",
-          "headline": "Allosaurus can create a very narrow escape window",
-          "summary": "Allosaurus is inside the legal hunt range. Allosaurus is 16% faster on land; a clean escape is unlikely once spotted. 3 Allosaurus vs 1 Tyrannotitan: the Allosaurus side wins in about 13 s with 71% of its health left.",
-          "score": 90,
-          "visible": true,
-          "intent": {
-            "allowed": true,
-            "explicit": false,
-            "reason": "Its profile permits hunting through Apex tier."
-          },
-          "chase": {
-            "mode": "land",
-            "verdict": "attacker-faster",
-            "attackerSpeed": 1040,
-            "targetSpeed": 900,
-            "speedMarginPct": 15.6,
-            "attackerDurationSeconds": 91,
-            "targetDurationSeconds": 63,
-            "durationMarginPct": 44.4,
-            "label": "Allosaurus is 16% faster on land; a clean escape is unlikely once spotted."
-          },
-          "encounter": {
-            "level": "frequent",
-            "sharedRegions": [
-              "steep-run",
-              "volcano-islands",
-              "big-tree-overlook",
-              "cedrus-forest",
-              "twisted-forest",
-              "stillwater-bog",
-              "crag-bluffs"
-            ],
-            "overlap": 0.538,
-            "label": "7 shared mapped areas make contact plausible."
-          },
-          "facts": [
-            "Its profile permits hunting through Apex tier.",
-            "Allosaurus is 16% faster on land; a clean escape is unlikely once spotted.",
-            "3 Allosaurus vs 1 Tyrannotitan: the Allosaurus side wins in about 13 s with 71% of its health left.",
-            "7 shared mapped areas make contact plausible.",
-            "One-on-one, a Allosaurus bite lands 31 on Tyrannotitan (30 to kill); a Tyrannotitan bite lands 59 back (12 to kill).",
-            "Allosaurus's bleed builds faster than Tyrannotitan heals it, blocks its healing and ignores armour; that pressure comes on top of the direct damage.",
-            "Tyrannotitan's profile describes a committed or dangerous defence; it should not be treated as passive prey.",
-            "Allosaurus has an explicit ambush style, so raw top speed understates the opening danger."
-          ],
-          "fight": {
-            "attackers": 3,
-            "defenders": 1,
-            "attackerChoice": "max",
-            "defenderChoice": 1,
-            "bleed": "off",
-            "duel": {
-              "attackerHit": 31,
-              "defenderHit": 59,
-              "attackerBurst": 43,
-              "defenderBurst": 147,
-              "attackerHitsToKill": 30,
-              "defenderHitsToKill": 12,
-              "attackerDps": 23.8,
-              "defenderDps": 45,
-              "attackerTimeToKill": 38,
-              "defenderTimeToKill": 14,
-              "attackerBleed": 0.077,
-              "defenderBleed": 0.352,
-              "attackerBleedOutpacesHeal": true,
-              "defenderBleedOutpacesHeal": true
-            },
-            "verdict": "attacker-advantage",
-            "sim": {
-              "winner": "attacker",
-              "seconds": 13,
-              "attackersLeft": 3,
-              "defendersLeft": 0,
-              "attackerHpShare": 0.71,
-              "defenderHpShare": 0,
-              "firstDown": {
-                "side": "defender",
-                "seconds": 12.75
-              }
-            },
-            "label": "3 Allosaurus vs 1 Tyrannotitan: the Allosaurus side wins in about 13 s with 71% of its health left.",
-            "detail": "3 attackers vs 1 defender",
-            "attackerCombatWeight": 3750,
-            "targetCombatWeight": 5500,
-            "attackerGroupLimit": 3,
-            "targetDefenderLimit": 2,
-            "attackerGroupUnlimited": false,
-            "targetDefendersUnlimited": false,
-            "legal": {
-              "verdict": "defender-advantage",
-              "label": "3 Allosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 27 s with 35% of its health left.",
-              "attackers": 3,
-              "defenders": 2
-            }
-          },
-          "attackerId": "allosaurus",
-          "targetId": "tyrannotitan",
-          "core": {
-            "direction": "threat",
-            "attackerName": "Allosaurus",
-            "targetName": "Tyrannotitan",
-            "chaseVerdict": "attacker-faster",
-            "chaseLabel": "Allosaurus is 16% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 72,
-            "scoreCap": null,
-            "conditional": false,
-            "explicit": false,
-            "relationKind": null,
-            "summaryLead": "Allosaurus is inside the legal hunt range."
-          },
-          "tags": [
-            "ambush",
             "dangerous-defender"
           ],
           "evidence": [],
@@ -178581,6 +178754,129 @@
       "reserve": {
         "threats": [
           {
+            "id": "allosaurus",
+            "name": "Allosaurus",
+            "family": "allosaurus",
+            "direction": "threat",
+            "band": "severe",
+            "kind": "predator",
+            "headline": "Allosaurus can create a very narrow escape window",
+            "summary": "Allosaurus is inside the legal hunt range. Allosaurus is 16% faster on land; a clean escape is unlikely once spotted. 3 Allosaurus vs 1 Tyrannotitan: the Allosaurus side wins in about 13 s with 71% of its health left.",
+            "score": 90,
+            "visible": true,
+            "intent": {
+              "allowed": true,
+              "explicit": false,
+              "reason": "Its profile permits hunting through Apex tier."
+            },
+            "chase": {
+              "mode": "land",
+              "verdict": "attacker-faster",
+              "attackerSpeed": 1040,
+              "targetSpeed": 900,
+              "speedMarginPct": 15.6,
+              "attackerDurationSeconds": 91,
+              "targetDurationSeconds": 63,
+              "durationMarginPct": 44.4,
+              "label": "Allosaurus is 16% faster on land; a clean escape is unlikely once spotted."
+            },
+            "encounter": {
+              "level": "frequent",
+              "sharedRegions": [
+                "steep-run",
+                "volcano-islands",
+                "big-tree-overlook",
+                "cedrus-forest",
+                "twisted-forest",
+                "stillwater-bog",
+                "crag-bluffs"
+              ],
+              "overlap": 0.538,
+              "label": "7 shared mapped areas make contact plausible."
+            },
+            "facts": [
+              "Its profile permits hunting through Apex tier.",
+              "Allosaurus is 16% faster on land; a clean escape is unlikely once spotted.",
+              "3 Allosaurus vs 1 Tyrannotitan: the Allosaurus side wins in about 13 s with 71% of its health left.",
+              "7 shared mapped areas make contact plausible.",
+              "One-on-one, a Allosaurus bite lands 31 on Tyrannotitan (30 to kill); a Tyrannotitan bite lands 59 back (12 to kill).",
+              "Allosaurus's bleed builds faster than Tyrannotitan heals it, blocks its healing and ignores armour; that pressure comes on top of the direct damage.",
+              "Tyrannotitan's profile describes a committed or dangerous defence; it should not be treated as passive prey.",
+              "Allosaurus has an explicit ambush style, so raw top speed understates the opening danger."
+            ],
+            "fight": {
+              "attackers": 3,
+              "defenders": 1,
+              "attackerChoice": "max",
+              "defenderChoice": 1,
+              "bleed": "off",
+              "duel": {
+                "attackerHit": 31,
+                "defenderHit": 59,
+                "attackerBurst": 43,
+                "defenderBurst": 147,
+                "attackerHitsToKill": 30,
+                "defenderHitsToKill": 12,
+                "attackerDps": 23.8,
+                "defenderDps": 45,
+                "attackerTimeToKill": 38,
+                "defenderTimeToKill": 14,
+                "attackerBleed": 0.077,
+                "defenderBleed": 0.352,
+                "attackerBleedOutpacesHeal": true,
+                "defenderBleedOutpacesHeal": true
+              },
+              "verdict": "attacker-advantage",
+              "sim": {
+                "winner": "attacker",
+                "seconds": 13,
+                "attackersLeft": 3,
+                "defendersLeft": 0,
+                "attackerHpShare": 0.71,
+                "defenderHpShare": 0,
+                "firstDown": {
+                  "side": "defender",
+                  "seconds": 12.75
+                }
+              },
+              "label": "3 Allosaurus vs 1 Tyrannotitan: the Allosaurus side wins in about 13 s with 71% of its health left.",
+              "detail": "3 attackers vs 1 defender",
+              "attackerCombatWeight": 3750,
+              "targetCombatWeight": 5500,
+              "attackerGroupLimit": 3,
+              "targetDefenderLimit": 2,
+              "attackerGroupUnlimited": false,
+              "targetDefendersUnlimited": false,
+              "legal": {
+                "verdict": "defender-advantage",
+                "label": "3 Allosaurus vs 2 Tyrannotitan: the Tyrannotitan side wins in about 27 s with 35% of its health left.",
+                "attackers": 3,
+                "defenders": 2
+              }
+            },
+            "attackerId": "allosaurus",
+            "targetId": "tyrannotitan",
+            "core": {
+              "direction": "threat",
+              "attackerName": "Allosaurus",
+              "targetName": "Tyrannotitan",
+              "chaseVerdict": "attacker-faster",
+              "chaseLabel": "Allosaurus is 16% faster on land; a clean escape is unlikely once spotted.",
+              "baseScore": 72,
+              "scoreCap": null,
+              "conditional": false,
+              "explicit": false,
+              "relationKind": null,
+              "summaryLead": "Allosaurus is inside the legal hunt range."
+            },
+            "tags": [
+              "ambush",
+              "dangerous-defender"
+            ],
+            "evidence": [],
+            "confidence": "derived"
+          },
+          {
             "id": "concavenator",
             "name": "Concavenator",
             "family": "concavenator",
@@ -179173,125 +179469,6 @@
               "explicit": false,
               "relationKind": null,
               "summaryLead": "Suchomimus is inside the legal hunt range."
-            },
-            "tags": [
-              "dangerous-defender"
-            ],
-            "evidence": [],
-            "confidence": "derived"
-          },
-          {
-            "id": "torvosaurus",
-            "name": "Torvosaurus",
-            "family": "torvosaurus",
-            "direction": "threat",
-            "band": "high",
-            "kind": "predator",
-            "headline": "Torvosaurus can create a real pursuit problem",
-            "summary": "Torvosaurus is inside the legal hunt range. The speed gap is small (950 vs 900), but Torvosaurus has the pursuit edge on land. 6 Torvosaurus vs 1 Tyrannotitan: the Torvosaurus side wins in about 5 s with 97% of its health left.",
-            "score": 76,
-            "visible": true,
-            "intent": {
-              "allowed": true,
-              "explicit": false,
-              "reason": "Its profile permits hunting through Giant tier."
-            },
-            "chase": {
-              "mode": "land",
-              "verdict": "attacker-edge",
-              "attackerSpeed": 950,
-              "targetSpeed": 900,
-              "speedMarginPct": 5.6,
-              "attackerDurationSeconds": 68.966,
-              "targetDurationSeconds": 63,
-              "durationMarginPct": 9.5,
-              "label": "The speed gap is small (950 vs 900), but Torvosaurus has the pursuit edge on land."
-            },
-            "encounter": {
-              "level": "frequent",
-              "sharedRegions": [
-                "steep-run",
-                "volcano-islands",
-                "big-tree-overlook",
-                "cedrus-forest",
-                "stillwater-bog",
-                "crag-bluffs"
-              ],
-              "overlap": 0.462,
-              "label": "6 shared mapped areas make contact plausible."
-            },
-            "facts": [
-              "Its profile permits hunting through Giant tier.",
-              "The speed gap is small (950 vs 900), but Torvosaurus has the pursuit edge on land.",
-              "6 Torvosaurus vs 1 Tyrannotitan: the Torvosaurus side wins in about 5 s with 97% of its health left.",
-              "6 shared mapped areas make contact plausible.",
-              "One-on-one, a Torvosaurus bite lands 48 on Tyrannotitan (19 to kill); a Tyrannotitan bite lands 38 back (19 to kill).",
-              "Tyrannotitan's profile describes a committed or dangerous defence; it should not be treated as passive prey."
-            ],
-            "fight": {
-              "attackers": 6,
-              "defenders": 1,
-              "attackerChoice": "max",
-              "defenderChoice": 1,
-              "bleed": "off",
-              "duel": {
-                "attackerHit": 48,
-                "defenderHit": 38,
-                "attackerBurst": 48,
-                "defenderBurst": 94,
-                "attackerHitsToKill": 19,
-                "defenderHitsToKill": 19,
-                "attackerDps": 32.2,
-                "defenderDps": 28.8,
-                "attackerTimeToKill": 28,
-                "defenderTimeToKill": 24,
-                "attackerBleed": 0,
-                "defenderBleed": 0.293,
-                "attackerBleedOutpacesHeal": false,
-                "defenderBleedOutpacesHeal": true
-              },
-              "verdict": "attacker-advantage",
-              "sim": {
-                "winner": "attacker",
-                "seconds": 5,
-                "attackersLeft": 6,
-                "defendersLeft": 0,
-                "attackerHpShare": 0.97,
-                "defenderHpShare": 0,
-                "firstDown": {
-                  "side": "defender",
-                  "seconds": 4.75
-                }
-              },
-              "label": "6 Torvosaurus vs 1 Tyrannotitan: the Torvosaurus side wins in about 5 s with 97% of its health left.",
-              "detail": "6 attackers vs 1 defender",
-              "attackerCombatWeight": 4500,
-              "targetCombatWeight": 5500,
-              "attackerGroupLimit": 6,
-              "targetDefenderLimit": 2,
-              "attackerGroupUnlimited": false,
-              "targetDefendersUnlimited": false,
-              "legal": {
-                "verdict": "attacker-advantage",
-                "label": "6 Torvosaurus vs 2 Tyrannotitan: the Torvosaurus side wins in about 10 s with 90% of its health left.",
-                "attackers": 6,
-                "defenders": 2
-              }
-            },
-            "attackerId": "torvosaurus",
-            "targetId": "tyrannotitan",
-            "core": {
-              "direction": "threat",
-              "attackerName": "Torvosaurus",
-              "targetName": "Tyrannotitan",
-              "chaseVerdict": "attacker-edge",
-              "chaseLabel": "The speed gap is small (950 vs 900), but Torvosaurus has the pursuit edge on land.",
-              "baseScore": 58,
-              "scoreCap": null,
-              "conditional": false,
-              "explicit": false,
-              "relationKind": null,
-              "summaryLead": "Torvosaurus is inside the legal hunt range."
             },
             "tags": [
               "dangerous-defender"
@@ -180373,6 +180550,36 @@
           "engagementLimit": 3,
           "engagementUnlimited": false
         },
+        "therizinosaurus": {
+          "id": "therizinosaurus",
+          "name": "Therizinosaurus",
+          "cw": 5500,
+          "hp": 1000,
+          "armor": 1.1,
+          "dps": 68,
+          "primary": {
+            "label": "Claw Attack",
+            "damage": 90,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Claw Charged Attack",
+            "damage": 130,
+            "cooldown": 5,
+            "situational": false
+          },
+          "attacks": [
+            "Claw Attack",
+            "Claw Charged Attack"
+          ],
+          "bleedPerSecond": 0,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 1,
+          "huntUnlimited": false,
+          "engagementLimit": 2,
+          "engagementUnlimited": false
+        },
         "tyrannosaurus": {
           "id": "tyrannosaurus",
           "name": "Tyrannosaurus",
@@ -180488,36 +180695,6 @@
             "Headbutt"
           ],
           "bleedPerSecond": 0,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 3,
-          "huntUnlimited": false,
-          "engagementLimit": 3,
-          "engagementUnlimited": false
-        },
-        "allosaurus": {
-          "id": "allosaurus",
-          "name": "Allosaurus",
-          "cw": 3750,
-          "hp": 650,
-          "armor": 1,
-          "dps": 38.33,
-          "primary": {
-            "label": "Bite",
-            "damage": 50,
-            "cooldown": 1.5
-          },
-          "burst": {
-            "label": "Hatchet Bite",
-            "damage": 70,
-            "cooldown": 4,
-            "situational": false
-          },
-          "attacks": [
-            "Bite",
-            "Hatchet Bite"
-          ],
-          "bleedPerSecond": 0.113,
           "bleedHealRate": 0.032,
           "estimated": false,
           "huntLimit": 3,
@@ -180649,36 +180826,6 @@
           "engagementLimit": 2,
           "engagementUnlimited": false
         },
-        "therizinosaurus": {
-          "id": "therizinosaurus",
-          "name": "Therizinosaurus",
-          "cw": 5500,
-          "hp": 1000,
-          "armor": 1.1,
-          "dps": 68,
-          "primary": {
-            "label": "Claw Attack",
-            "damage": 90,
-            "cooldown": 1.5
-          },
-          "burst": {
-            "label": "Claw Charged Attack",
-            "damage": 130,
-            "cooldown": 5,
-            "situational": false
-          },
-          "attacks": [
-            "Claw Attack",
-            "Claw Charged Attack"
-          ],
-          "bleedPerSecond": 0,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 1,
-          "huntUnlimited": false,
-          "engagementLimit": 2,
-          "engagementUnlimited": false
-        },
         "argentinosaurus": {
           "id": "argentinosaurus",
           "name": "Argentinosaurus",
@@ -180707,6 +180854,36 @@
           "huntLimit": 1,
           "huntUnlimited": false,
           "engagementLimit": 1,
+          "engagementUnlimited": false
+        },
+        "allosaurus": {
+          "id": "allosaurus",
+          "name": "Allosaurus",
+          "cw": 3750,
+          "hp": 650,
+          "armor": 1,
+          "dps": 38.33,
+          "primary": {
+            "label": "Bite",
+            "damage": 50,
+            "cooldown": 1.5
+          },
+          "burst": {
+            "label": "Hatchet Bite",
+            "damage": 70,
+            "cooldown": 4,
+            "situational": false
+          },
+          "attacks": [
+            "Bite",
+            "Hatchet Bite"
+          ],
+          "bleedPerSecond": 0.113,
+          "bleedHealRate": 0.032,
+          "estimated": false,
+          "huntLimit": 3,
+          "huntUnlimited": false,
+          "engagementLimit": 3,
           "engagementUnlimited": false
         },
         "concavenator": {
@@ -180859,35 +181036,6 @@
           "huntLimit": 3,
           "huntUnlimited": false,
           "engagementLimit": 3,
-          "engagementUnlimited": false
-        },
-        "torvosaurus": {
-          "id": "torvosaurus",
-          "name": "Torvosaurus",
-          "cw": 4500,
-          "hp": 700,
-          "armor": 1.3,
-          "dps": 43.33,
-          "primary": {
-            "label": "Bite",
-            "damage": 65,
-            "cooldown": 1.5
-          },
-          "burst": {
-            "label": "Bite",
-            "damage": 65,
-            "cooldown": 1.5,
-            "situational": false
-          },
-          "attacks": [
-            "Bite"
-          ],
-          "bleedPerSecond": 0,
-          "bleedHealRate": 0.032,
-          "estimated": false,
-          "huntLimit": 6,
-          "huntUnlimited": false,
-          "engagementLimit": 4,
           "engagementUnlimited": false
         },
         "anodontosaurus": {

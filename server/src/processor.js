@@ -101,7 +101,9 @@ function sectionHeading(line) {
   const withoutMarker = line.replace(/^✦\s*/, '').trim();
   const known = sectionNames.get(withoutMarker.toLowerCase());
   if (known) return known;
-  if (line.startsWith('✦') && withoutMarker.length < 70) return withoutMarker;
+  // A ✦ line is always a heading, even one that names several species ("✦ Apex Terrestrial
+  // Carnivores - Tyrannosaurus, Giganotosaurus, Tyrannotitan").
+  if (line.startsWith('✦') && withoutMarker.length < 100) return withoutMarker;
   if (withoutMarker.length < 70 && /^[A-Z][A-Za-z0-9 &/()'’–-]+$/.test(withoutMarker) &&
     /\b(?:Behavior|Behaviour|Limits?|Interaction|Reaction|Strategy|Dimorphism|Genetics|Overview|Notes|Territories|Migration|Parenthood|Courtship|Nesting|Adoption|Infanticide|Standoffs|Sieges|Reunions|Death|Elderly)\b/i.test(withoutMarker)) return withoutMarker;
   if (/^[A-Z][A-Z &/()-]{4,50}$/.test(line)) return line.split(' ').map(word => word.charAt(0) + word.slice(1).toLowerCase()).join(' ');

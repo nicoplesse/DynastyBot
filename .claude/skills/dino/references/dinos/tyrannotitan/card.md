@@ -67,11 +67,11 @@ You are an Apex nocturnal carnivore living alone or in a related same-sex pair: 
 
 **Gefährlich für dich:**
 - **Maip** (conditional): Maip matters only if it gets the right opening
+- **Therizinosaurus** (sehr hoch): Therizinosaurus can create a very narrow escape window
 - **Tyrannosaurus** (hoch): Tyrannosaurus can create a real pursuit problem
 - **Giganotosaurus** (spürbar): Giganotosaurus can create a credible fight
 - **Yutyrannus** (conditional): Yutyrannus matters only if it gets the right opening
 - **Pycnonemosaurus** (sehr hoch): Pycnonemosaurus can create a very narrow escape window
-- **Allosaurus** (sehr hoch): Allosaurus can create a very narrow escape window
 
 **Beute & Chancen:**
 - **Apatosaurus** (spürbar): Apatosaurus is legal quarry, but not a comfortable fight

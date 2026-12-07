@@ -1,18 +1,8 @@
 # Struthiomimus – Matchups
 
-Played solo against their full legal groups, Struthiomimus has 3 high-priority matchups where fight maths, pursuit and profile intent align. Against 6 listed threats, speed still provides a reliable disengage option.
+Played solo against their full legal groups, Struthiomimus has 2 high-priority matchups where fight maths, pursuit and profile intent align. Against 6 listed threats, speed still provides a reliable disengage option.
 
 ## Gefahren (wer dir gefährlich wird)
-
-### Therizinosaurus – hoch (territorial-rival)
-Therizinosaurus can create a real pursuit problem
-
-Therizinosaurus is linked by a specific profile rule. Struthiomimus is 26% faster on land and can normally refuse this fight. 1 Therizinosaurus vs 1 Struthiomimus: the Therizinosaurus side wins in about 2 s with 99% of its health left.
-- Verfolgung: Struthiomimus is 26% faster on land and can normally refuse this fight.
-- Kampf (du solo gegen ihre volle legale Gruppe): 1 Therizinosaurus vs 1 Struthiomimus: the Therizinosaurus side wins in about 2 s with 99% of its health left. (Kampfgewicht 5500 vs 1400)
-- Kampf (beide Seiten legal max): 1 Therizinosaurus vs 5 Struthiomimus: the Therizinosaurus side wins in about 9 s with 85% of its health left.
-- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 354 pro Haupttreffer vom Angreifer (2 bis zum Kill), 12 zurück (87 bis zum Kill)
-- Profilbezug: The profile names a direct aggression or rivalry rule.
 
 ### Microraptor (Gui) – conditional (predator)
 Microraptor (Gui) matters only if it gets the right opening
@@ -82,6 +72,16 @@ Allosaurus is inside the legal hunt range. Struthiomimus is 10% faster on land a
 - Kampf (du solo gegen ihre volle legale Gruppe): 3 Allosaurus vs 1 Struthiomimus: the Allosaurus side wins in about 2 s with 99% of its health left. (Kampfgewicht 3750 vs 1400)
 - Kampf (beide Seiten legal max): 3 Allosaurus vs 5 Struthiomimus: the Allosaurus side wins in about 8 s with 89% of its health left.
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 134 pro Haupttreffer vom Angreifer (4 bis zum Kill), 19 zurück (35 bis zum Kill)
+- Profilbezug: Its profile permits hunting through Apex tier.
+
+### Daspletosaurus – conditional (predator)
+Daspletosaurus matters only if it gets the right opening
+
+Daspletosaurus is inside the legal hunt range. Struthiomimus is 11% faster on land and can normally refuse this fight. 1 Daspletosaurus vs 1 Struthiomimus: the Daspletosaurus side wins in about 4 s with 93% of its health left.
+- Verfolgung: Struthiomimus is 11% faster on land and can normally refuse this fight.
+- Kampf (du solo gegen ihre volle legale Gruppe): 1 Daspletosaurus vs 1 Struthiomimus: the Daspletosaurus side wins in about 4 s with 93% of its health left. (Kampfgewicht 3500 vs 1400)
+- Kampf (beide Seiten legal max): 1 Daspletosaurus vs 5 Struthiomimus: the Daspletosaurus side wins in about 20 s with 2% of its health left, too narrow to call.
+- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 150 pro Haupttreffer vom Angreifer (3 bis zum Kill), 20 zurück (30 bis zum Kill)
 - Profilbezug: Its profile permits hunting through Apex tier.
 
 ## Chancen (wen du jagen/schlagen kannst)

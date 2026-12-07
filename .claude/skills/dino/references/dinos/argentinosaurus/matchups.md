@@ -33,16 +33,6 @@ Austroraptor is linked by a specific profile rule. Austroraptor is 214% faster o
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 9 pro Haupttreffer vom Angreifer (279 bis zum Kill), 364 zurück (2 bis zum Kill)
 - Profilbezug: The profile names this playable as prey or a target.
 
-### Therizinosaurus – spürbar (territorial-rival)
-Therizinosaurus can create a credible fight
-
-Therizinosaurus is linked by a specific profile rule. Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.
-- Verfolgung: Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.
-- Kampf (du solo gegen ihre volle legale Gruppe): 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left. (Kampfgewicht 5500 vs 9000)
-- Kampf (beide Seiten legal max): 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.
-- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 42 pro Haupttreffer vom Angreifer (60 bis zum Kill), 126 zurück (8 bis zum Kill)
-- Profilbezug: The profile names a direct aggression or rivalry rule.
-
 ### Giganotosaurus – conditional (conditional)
 Giganotosaurus matters only if it gets the right opening
 
@@ -51,6 +41,16 @@ Giganotosaurus is linked by a specific profile rule. Giganotosaurus is 143% fast
 - Kampf (du solo gegen ihre volle legale Gruppe): 1 Giganotosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 94% of its health left. (Kampfgewicht 5500 vs 9000)
 - Kampf (beide Seiten legal max): 1 Giganotosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 94% of its health left.
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 21 pro Haupttreffer vom Angreifer (119 bis zum Kill), 126 zurück (8 bis zum Kill)
+- Profilbezug: Only a stated condition turns this into a legal hunt or attack.
+
+### Therizinosaurus – conditional (conditional)
+Therizinosaurus matters only if it gets the right opening
+
+Therizinosaurus is linked by a specific profile rule. Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.
+- Verfolgung: Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.
+- Kampf (du solo gegen ihre volle legale Gruppe): 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left. (Kampfgewicht 5500 vs 9000)
+- Kampf (beide Seiten legal max): 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.
+- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 42 pro Haupttreffer vom Angreifer (60 bis zum Kill), 126 zurück (8 bis zum Kill)
 - Profilbezug: Only a stated condition turns this into a legal hunt or attack.
 
 ### Torvosaurus – hoch (predator)

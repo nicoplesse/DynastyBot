@@ -1,6 +1,6 @@
 # Apatosaurus – Matchups
 
-Played solo against their full legal groups, Apatosaurus has 1 high-priority matchup where fight maths, pursuit and profile intent align. None of those matchups offers a reliable speed-based disengage once contact is forced.
+Played solo against their full legal groups, Apatosaurus has 2 high-priority matchups where fight maths, pursuit and profile intent align. None of those matchups offers a reliable speed-based disengage once contact is forced.
 
 ## Gefahren (wer dir gefährlich wird)
 
@@ -43,16 +43,6 @@ Rhamphorhynchus is linked by a specific profile rule. Rhamphorhynchus can approa
 - Kampf (beide Seiten legal max): 1 Rhamphorhynchus vs 1 Apatosaurus: the Apatosaurus side wins in about 1 s with 100% of its health left.
 - Profilbezug: The profile names this playable as prey or a target.
 
-### Therizinosaurus – spürbar (territorial-rival)
-Therizinosaurus can create a credible fight
-
-Therizinosaurus is linked by a specific profile rule. Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.
-- Verfolgung: Therizinosaurus is 70% faster on land; a clean escape is unlikely once spotted.
-- Kampf (du solo gegen ihre volle legale Gruppe): 1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left. (Kampfgewicht 5500 vs 8000)
-- Kampf (beide Seiten legal max): 1 Therizinosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 46% of its health left.
-- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 48 pro Haupttreffer vom Angreifer (43 bis zum Kill), 106 zurück (10 bis zum Kill)
-- Profilbezug: The profile names a direct aggression or rivalry rule.
-
 ### Giganotosaurus – conditional (conditional)
 Giganotosaurus matters only if it gets the right opening
 
@@ -62,6 +52,16 @@ Giganotosaurus is linked by a specific profile rule. Giganotosaurus is 70% faste
 - Kampf (beide Seiten legal max): 1 Giganotosaurus vs 1 Apatosaurus: the Apatosaurus side wins in about 30 s with 67% of its health left.
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 24 pro Haupttreffer vom Angreifer (85 bis zum Kill), 106 zurück (10 bis zum Kill)
 - Profilbezug: Only a stated condition turns this into a legal hunt or attack.
+
+### Sarcosuchus – sehr hoch (predator)
+Sarcosuchus can create a very narrow escape window
+
+Sarcosuchus is inside the legal hunt range. Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted. 3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.
+- Verfolgung: Sarcosuchus is 80% faster on land; a clean escape is unlikely once spotted.
+- Kampf (du solo gegen ihre volle legale Gruppe): 3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left. (Kampfgewicht 4500 vs 8000)
+- Kampf (beide Seiten legal max): 3 Sarcosuchus vs 1 Apatosaurus: the Sarcosuchus side wins in about 19 s with 54% of its health left.
+- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 17 pro Haupttreffer vom Angreifer (116 bis zum Kill), 142 zurück (5 bis zum Kill)
+- Profilbezug: Its profile permits hunting through Apex tier.
 
 ## Chancen (wen du jagen/schlagen kannst)
 

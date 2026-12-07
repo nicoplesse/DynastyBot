@@ -88,8 +88,8 @@ Das Tier oben unter „Spielt sich wie“ gilt in der Gruppe.
 - **Tyrannotitan** (spürbar): Tyrannotitan can create a credible fight
 - **Rhamphorhynchus** (spürbar): Rhamphorhynchus can create a credible fight
 - **Austroraptor** (spürbar): Austroraptor can create a credible fight
-- **Therizinosaurus** (spürbar): Therizinosaurus can create a credible fight
 - **Giganotosaurus** (conditional): Giganotosaurus matters only if it gets the right opening
+- **Therizinosaurus** (conditional): Therizinosaurus matters only if it gets the right opening
 - **Torvosaurus** (hoch): Torvosaurus can create a real pursuit problem
 
 **Beute & Chancen:**

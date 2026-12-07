@@ -12578,6 +12578,136 @@
         "confidence": "profile-specific"
       },
       {
+        "id": "therizinosaurus",
+        "name": "Therizinosaurus",
+        "family": "therizinosaurus",
+        "direction": "threat",
+        "band": "severe",
+        "kind": "territorial-rival",
+        "headline": "Therizinosaurus can create a very narrow escape window",
+        "summary": "Therizinosaurus is linked by a specific profile rule. The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land. 1 Therizinosaurus vs 1 Tyrannosaurus: the Therizinosaurus side wins in about 18 s with 5% of its health left, too narrow to call.",
+        "score": 82,
+        "visible": true,
+        "intent": {
+          "allowed": true,
+          "explicit": true,
+          "reason": "The profile names a direct aggression or rivalry rule."
+        },
+        "chase": {
+          "mode": "land",
+          "verdict": "attacker-edge",
+          "attackerSpeed": 850,
+          "targetSpeed": 800,
+          "speedMarginPct": 6.3,
+          "attackerDurationSeconds": 68.966,
+          "targetDurationSeconds": 45,
+          "durationMarginPct": 53.3,
+          "label": "The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land."
+        },
+        "encounter": {
+          "level": "frequent",
+          "sharedRegions": [
+            "cliff-edge-falls",
+            "east-passage",
+            "redwoods",
+            "hollow-hills",
+            "wollemi-forest"
+          ],
+          "overlap": 0.5,
+          "label": "5 shared mapped areas make contact plausible."
+        },
+        "facts": [
+          "The profile names a direct aggression or rivalry rule.",
+          "The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land.",
+          "1 Therizinosaurus vs 1 Tyrannosaurus: the Therizinosaurus side wins in about 18 s with 5% of its health left, too narrow to call.",
+          "5 shared mapped areas make contact plausible.",
+          "One-on-one, a Therizinosaurus claw attack lands 75 on Tyrannosaurus (14 to kill); a Tyrannosaurus bite lands 69 back (15 to kill)."
+        ],
+        "fight": {
+          "attackers": 1,
+          "defenders": 1,
+          "attackerChoice": "max",
+          "defenderChoice": 1,
+          "bleed": "off",
+          "duel": {
+            "attackerHit": 75,
+            "defenderHit": 69,
+            "attackerBurst": 108,
+            "defenderBurst": 119,
+            "attackerHitsToKill": 14,
+            "defenderHitsToKill": 15,
+            "attackerDps": 56.7,
+            "defenderDps": 53.7,
+            "attackerTimeToKill": 18,
+            "defenderTimeToKill": 19,
+            "attackerBleed": 0,
+            "defenderBleed": 0,
+            "attackerBleedOutpacesHeal": false,
+            "defenderBleedOutpacesHeal": false
+          },
+          "verdict": "close",
+          "sim": {
+            "winner": "attacker",
+            "seconds": 18,
+            "attackersLeft": 1,
+            "defendersLeft": 0,
+            "attackerHpShare": 0.05,
+            "defenderHpShare": 0,
+            "firstDown": {
+              "side": "defender",
+              "seconds": 17.75
+            }
+          },
+          "label": "1 Therizinosaurus vs 1 Tyrannosaurus: the Therizinosaurus side wins in about 18 s with 5% of its health left, too narrow to call.",
+          "detail": "1 attacker vs 1 defender",
+          "attackerCombatWeight": 5500,
+          "targetCombatWeight": 6000,
+          "attackerGroupLimit": 1,
+          "targetDefenderLimit": 2,
+          "attackerGroupUnlimited": false,
+          "targetDefendersUnlimited": false,
+          "legal": {
+            "verdict": "defender-advantage",
+            "label": "1 Therizinosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 10 s with 73% of its health left.",
+            "attackers": 1,
+            "defenders": 2
+          }
+        },
+        "attackerId": "therizinosaurus",
+        "targetId": "tyrannosaurus",
+        "core": {
+          "direction": "threat",
+          "attackerName": "Therizinosaurus",
+          "targetName": "Tyrannosaurus",
+          "chaseVerdict": "attacker-edge",
+          "chaseLabel": "The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land.",
+          "baseScore": 74,
+          "scoreCap": null,
+          "conditional": false,
+          "explicit": true,
+          "relationKind": "territorial-rival",
+          "summaryLead": "Therizinosaurus is linked by a specific profile rule."
+        },
+        "tags": [
+          "dangerous-defender"
+        ],
+        "evidence": [
+          {
+            "profileId": "therizinosaurus",
+            "profileName": "Therizinosaurus",
+            "section": "Quick View",
+            "text": "Female Therizinosaurus have competition with Apex terrestrial carnivores (Tyrannosaurus, Giganotosaurus, and Tyrannotitan), and will not tolerate them in their territory. Males, on the other hand, prefer to avoid them."
+          },
+          {
+            "profileId": "therizinosaurus",
+            "profileName": "Therizinosaurus",
+            "section": "Engagement Limits",
+            "text": "Rivalry with Apex Terrestrial Carnivores Once spotting one of these rivals (Tyrannosaurus, Giganotosaurus, and Tyrannotitan) within their territory, female Therizinosaurus must immediately territory challenge them or leave the POI."
+          }
+        ],
+        "confidence": "profile-specific"
+      },
+      {
         "id": "giganotosaurus",
         "name": "Giganotosaurus",
         "family": "giganotosaurus",
@@ -12937,120 +13067,6 @@
           "bleed",
           "endurance"
         ],
-        "evidence": [],
-        "confidence": "derived"
-      },
-      {
-        "id": "pycnonemosaurus",
-        "name": "Pycnonemosaurus",
-        "family": "pycnonemosaurus",
-        "direction": "threat",
-        "band": "severe",
-        "kind": "predator",
-        "headline": "Pycnonemosaurus can create a very narrow escape window",
-        "summary": "Pycnonemosaurus is inside the legal hunt range. Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted. 3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
-        "score": 85,
-        "visible": true,
-        "intent": {
-          "allowed": true,
-          "explicit": false,
-          "reason": "Its profile permits hunting through Giant tier."
-        },
-        "chase": {
-          "mode": "land",
-          "verdict": "attacker-faster",
-          "attackerSpeed": 1075,
-          "targetSpeed": 800,
-          "speedMarginPct": 34.4,
-          "attackerDurationSeconds": 91,
-          "targetDurationSeconds": 45,
-          "durationMarginPct": 102.2,
-          "label": "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted."
-        },
-        "encounter": {
-          "level": "frequent",
-          "sharedRegions": [
-            "cliff-edge-falls",
-            "crag-bluffs",
-            "wind-tunnels",
-            "hollow-hills"
-          ],
-          "overlap": 0.364,
-          "label": "4 shared mapped areas make contact plausible."
-        },
-        "facts": [
-          "Its profile permits hunting through Giant tier.",
-          "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted.",
-          "3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
-          "4 shared mapped areas make contact plausible.",
-          "One-on-one, a Pycnonemosaurus bite lands 27 on Tyrannosaurus (38 to kill); a Tyrannosaurus bite lands 120 back (6 to kill)."
-        ],
-        "fight": {
-          "attackers": 3,
-          "defenders": 1,
-          "attackerChoice": "max",
-          "defenderChoice": 1,
-          "bleed": "off",
-          "duel": {
-            "attackerHit": 27,
-            "defenderHit": 120,
-            "attackerBurst": 64,
-            "defenderBurst": 206,
-            "attackerHitsToKill": 38,
-            "defenderHitsToKill": 6,
-            "attackerDps": 28.8,
-            "defenderDps": 92.9,
-            "attackerTimeToKill": 35,
-            "defenderTimeToKill": 7,
-            "attackerBleed": 0,
-            "defenderBleed": 0,
-            "attackerBleedOutpacesHeal": false,
-            "defenderBleedOutpacesHeal": false
-          },
-          "verdict": "close",
-          "sim": {
-            "winner": "attacker",
-            "seconds": 14,
-            "attackersLeft": 1,
-            "defendersLeft": 0,
-            "attackerHpShare": 0.33,
-            "defenderHpShare": 0,
-            "firstDown": {
-              "side": "attacker",
-              "seconds": 7
-            }
-          },
-          "label": "3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
-          "detail": "3 attackers vs 1 defender",
-          "attackerCombatWeight": 3500,
-          "targetCombatWeight": 6000,
-          "attackerGroupLimit": 3,
-          "targetDefenderLimit": 2,
-          "attackerGroupUnlimited": false,
-          "targetDefendersUnlimited": false,
-          "legal": {
-            "verdict": "defender-advantage",
-            "label": "3 Pycnonemosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 11 s with 70% of its health left.",
-            "attackers": 3,
-            "defenders": 2
-          }
-        },
-        "attackerId": "pycnonemosaurus",
-        "targetId": "tyrannosaurus",
-        "core": {
-          "direction": "threat",
-          "attackerName": "Pycnonemosaurus",
-          "targetName": "Tyrannosaurus",
-          "chaseVerdict": "attacker-faster",
-          "chaseLabel": "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted.",
-          "baseScore": 77,
-          "scoreCap": null,
-          "conditional": false,
-          "explicit": false,
-          "relationKind": null,
-          "summaryLead": "Pycnonemosaurus is inside the legal hunt range."
-        },
-        "tags": [],
         "evidence": [],
         "confidence": "derived"
       }
@@ -13897,6 +13913,120 @@
     "reserve": {
       "threats": [
         {
+          "id": "pycnonemosaurus",
+          "name": "Pycnonemosaurus",
+          "family": "pycnonemosaurus",
+          "direction": "threat",
+          "band": "severe",
+          "kind": "predator",
+          "headline": "Pycnonemosaurus can create a very narrow escape window",
+          "summary": "Pycnonemosaurus is inside the legal hunt range. Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted. 3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
+          "score": 85,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": false,
+            "reason": "Its profile permits hunting through Giant tier."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "attacker-faster",
+            "attackerSpeed": 1075,
+            "targetSpeed": 800,
+            "speedMarginPct": 34.4,
+            "attackerDurationSeconds": 91,
+            "targetDurationSeconds": 45,
+            "durationMarginPct": 102.2,
+            "label": "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted."
+          },
+          "encounter": {
+            "level": "frequent",
+            "sharedRegions": [
+              "cliff-edge-falls",
+              "crag-bluffs",
+              "wind-tunnels",
+              "hollow-hills"
+            ],
+            "overlap": 0.364,
+            "label": "4 shared mapped areas make contact plausible."
+          },
+          "facts": [
+            "Its profile permits hunting through Giant tier.",
+            "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted.",
+            "3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
+            "4 shared mapped areas make contact plausible.",
+            "One-on-one, a Pycnonemosaurus bite lands 27 on Tyrannosaurus (38 to kill); a Tyrannosaurus bite lands 120 back (6 to kill)."
+          ],
+          "fight": {
+            "attackers": 3,
+            "defenders": 1,
+            "attackerChoice": "max",
+            "defenderChoice": 1,
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 27,
+              "defenderHit": 120,
+              "attackerBurst": 64,
+              "defenderBurst": 206,
+              "attackerHitsToKill": 38,
+              "defenderHitsToKill": 6,
+              "attackerDps": 28.8,
+              "defenderDps": 92.9,
+              "attackerTimeToKill": 35,
+              "defenderTimeToKill": 7,
+              "attackerBleed": 0,
+              "defenderBleed": 0,
+              "attackerBleedOutpacesHeal": false,
+              "defenderBleedOutpacesHeal": false
+            },
+            "verdict": "close",
+            "sim": {
+              "winner": "attacker",
+              "seconds": 14,
+              "attackersLeft": 1,
+              "defendersLeft": 0,
+              "attackerHpShare": 0.33,
+              "defenderHpShare": 0,
+              "firstDown": {
+                "side": "attacker",
+                "seconds": 7
+              }
+            },
+            "label": "3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.",
+            "detail": "3 attackers vs 1 defender",
+            "attackerCombatWeight": 3500,
+            "targetCombatWeight": 6000,
+            "attackerGroupLimit": 3,
+            "targetDefenderLimit": 2,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "defender-advantage",
+              "label": "3 Pycnonemosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 11 s with 70% of its health left.",
+              "attackers": 3,
+              "defenders": 2
+            }
+          },
+          "attackerId": "pycnonemosaurus",
+          "targetId": "tyrannosaurus",
+          "core": {
+            "direction": "threat",
+            "attackerName": "Pycnonemosaurus",
+            "targetName": "Tyrannosaurus",
+            "chaseVerdict": "attacker-faster",
+            "chaseLabel": "Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted.",
+            "baseScore": 77,
+            "scoreCap": null,
+            "conditional": false,
+            "explicit": false,
+            "relationKind": null,
+            "summaryLead": "Pycnonemosaurus is inside the legal hunt range."
+          },
+          "tags": [],
+          "evidence": [],
+          "confidence": "derived"
+        },
+        {
           "id": "ceratosaurus",
           "name": "Ceratosaurus",
           "family": "ceratosaurus",
@@ -14469,121 +14599,6 @@
           },
           "tags": [
             "dangerous-defender"
-          ],
-          "evidence": [],
-          "confidence": "derived"
-        },
-        {
-          "id": "allosaurus",
-          "name": "Allosaurus",
-          "family": "allosaurus",
-          "direction": "threat",
-          "band": "high",
-          "kind": "predator",
-          "headline": "Allosaurus can create a real pursuit problem",
-          "summary": "Allosaurus is inside the legal hunt range. Allosaurus is 30% faster on land; a clean escape is unlikely once spotted. 3 Allosaurus vs 1 Tyrannosaurus: the Tyrannosaurus side wins in about 23 s with 2% of its health left, too narrow to call.",
-          "score": 71,
-          "visible": true,
-          "intent": {
-            "allowed": true,
-            "explicit": false,
-            "reason": "Its profile permits hunting through Apex tier."
-          },
-          "chase": {
-            "mode": "land",
-            "verdict": "attacker-faster",
-            "attackerSpeed": 1040,
-            "targetSpeed": 800,
-            "speedMarginPct": 30,
-            "attackerDurationSeconds": 91,
-            "targetDurationSeconds": 45,
-            "durationMarginPct": 102.2,
-            "label": "Allosaurus is 30% faster on land; a clean escape is unlikely once spotted."
-          },
-          "encounter": {
-            "level": "possible",
-            "sharedRegions": [
-              "crag-bluffs"
-            ],
-            "overlap": 0.063,
-            "label": "They overlap in 1 mapped area, so the matchup is situational."
-          },
-          "facts": [
-            "Its profile permits hunting through Apex tier.",
-            "Allosaurus is 30% faster on land; a clean escape is unlikely once spotted.",
-            "3 Allosaurus vs 1 Tyrannosaurus: the Tyrannosaurus side wins in about 23 s with 2% of its health left, too narrow to call.",
-            "They overlap in 1 mapped area, so the matchup is situational.",
-            "One-on-one, a Allosaurus bite lands 28 on Tyrannosaurus (36 to kill); a Tyrannosaurus bite lands 112 back (6 to kill).",
-            "Allosaurus's bleed builds faster than Tyrannosaurus heals it, blocks its healing and ignores armour; that pressure comes on top of the direct damage.",
-            "Allosaurus has an explicit ambush style, so raw top speed understates the opening danger."
-          ],
-          "fight": {
-            "attackers": 3,
-            "defenders": 1,
-            "attackerChoice": "max",
-            "defenderChoice": 1,
-            "bleed": "off",
-            "duel": {
-              "attackerHit": 28,
-              "defenderHit": 112,
-              "attackerBurst": 40,
-              "defenderBurst": 192,
-              "attackerHitsToKill": 36,
-              "defenderHitsToKill": 6,
-              "attackerDps": 21.8,
-              "defenderDps": 86.7,
-              "attackerTimeToKill": 46,
-              "defenderTimeToKill": 7,
-              "attackerBleed": 0.071,
-              "defenderBleed": 0,
-              "attackerBleedOutpacesHeal": true,
-              "defenderBleedOutpacesHeal": false
-            },
-            "verdict": "close",
-            "sim": {
-              "winner": "defender",
-              "seconds": 23,
-              "attackersLeft": 0,
-              "defendersLeft": 1,
-              "attackerHpShare": 0,
-              "defenderHpShare": 0.02,
-              "firstDown": {
-                "side": "attacker",
-                "seconds": 7.5
-              }
-            },
-            "label": "3 Allosaurus vs 1 Tyrannosaurus: the Tyrannosaurus side wins in about 23 s with 2% of its health left, too narrow to call.",
-            "detail": "3 attackers vs 1 defender",
-            "attackerCombatWeight": 3750,
-            "targetCombatWeight": 6000,
-            "attackerGroupLimit": 3,
-            "targetDefenderLimit": 2,
-            "attackerGroupUnlimited": false,
-            "targetDefendersUnlimited": false,
-            "legal": {
-              "verdict": "defender-advantage",
-              "label": "3 Allosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 11 s with 75% of its health left.",
-              "attackers": 3,
-              "defenders": 2
-            }
-          },
-          "attackerId": "allosaurus",
-          "targetId": "tyrannosaurus",
-          "core": {
-            "direction": "threat",
-            "attackerName": "Allosaurus",
-            "targetName": "Tyrannosaurus",
-            "chaseVerdict": "attacker-faster",
-            "chaseLabel": "Allosaurus is 30% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 63,
-            "scoreCap": null,
-            "conditional": false,
-            "explicit": false,
-            "relationKind": null,
-            "summaryLead": "Allosaurus is inside the legal hunt range."
-          },
-          "tags": [
-            "ambush"
           ],
           "evidence": [],
           "confidence": "derived"
@@ -15402,6 +15417,36 @@
         "engagementLimit": 2,
         "engagementUnlimited": false
       },
+      "therizinosaurus": {
+        "id": "therizinosaurus",
+        "name": "Therizinosaurus",
+        "cw": 5500,
+        "hp": 1000,
+        "armor": 1.1,
+        "dps": 68,
+        "primary": {
+          "label": "Claw Attack",
+          "damage": 90,
+          "cooldown": 1.5
+        },
+        "burst": {
+          "label": "Claw Charged Attack",
+          "damage": 130,
+          "cooldown": 5,
+          "situational": false
+        },
+        "attacks": [
+          "Claw Attack",
+          "Claw Charged Attack"
+        ],
+        "bleedPerSecond": 0,
+        "bleedHealRate": 0.032,
+        "estimated": false,
+        "huntLimit": 1,
+        "huntUnlimited": false,
+        "engagementLimit": 2,
+        "engagementUnlimited": false
+      },
       "giganotosaurus": {
         "id": "giganotosaurus",
         "name": "Giganotosaurus",
@@ -15489,37 +15534,6 @@
         "bleedPerSecond": 0.317,
         "bleedHealRate": 0.032,
         "estimated": true,
-        "huntLimit": 3,
-        "huntUnlimited": false,
-        "engagementLimit": 3,
-        "engagementUnlimited": false
-      },
-      "pycnonemosaurus": {
-        "id": "pycnonemosaurus",
-        "name": "Pycnonemosaurus",
-        "cw": 3500,
-        "hp": 650,
-        "armor": 1,
-        "dps": 54.33,
-        "primary": {
-          "label": "Bite",
-          "damage": 50,
-          "cooldown": 1.2
-        },
-        "burst": {
-          "label": "Trick Shot Headbutt",
-          "damage": 120,
-          "cooldown": 7.5,
-          "situational": false
-        },
-        "attacks": [
-          "Bite",
-          "Trick Shot Headbutt",
-          "Headbutt"
-        ],
-        "bleedPerSecond": 0,
-        "bleedHealRate": 0.032,
-        "estimated": false,
         "huntLimit": 3,
         "huntUnlimited": false,
         "engagementLimit": 3,
@@ -15680,6 +15694,37 @@
         "engagementLimit": 1,
         "engagementUnlimited": false
       },
+      "pycnonemosaurus": {
+        "id": "pycnonemosaurus",
+        "name": "Pycnonemosaurus",
+        "cw": 3500,
+        "hp": 650,
+        "armor": 1,
+        "dps": 54.33,
+        "primary": {
+          "label": "Bite",
+          "damage": 50,
+          "cooldown": 1.2
+        },
+        "burst": {
+          "label": "Trick Shot Headbutt",
+          "damage": 120,
+          "cooldown": 7.5,
+          "situational": false
+        },
+        "attacks": [
+          "Bite",
+          "Trick Shot Headbutt",
+          "Headbutt"
+        ],
+        "bleedPerSecond": 0,
+        "bleedHealRate": 0.032,
+        "estimated": false,
+        "huntLimit": 3,
+        "huntUnlimited": false,
+        "engagementLimit": 3,
+        "engagementUnlimited": false
+      },
       "ceratosaurus": {
         "id": "ceratosaurus",
         "name": "Ceratosaurus",
@@ -15828,36 +15873,6 @@
         "huntLimit": 5,
         "huntUnlimited": false,
         "engagementLimit": 5,
-        "engagementUnlimited": false
-      },
-      "allosaurus": {
-        "id": "allosaurus",
-        "name": "Allosaurus",
-        "cw": 3750,
-        "hp": 650,
-        "armor": 1,
-        "dps": 38.33,
-        "primary": {
-          "label": "Bite",
-          "damage": 50,
-          "cooldown": 1.5
-        },
-        "burst": {
-          "label": "Hatchet Bite",
-          "damage": 70,
-          "cooldown": 4,
-          "situational": false
-        },
-        "attacks": [
-          "Bite",
-          "Hatchet Bite"
-        ],
-        "bleedPerSecond": 0.113,
-        "bleedHealRate": 0.032,
-        "estimated": false,
-        "huntLimit": 3,
-        "huntUnlimited": false,
-        "engagementLimit": 3,
         "engagementUnlimited": false
       },
       "argentinosaurus": {

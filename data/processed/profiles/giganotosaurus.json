@@ -10553,6 +10553,134 @@
         "confidence": "profile-specific"
       },
       {
+        "id": "therizinosaurus",
+        "name": "Therizinosaurus",
+        "family": "therizinosaurus",
+        "direction": "threat",
+        "band": "severe",
+        "kind": "territorial-rival",
+        "headline": "Therizinosaurus can create a very narrow escape window",
+        "summary": "Therizinosaurus is linked by a specific profile rule. The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land. 1 Therizinosaurus vs 1 Giganotosaurus: the Therizinosaurus side wins in about 16 s with 39% of its health left.",
+        "score": 83,
+        "visible": true,
+        "intent": {
+          "allowed": true,
+          "explicit": true,
+          "reason": "The profile names a direct aggression or rivalry rule."
+        },
+        "chase": {
+          "mode": "land",
+          "verdict": "attacker-edge",
+          "attackerSpeed": 850,
+          "targetSpeed": 850,
+          "speedMarginPct": 0,
+          "attackerDurationSeconds": 68.966,
+          "targetDurationSeconds": 50,
+          "durationMarginPct": 37.9,
+          "label": "The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land."
+        },
+        "encounter": {
+          "level": "possible",
+          "sharedRegions": [
+            "steep-run",
+            "cedrus-forest",
+            "cliff-edge-falls"
+          ],
+          "overlap": 0.273,
+          "label": "They overlap in 3 mapped areas, so the matchup is situational."
+        },
+        "facts": [
+          "The profile names a direct aggression or rivalry rule.",
+          "The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land.",
+          "1 Therizinosaurus vs 1 Giganotosaurus: the Therizinosaurus side wins in about 16 s with 39% of its health left.",
+          "They overlap in 3 mapped areas, so the matchup is situational.",
+          "One-on-one, a Therizinosaurus claw attack lands 82 on Giganotosaurus (13 to kill); a Giganotosaurus bite lands 41 back (25 to kill)."
+        ],
+        "fight": {
+          "attackers": 1,
+          "defenders": 1,
+          "attackerChoice": "max",
+          "defenderChoice": 1,
+          "bleed": "off",
+          "duel": {
+            "attackerHit": 82,
+            "defenderHit": 41,
+            "attackerBurst": 118,
+            "defenderBurst": 82,
+            "attackerHitsToKill": 13,
+            "defenderHitsToKill": 25,
+            "attackerDps": 61.8,
+            "defenderDps": 37.7,
+            "attackerTimeToKill": 16,
+            "defenderTimeToKill": 27,
+            "attackerBleed": 0,
+            "defenderBleed": 0.142,
+            "attackerBleedOutpacesHeal": false,
+            "defenderBleedOutpacesHeal": true
+          },
+          "verdict": "attacker-advantage",
+          "sim": {
+            "winner": "attacker",
+            "seconds": 16,
+            "attackersLeft": 1,
+            "defendersLeft": 0,
+            "attackerHpShare": 0.39,
+            "defenderHpShare": 0,
+            "firstDown": {
+              "side": "defender",
+              "seconds": 16.25
+            }
+          },
+          "label": "1 Therizinosaurus vs 1 Giganotosaurus: the Therizinosaurus side wins in about 16 s with 39% of its health left.",
+          "detail": "1 attacker vs 1 defender",
+          "attackerCombatWeight": 5500,
+          "targetCombatWeight": 5500,
+          "attackerGroupLimit": 1,
+          "targetDefenderLimit": 2,
+          "attackerGroupUnlimited": false,
+          "targetDefendersUnlimited": false,
+          "legal": {
+            "verdict": "defender-advantage",
+            "label": "1 Therizinosaurus vs 2 Giganotosaurus: the Giganotosaurus side wins in about 14 s with 58% of its health left.",
+            "attackers": 1,
+            "defenders": 2
+          }
+        },
+        "attackerId": "therizinosaurus",
+        "targetId": "giganotosaurus",
+        "core": {
+          "direction": "threat",
+          "attackerName": "Therizinosaurus",
+          "targetName": "Giganotosaurus",
+          "chaseVerdict": "attacker-edge",
+          "chaseLabel": "The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land.",
+          "baseScore": 65,
+          "scoreCap": null,
+          "conditional": false,
+          "explicit": true,
+          "relationKind": "territorial-rival",
+          "summaryLead": "Therizinosaurus is linked by a specific profile rule."
+        },
+        "tags": [
+          "dangerous-defender"
+        ],
+        "evidence": [
+          {
+            "profileId": "therizinosaurus",
+            "profileName": "Therizinosaurus",
+            "section": "Quick View",
+            "text": "Female Therizinosaurus have competition with Apex terrestrial carnivores (Tyrannosaurus, Giganotosaurus, and Tyrannotitan), and will not tolerate them in their territory. Males, on the other hand, prefer to avoid them."
+          },
+          {
+            "profileId": "therizinosaurus",
+            "profileName": "Therizinosaurus",
+            "section": "Engagement Limits",
+            "text": "Rivalry with Apex Terrestrial Carnivores Once spotting one of these rivals (Tyrannosaurus, Giganotosaurus, and Tyrannotitan) within their territory, female Therizinosaurus must immediately territory challenge them or leave the POI."
+          }
+        ],
+        "confidence": "profile-specific"
+      },
+      {
         "id": "tyrannosaurus",
         "name": "Tyrannosaurus",
         "family": "tyrannosaurus",
@@ -11028,124 +11156,6 @@
         },
         "tags": [
           "ambush"
-        ],
-        "evidence": [],
-        "confidence": "derived"
-      },
-      {
-        "id": "maip",
-        "name": "Maip",
-        "family": "maip",
-        "direction": "threat",
-        "band": "severe",
-        "kind": "predator",
-        "headline": "Maip can create a very narrow escape window",
-        "summary": "Maip is inside the legal hunt range. Maip is 21% faster on land; a clean escape is unlikely once spotted. 3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
-        "score": 89,
-        "visible": true,
-        "intent": {
-          "allowed": true,
-          "explicit": false,
-          "reason": "Its profile permits hunting through Apex tier."
-        },
-        "chase": {
-          "mode": "land",
-          "verdict": "attacker-faster",
-          "attackerSpeed": 1025,
-          "targetSpeed": 850,
-          "speedMarginPct": 20.6,
-          "attackerDurationSeconds": 90.909,
-          "targetDurationSeconds": 50,
-          "durationMarginPct": 81.8,
-          "label": "Maip is 21% faster on land; a clean escape is unlikely once spotted."
-        },
-        "encounter": {
-          "level": "frequent",
-          "sharedRegions": [
-            "steep-run",
-            "cedrus-forest",
-            "black-fern-hills",
-            "cliff-edge-falls"
-          ],
-          "overlap": 0.333,
-          "label": "4 shared mapped areas make contact plausible."
-        },
-        "facts": [
-          "Its profile permits hunting through Apex tier.",
-          "Maip is 21% faster on land; a clean escape is unlikely once spotted.",
-          "3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
-          "4 shared mapped areas make contact plausible.",
-          "One-on-one, a Maip claw lands 40 on Giganotosaurus (26 to kill); a Giganotosaurus bite lands 62 back (11 to kill).",
-          "Maip's bleed builds faster than Giganotosaurus heals it, blocks its healing and ignores armour; that pressure comes on top of the direct damage."
-        ],
-        "fight": {
-          "attackers": 3,
-          "defenders": 1,
-          "attackerChoice": "max",
-          "defenderChoice": 1,
-          "bleed": "off",
-          "duel": {
-            "attackerHit": 40,
-            "defenderHit": 62,
-            "attackerBurst": 60,
-            "defenderBurst": 124,
-            "attackerHitsToKill": 26,
-            "defenderHitsToKill": 11,
-            "attackerDps": 30.4,
-            "defenderDps": 57.1,
-            "attackerTimeToKill": 33,
-            "defenderTimeToKill": 11,
-            "attackerBleed": 0.231,
-            "defenderBleed": 0.195,
-            "attackerBleedOutpacesHeal": true,
-            "defenderBleedOutpacesHeal": true
-          },
-          "verdict": "attacker-advantage",
-          "sim": {
-            "winner": "attacker",
-            "seconds": 11,
-            "attackersLeft": 3,
-            "defendersLeft": 0,
-            "attackerHpShare": 0.68,
-            "defenderHpShare": 0,
-            "firstDown": {
-              "side": "defender",
-              "seconds": 11
-            }
-          },
-          "label": "3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
-          "detail": "3 attackers vs 1 defender",
-          "attackerCombatWeight": 4000,
-          "targetCombatWeight": 5500,
-          "attackerGroupLimit": 3,
-          "targetDefenderLimit": 2,
-          "attackerGroupUnlimited": false,
-          "targetDefendersUnlimited": false,
-          "legal": {
-            "verdict": "defender-advantage",
-            "label": "3 Maip vs 2 Giganotosaurus: the Giganotosaurus side wins in about 19 s with 46% of its health left.",
-            "attackers": 3,
-            "defenders": 2
-          }
-        },
-        "attackerId": "maip",
-        "targetId": "giganotosaurus",
-        "core": {
-          "direction": "threat",
-          "attackerName": "Maip",
-          "targetName": "Giganotosaurus",
-          "chaseVerdict": "attacker-faster",
-          "chaseLabel": "Maip is 21% faster on land; a clean escape is unlikely once spotted.",
-          "baseScore": 71,
-          "scoreCap": null,
-          "conditional": false,
-          "explicit": false,
-          "relationKind": null,
-          "summaryLead": "Maip is inside the legal hunt range."
-        },
-        "tags": [
-          "bleed",
-          "endurance"
         ],
         "evidence": [],
         "confidence": "derived"
@@ -12129,6 +12139,124 @@
     "reserve": {
       "threats": [
         {
+          "id": "maip",
+          "name": "Maip",
+          "family": "maip",
+          "direction": "threat",
+          "band": "severe",
+          "kind": "predator",
+          "headline": "Maip can create a very narrow escape window",
+          "summary": "Maip is inside the legal hunt range. Maip is 21% faster on land; a clean escape is unlikely once spotted. 3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
+          "score": 89,
+          "visible": true,
+          "intent": {
+            "allowed": true,
+            "explicit": false,
+            "reason": "Its profile permits hunting through Apex tier."
+          },
+          "chase": {
+            "mode": "land",
+            "verdict": "attacker-faster",
+            "attackerSpeed": 1025,
+            "targetSpeed": 850,
+            "speedMarginPct": 20.6,
+            "attackerDurationSeconds": 90.909,
+            "targetDurationSeconds": 50,
+            "durationMarginPct": 81.8,
+            "label": "Maip is 21% faster on land; a clean escape is unlikely once spotted."
+          },
+          "encounter": {
+            "level": "frequent",
+            "sharedRegions": [
+              "steep-run",
+              "cedrus-forest",
+              "black-fern-hills",
+              "cliff-edge-falls"
+            ],
+            "overlap": 0.333,
+            "label": "4 shared mapped areas make contact plausible."
+          },
+          "facts": [
+            "Its profile permits hunting through Apex tier.",
+            "Maip is 21% faster on land; a clean escape is unlikely once spotted.",
+            "3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
+            "4 shared mapped areas make contact plausible.",
+            "One-on-one, a Maip claw lands 40 on Giganotosaurus (26 to kill); a Giganotosaurus bite lands 62 back (11 to kill).",
+            "Maip's bleed builds faster than Giganotosaurus heals it, blocks its healing and ignores armour; that pressure comes on top of the direct damage."
+          ],
+          "fight": {
+            "attackers": 3,
+            "defenders": 1,
+            "attackerChoice": "max",
+            "defenderChoice": 1,
+            "bleed": "off",
+            "duel": {
+              "attackerHit": 40,
+              "defenderHit": 62,
+              "attackerBurst": 60,
+              "defenderBurst": 124,
+              "attackerHitsToKill": 26,
+              "defenderHitsToKill": 11,
+              "attackerDps": 30.4,
+              "defenderDps": 57.1,
+              "attackerTimeToKill": 33,
+              "defenderTimeToKill": 11,
+              "attackerBleed": 0.231,
+              "defenderBleed": 0.195,
+              "attackerBleedOutpacesHeal": true,
+              "defenderBleedOutpacesHeal": true
+            },
+            "verdict": "attacker-advantage",
+            "sim": {
+              "winner": "attacker",
+              "seconds": 11,
+              "attackersLeft": 3,
+              "defendersLeft": 0,
+              "attackerHpShare": 0.68,
+              "defenderHpShare": 0,
+              "firstDown": {
+                "side": "defender",
+                "seconds": 11
+              }
+            },
+            "label": "3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.",
+            "detail": "3 attackers vs 1 defender",
+            "attackerCombatWeight": 4000,
+            "targetCombatWeight": 5500,
+            "attackerGroupLimit": 3,
+            "targetDefenderLimit": 2,
+            "attackerGroupUnlimited": false,
+            "targetDefendersUnlimited": false,
+            "legal": {
+              "verdict": "defender-advantage",
+              "label": "3 Maip vs 2 Giganotosaurus: the Giganotosaurus side wins in about 19 s with 46% of its health left.",
+              "attackers": 3,
+              "defenders": 2
+            }
+          },
+          "attackerId": "maip",
+          "targetId": "giganotosaurus",
+          "core": {
+            "direction": "threat",
+            "attackerName": "Maip",
+            "targetName": "Giganotosaurus",
+            "chaseVerdict": "attacker-faster",
+            "chaseLabel": "Maip is 21% faster on land; a clean escape is unlikely once spotted.",
+            "baseScore": 71,
+            "scoreCap": null,
+            "conditional": false,
+            "explicit": false,
+            "relationKind": null,
+            "summaryLead": "Maip is inside the legal hunt range."
+          },
+          "tags": [
+            "bleed",
+            "endurance"
+          ],
+          "evidence": [],
+          "confidence": "derived"
+        },
+        {
           "id": "torvosaurus",
           "name": "Torvosaurus",
           "family": "torvosaurus",
@@ -12700,122 +12828,6 @@
             "summaryLead": "Concavenator is inside the legal hunt range."
           },
           "tags": [],
-          "evidence": [],
-          "confidence": "derived"
-        },
-        {
-          "id": "latenivenatrix",
-          "name": "Latenivenatrix",
-          "family": "latenivenatrix",
-          "direction": "threat",
-          "band": "high",
-          "kind": "predator",
-          "headline": "Latenivenatrix can create a real pursuit problem",
-          "summary": "Latenivenatrix is inside the legal hunt range. Latenivenatrix is 26% faster on land; a clean escape is unlikely once spotted. 8 Latenivenatrix vs 1 Giganotosaurus: the Latenivenatrix side wins in about 22 s with 12% of its health left, too narrow to call.",
-          "score": 64,
-          "visible": true,
-          "intent": {
-            "allowed": true,
-            "explicit": false,
-            "reason": "Its profile permits hunting through Apex tier."
-          },
-          "chase": {
-            "mode": "land",
-            "verdict": "attacker-faster",
-            "attackerSpeed": 1075,
-            "targetSpeed": 850,
-            "speedMarginPct": 26.5,
-            "attackerDurationSeconds": 250,
-            "targetDurationSeconds": 50,
-            "durationMarginPct": 400,
-            "label": "Latenivenatrix is 26% faster on land; a clean escape is unlikely once spotted."
-          },
-          "encounter": {
-            "level": "possible",
-            "sharedRegions": [
-              "steep-run",
-              "cedrus-forest",
-              "cliff-edge-falls"
-            ],
-            "overlap": 0.214,
-            "label": "They overlap in 3 mapped areas, so the matchup is situational."
-          },
-          "facts": [
-            "Its profile permits hunting through Apex tier.",
-            "Latenivenatrix is 26% faster on land; a clean escape is unlikely once spotted.",
-            "8 Latenivenatrix vs 1 Giganotosaurus: the Latenivenatrix side wins in about 22 s with 12% of its health left, too narrow to call.",
-            "They overlap in 3 mapped areas, so the matchup is situational.",
-            "One-on-one, a Latenivenatrix bite lands 9 on Giganotosaurus (109 to kill); a Giganotosaurus bite lands 177 back (3 to kill).",
-            "Its maximum hunting setup includes 2 Achillobator companions; the model never assumes an unlimited swarm."
-          ],
-          "fight": {
-            "attackers": 8,
-            "defenders": 1,
-            "attackerChoice": "max",
-            "defenderChoice": 1,
-            "bleed": "off",
-            "duel": {
-              "attackerHit": 9,
-              "defenderHit": 177,
-              "attackerBurst": 21,
-              "defenderBurst": 354,
-              "attackerHitsToKill": 109,
-              "defenderHitsToKill": 3,
-              "attackerDps": 9.3,
-              "defenderDps": 163,
-              "attackerTimeToKill": 108,
-              "defenderTimeToKill": 3,
-              "attackerBleed": 0,
-              "defenderBleed": 0.558,
-              "attackerBleedOutpacesHeal": false,
-              "defenderBleedOutpacesHeal": true
-            },
-            "verdict": "close",
-            "sim": {
-              "winner": "attacker",
-              "seconds": 22,
-              "attackersLeft": 1,
-              "defendersLeft": 0,
-              "attackerHpShare": 0.12,
-              "defenderHpShare": 0,
-              "firstDown": {
-                "side": "attacker",
-                "seconds": 3.25
-              }
-            },
-            "label": "8 Latenivenatrix vs 1 Giganotosaurus: the Latenivenatrix side wins in about 22 s with 12% of its health left, too narrow to call.",
-            "detail": "8 attackers vs 1 defender",
-            "attackerCombatWeight": 1400,
-            "targetCombatWeight": 5500,
-            "attackerGroupLimit": 8,
-            "targetDefenderLimit": 2,
-            "attackerGroupUnlimited": false,
-            "targetDefendersUnlimited": false,
-            "legal": {
-              "verdict": "defender-advantage",
-              "label": "8 Latenivenatrix vs 2 Giganotosaurus: the Giganotosaurus side wins in about 13 s with 74% of its health left.",
-              "attackers": 8,
-              "defenders": 2
-            }
-          },
-          "attackerId": "latenivenatrix",
-          "targetId": "giganotosaurus",
-          "core": {
-            "direction": "threat",
-            "attackerName": "Latenivenatrix",
-            "targetName": "Giganotosaurus",
-            "chaseVerdict": "attacker-faster",
-            "chaseLabel": "Latenivenatrix is 26% faster on land; a clean escape is unlikely once spotted.",
-            "baseScore": 56,
-            "scoreCap": null,
-            "conditional": false,
-            "explicit": false,
-            "relationKind": null,
-            "summaryLead": "Latenivenatrix is inside the legal hunt range."
-          },
-          "tags": [
-            "pounce"
-          ],
           "evidence": [],
           "confidence": "derived"
         }
@@ -13468,6 +13480,36 @@
         "engagementLimit": 2,
         "engagementUnlimited": false
       },
+      "therizinosaurus": {
+        "id": "therizinosaurus",
+        "name": "Therizinosaurus",
+        "cw": 5500,
+        "hp": 1000,
+        "armor": 1.1,
+        "dps": 68,
+        "primary": {
+          "label": "Claw Attack",
+          "damage": 90,
+          "cooldown": 1.5
+        },
+        "burst": {
+          "label": "Claw Charged Attack",
+          "damage": 130,
+          "cooldown": 5,
+          "situational": false
+        },
+        "attacks": [
+          "Claw Attack",
+          "Claw Charged Attack"
+        ],
+        "bleedPerSecond": 0,
+        "bleedHealRate": 0.032,
+        "estimated": false,
+        "huntLimit": 1,
+        "huntUnlimited": false,
+        "engagementLimit": 2,
+        "engagementUnlimited": false
+      },
       "tyrannosaurus": {
         "id": "tyrannosaurus",
         "name": "Tyrannosaurus",
@@ -13584,36 +13626,6 @@
         "bleedPerSecond": 0.113,
         "bleedHealRate": 0.032,
         "estimated": false,
-        "huntLimit": 3,
-        "huntUnlimited": false,
-        "engagementLimit": 3,
-        "engagementUnlimited": false
-      },
-      "maip": {
-        "id": "maip",
-        "name": "Maip",
-        "cw": 4000,
-        "hp": 650,
-        "armor": 1,
-        "dps": 46,
-        "primary": {
-          "label": "Claw",
-          "damage": 60,
-          "cooldown": 1.5
-        },
-        "burst": {
-          "label": "Claw Charged",
-          "damage": 90,
-          "cooldown": 5,
-          "situational": false
-        },
-        "attacks": [
-          "Claw",
-          "Claw Charged"
-        ],
-        "bleedPerSecond": 0.317,
-        "bleedHealRate": 0.032,
-        "estimated": true,
         "huntLimit": 3,
         "huntUnlimited": false,
         "engagementLimit": 3,
@@ -13798,6 +13810,36 @@
         "engagementLimit": 10,
         "engagementUnlimited": false
       },
+      "maip": {
+        "id": "maip",
+        "name": "Maip",
+        "cw": 4000,
+        "hp": 650,
+        "armor": 1,
+        "dps": 46,
+        "primary": {
+          "label": "Claw",
+          "damage": 60,
+          "cooldown": 1.5
+        },
+        "burst": {
+          "label": "Claw Charged",
+          "damage": 90,
+          "cooldown": 5,
+          "situational": false
+        },
+        "attacks": [
+          "Claw",
+          "Claw Charged"
+        ],
+        "bleedPerSecond": 0.317,
+        "bleedHealRate": 0.032,
+        "estimated": true,
+        "huntLimit": 3,
+        "huntUnlimited": false,
+        "engagementLimit": 3,
+        "engagementUnlimited": false
+      },
       "torvosaurus": {
         "id": "torvosaurus",
         "name": "Torvosaurus",
@@ -13949,35 +13991,6 @@
         "huntLimit": 4,
         "huntUnlimited": false,
         "engagementLimit": 4,
-        "engagementUnlimited": false
-      },
-      "latenivenatrix": {
-        "id": "latenivenatrix",
-        "name": "Latenivenatrix",
-        "cw": 1400,
-        "hp": 500,
-        "armor": 1,
-        "dps": 40,
-        "primary": {
-          "label": "Bite",
-          "damage": 40,
-          "cooldown": 1
-        },
-        "burst": {
-          "label": "Shred",
-          "damage": 90,
-          "cooldown": 1.5,
-          "situational": true
-        },
-        "attacks": [
-          "Bite"
-        ],
-        "bleedPerSecond": 0,
-        "bleedHealRate": 0.032,
-        "estimated": false,
-        "huntLimit": 8,
-        "huntUnlimited": false,
-        "engagementLimit": 6,
         "engagementUnlimited": false
       },
       "amargasaurus": {

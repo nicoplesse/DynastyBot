@@ -150,11 +150,18 @@ function relationEvidence(attacker, target) {
     const text = segment.text;
     let current = null;
     const targetSource = targetPattern(target).source;
-    const passiveTarget = new RegExp(`(?:hunted|attacked|targeted|challenged)\\s+by\\s+(?:[^.]{0,30})${targetSource}|${targetSource}[^.]{0,40}(?:hunts?|attacks?|targets?)\\s+${escapeRegExp(attacker.name)}`, 'i');
+    // "hunted by Apex terrestrial carnivores (Tyrannosaurus, Giganotosaurus, or Tyrannotitan)":
+    // every name in the bracketed list is the hunter, not only the first.
+    const passiveTarget = new RegExp(`(?:hunted|attacked|targeted|challenged)\\s+by\\s+(?:[^.]{0,30})(?:\\([^.)]*)?${targetSource}|${targetSource}[^.]{0,40}(?:hunts?|attacks?|targets?)\\s+${escapeRegExp(attacker.name)}`, 'i');
     const cooperative = new RegExp(`(?:hunt(?:ing)?|travel(?:ing)?|group(?:ed|ing)?)\\s+(?:alongside|with)\\s+(?:[^.]{0,35})${targetSource}|(?:defend|adopt|tolerat|group with)(?:[^.]{0,35})${targetSource}`, 'i');
     const directHunt = new RegExp(`(?:hunt(?:s|ed|ing)?|prioriti[sz](?:e|es|ed|ing)?|kill(?:s|ed|ing)?|cannibali[sz](?:e|es|ed|ing)?)(?:[^.]{0,160})${targetSource}|(?:target(?:s|ed|ing)?(?:[^.]{0,45})(?:first|such as|including|prefer)|priority targets?(?:\\s+are|\\s+include)?)(?:[^.]{0,180})${targetSource}|${targetSource}(?:[^.]{0,45})(?:is|are|must be|will be)\\s+(?:hunted|targeted|killed|cannibali[sz]ed)`, 'i');
-    const directAggression = new RegExp(`(?:attack(?:s|ed|ing)?|aggress(?:es|ed|ing)?|challenge(?:s|d|ing)?|drive(?:s|n|ing)?\\s+out|push(?:es|ed|ing)?\\s+out|expel(?:s|led|ling)?|not tolerate)(?:[^.]{0,100})${targetSource}`, 'i');
-    if (passiveTarget.test(text)) current = 'avoid';
+    const directAggression = new RegExp(`(?:attack(?:s|ed|ing)?|aggress(?:es|ed|ing)?|challenge(?:s|d|ing)?|drive(?:s|n|ing)?\\s+out|push(?:es|ed|ing)?\\s+out|expel(?:s|led|ling)?|not tolerate)(?:[^.]{0,100})${targetSource}|rivals?\\s*\\([^.)]*${targetSource}`, 'i');
+    // "any herbivorous species that is not Struthiomimus or Argentinosaurus": the named species are the exception.
+    const excepted = new RegExp(`(?:(?:that|who|which)\\s+(?:is|are)\\s+not|other than|except(?:\\s+for)?|apart from)\\s+(?:[a-z]+(?:,\\s*|\\s+(?:or|and)\\s+)){0,4}${targetSource}`, 'i');
+    // "Argentinosaurus may be challenged under specific circumstances."
+    const conditionalTarget = new RegExp(`${targetSource}[^.]{0,20}\\bmay (?:only )?be (?:challenged|attacked|hunted|aggressed)[^.]{0,30}\\b(?:under|if|when|unless)\\b`, 'i');
+    if (passiveTarget.test(text) || excepted.test(text)) current = 'avoid';
+    else if (conditionalTarget.test(text)) current = 'conditional';
     else if (cooperative.test(text)) current = 'tolerate';
     else if (/(?:do(?:es)? not|may not|cannot|never)\s+(?:bother\s+(?:to\s+hunt|with)|hunt)|excluding?|flee(?:s|ing)? from|avoid(?:s|ing)?/i.test(text)) {
       const targetState = /desperate hunger|deathscar|albino|offspring|adolescent|juvenile|hatchling|young/i.test(text);

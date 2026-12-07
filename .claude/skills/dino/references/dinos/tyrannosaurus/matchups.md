@@ -24,6 +24,16 @@ Tyrannotitan is linked by a specific profile rule. Tyrannotitan is 13% faster on
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 33 pro Haupttreffer vom Angreifer (31 bis zum Kill), 69 zurück (13 bis zum Kill)
 - Profilbezug: The profile names this playable as prey or a target.
 
+### Therizinosaurus – sehr hoch (territorial-rival)
+Therizinosaurus can create a very narrow escape window
+
+Therizinosaurus is linked by a specific profile rule. The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land. 1 Therizinosaurus vs 1 Tyrannosaurus: the Therizinosaurus side wins in about 18 s with 5% of its health left, too narrow to call.
+- Verfolgung: The speed gap is small (850 vs 800), but Therizinosaurus has the pursuit edge on land.
+- Kampf (du solo gegen ihre volle legale Gruppe): 1 Therizinosaurus vs 1 Tyrannosaurus: the Therizinosaurus side wins in about 18 s with 5% of its health left, too narrow to call. (Kampfgewicht 5500 vs 6000)
+- Kampf (beide Seiten legal max): 1 Therizinosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 10 s with 73% of its health left.
+- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 75 pro Haupttreffer vom Angreifer (14 bis zum Kill), 69 zurück (15 bis zum Kill)
+- Profilbezug: The profile names a direct aggression or rivalry rule.
+
 ### Giganotosaurus – spürbar (predator)
 Giganotosaurus can create a credible fight
 
@@ -53,16 +63,6 @@ Maip is inside the legal hunt range. Maip is 28% faster on land; a clean escape 
 - Kampf (beide Seiten legal max): 3 Maip vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 12 s with 67% of its health left.
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 36 pro Haupttreffer vom Angreifer (28 bis zum Kill), 105 zurück (7 bis zum Kill)
 - Profilbezug: Its profile permits hunting through Apex tier.
-
-### Pycnonemosaurus – sehr hoch (predator)
-Pycnonemosaurus can create a very narrow escape window
-
-Pycnonemosaurus is inside the legal hunt range. Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted. 3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call.
-- Verfolgung: Pycnonemosaurus is 34% faster on land; a clean escape is unlikely once spotted.
-- Kampf (du solo gegen ihre volle legale Gruppe): 3 Pycnonemosaurus vs 1 Tyrannosaurus: the Pycnonemosaurus side wins in about 14 s with 33% of its health left, too narrow to call. (Kampfgewicht 3500 vs 6000)
-- Kampf (beide Seiten legal max): 3 Pycnonemosaurus vs 2 Tyrannosaurus: the Tyrannosaurus side wins in about 11 s with 70% of its health left.
-- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 27 pro Haupttreffer vom Angreifer (38 bis zum Kill), 120 zurück (6 bis zum Kill)
-- Profilbezug: Its profile permits hunting through Giant tier.
 
 ## Chancen (wen du jagen/schlagen kannst)
 

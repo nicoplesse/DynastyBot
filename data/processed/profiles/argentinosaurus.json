@@ -9748,133 +9748,6 @@
         "confidence": "profile-specific"
       },
       {
-        "id": "therizinosaurus",
-        "name": "Therizinosaurus",
-        "family": "therizinosaurus",
-        "direction": "threat",
-        "band": "meaningful",
-        "kind": "territorial-rival",
-        "headline": "Therizinosaurus can create a credible fight",
-        "summary": "Therizinosaurus is linked by a specific profile rule. Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
-        "score": 55,
-        "visible": true,
-        "intent": {
-          "allowed": true,
-          "explicit": true,
-          "reason": "The profile names a direct aggression or rivalry rule."
-        },
-        "chase": {
-          "mode": "land",
-          "verdict": "attacker-faster",
-          "attackerSpeed": 850,
-          "targetSpeed": 350,
-          "speedMarginPct": 142.9,
-          "attackerDurationSeconds": 68.966,
-          "targetDurationSeconds": 100,
-          "durationMarginPct": -31,
-          "label": "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted."
-        },
-        "encounter": {
-          "level": "possible",
-          "sharedRegions": [
-            "redwoods"
-          ],
-          "overlap": 0.077,
-          "label": "They overlap in 1 mapped area, so the matchup is situational."
-        },
-        "facts": [
-          "The profile names a direct aggression or rivalry rule.",
-          "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
-          "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
-          "They overlap in 1 mapped area, so the matchup is situational.",
-          "One-on-one, a Therizinosaurus claw attack lands 42 on Argentinosaurus (60 to kill); a Argentinosaurus stomp lands 126 back (8 to kill).",
-          "Argentinosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey."
-        ],
-        "fight": {
-          "attackers": 1,
-          "defenders": 1,
-          "attackerChoice": "max",
-          "defenderChoice": 1,
-          "bleed": "off",
-          "duel": {
-            "attackerHit": 42,
-            "defenderHit": 126,
-            "attackerBurst": 61,
-            "defenderBurst": 2975,
-            "attackerHitsToKill": 60,
-            "defenderHitsToKill": 8,
-            "attackerDps": 32,
-            "defenderDps": 133.9,
-            "attackerTimeToKill": 78,
-            "defenderTimeToKill": 7,
-            "attackerBleed": 0,
-            "defenderBleed": 0,
-            "attackerBleedOutpacesHeal": false,
-            "defenderBleedOutpacesHeal": false
-          },
-          "verdict": "defender-advantage",
-          "sim": {
-            "winner": "defender",
-            "seconds": 8,
-            "attackersLeft": 0,
-            "defendersLeft": 1,
-            "attackerHpShare": 0,
-            "defenderHpShare": 0.9,
-            "firstDown": {
-              "side": "attacker",
-              "seconds": 7.5
-            }
-          },
-          "label": "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
-          "detail": "1 attacker vs 1 defender",
-          "attackerCombatWeight": 5500,
-          "targetCombatWeight": 9000,
-          "attackerGroupLimit": 1,
-          "targetDefenderLimit": 1,
-          "attackerGroupUnlimited": false,
-          "targetDefendersUnlimited": false,
-          "legal": {
-            "verdict": "defender-advantage",
-            "label": "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
-            "attackers": 1,
-            "defenders": 1
-          }
-        },
-        "attackerId": "therizinosaurus",
-        "targetId": "argentinosaurus",
-        "core": {
-          "direction": "threat",
-          "attackerName": "Therizinosaurus",
-          "targetName": "Argentinosaurus",
-          "chaseVerdict": "attacker-faster",
-          "chaseLabel": "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
-          "baseScore": 72,
-          "scoreCap": null,
-          "conditional": false,
-          "explicit": true,
-          "relationKind": "territorial-rival",
-          "summaryLead": "Therizinosaurus is linked by a specific profile rule."
-        },
-        "tags": [
-          "dangerous-defender"
-        ],
-        "evidence": [
-          {
-            "profileId": "therizinosaurus",
-            "profileName": "Therizinosaurus",
-            "section": "Territory/Resource Challenges",
-            "text": "Two of the herbivores that they hesitate in aggressing are Argentinosaurus & Apatosaurus – these gigantic sauropods are a formidable foe, so Therizinosaurus opt to screech and vocalize their protest, hoping this will be enough to move the sauropods on."
-          },
-          {
-            "profileId": "therizinosaurus",
-            "profileName": "Therizinosaurus",
-            "section": "Territory/Resource Challenges",
-            "text": "This is done by following at a distance where the Therizinosaurus may avoid the Argentinosaurus’s tail."
-          }
-        ],
-        "confidence": "profile-specific"
-      },
-      {
         "id": "giganotosaurus",
         "name": "Giganotosaurus",
         "family": "giganotosaurus",
@@ -9994,6 +9867,134 @@
             "profileName": "Giganotosaurus",
             "section": "Engagement Limits",
             "text": "Solitary Giganotosaurus do not hunt Apatosaurus or Argentinosaurus unless a kill seems likely (the individual is deathscarred, Adolescent or below, or Albino)."
+          }
+        ],
+        "confidence": "profile-specific"
+      },
+      {
+        "id": "therizinosaurus",
+        "name": "Therizinosaurus",
+        "family": "therizinosaurus",
+        "direction": "threat",
+        "band": "conditional",
+        "kind": "conditional",
+        "headline": "Therizinosaurus matters only if it gets the right opening",
+        "summary": "Therizinosaurus is linked by a specific profile rule. Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted. 1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
+        "score": 39,
+        "visible": true,
+        "intent": {
+          "allowed": true,
+          "explicit": true,
+          "conditional": true,
+          "reason": "Only a stated condition turns this into a legal hunt or attack."
+        },
+        "chase": {
+          "mode": "land",
+          "verdict": "attacker-faster",
+          "attackerSpeed": 850,
+          "targetSpeed": 350,
+          "speedMarginPct": 142.9,
+          "attackerDurationSeconds": 68.966,
+          "targetDurationSeconds": 100,
+          "durationMarginPct": -31,
+          "label": "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted."
+        },
+        "encounter": {
+          "level": "possible",
+          "sharedRegions": [
+            "redwoods"
+          ],
+          "overlap": 0.077,
+          "label": "They overlap in 1 mapped area, so the matchup is situational."
+        },
+        "facts": [
+          "Only a stated condition turns this into a legal hunt or attack.",
+          "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
+          "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
+          "They overlap in 1 mapped area, so the matchup is situational.",
+          "One-on-one, a Therizinosaurus claw attack lands 42 on Argentinosaurus (60 to kill); a Argentinosaurus stomp lands 126 back (8 to kill).",
+          "Argentinosaurus's profile describes a committed or dangerous defence; it should not be treated as passive prey."
+        ],
+        "fight": {
+          "attackers": 1,
+          "defenders": 1,
+          "attackerChoice": "max",
+          "defenderChoice": 1,
+          "bleed": "off",
+          "duel": {
+            "attackerHit": 42,
+            "defenderHit": 126,
+            "attackerBurst": 61,
+            "defenderBurst": 2975,
+            "attackerHitsToKill": 60,
+            "defenderHitsToKill": 8,
+            "attackerDps": 32,
+            "defenderDps": 133.9,
+            "attackerTimeToKill": 78,
+            "defenderTimeToKill": 7,
+            "attackerBleed": 0,
+            "defenderBleed": 0,
+            "attackerBleedOutpacesHeal": false,
+            "defenderBleedOutpacesHeal": false
+          },
+          "verdict": "defender-advantage",
+          "sim": {
+            "winner": "defender",
+            "seconds": 8,
+            "attackersLeft": 0,
+            "defendersLeft": 1,
+            "attackerHpShare": 0,
+            "defenderHpShare": 0.9,
+            "firstDown": {
+              "side": "attacker",
+              "seconds": 7.5
+            }
+          },
+          "label": "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
+          "detail": "1 attacker vs 1 defender",
+          "attackerCombatWeight": 5500,
+          "targetCombatWeight": 9000,
+          "attackerGroupLimit": 1,
+          "targetDefenderLimit": 1,
+          "attackerGroupUnlimited": false,
+          "targetDefendersUnlimited": false,
+          "legal": {
+            "verdict": "defender-advantage",
+            "label": "1 Therizinosaurus vs 1 Argentinosaurus: the Argentinosaurus side wins in about 8 s with 90% of its health left.",
+            "attackers": 1,
+            "defenders": 1
+          }
+        },
+        "attackerId": "therizinosaurus",
+        "targetId": "argentinosaurus",
+        "core": {
+          "direction": "threat",
+          "attackerName": "Therizinosaurus",
+          "targetName": "Argentinosaurus",
+          "chaseVerdict": "attacker-faster",
+          "chaseLabel": "Therizinosaurus is 143% faster on land; a clean escape is unlikely once spotted.",
+          "baseScore": 56,
+          "scoreCap": null,
+          "conditional": true,
+          "explicit": true,
+          "relationKind": "conditional",
+          "summaryLead": "Therizinosaurus is linked by a specific profile rule."
+        },
+        "tags": [
+          "dangerous-defender"
+        ],
+        "evidence": [
+          {
+            "profileId": "therizinosaurus",
+            "profileName": "Therizinosaurus",
+            "section": "Engagement Limits",
+            "text": "Territory Challenges toward other species Therizinosaurus females will territory challenge any herbivorous species that is not Struthiomimus or Argentinosaurus who is within their claimed territory."
+          },
+          {
+            "profileId": "therizinosaurus",
+            "profileName": "Therizinosaurus",
+            "section": "Engagement Limits",
+            "text": "Argentinosaurus may be challenged under specific circumstances."
           }
         ],
         "confidence": "profile-specific"
@@ -10476,36 +10477,6 @@
         "engagementLimit": 2,
         "engagementUnlimited": false
       },
-      "therizinosaurus": {
-        "id": "therizinosaurus",
-        "name": "Therizinosaurus",
-        "cw": 5500,
-        "hp": 1000,
-        "armor": 1.1,
-        "dps": 68,
-        "primary": {
-          "label": "Claw Attack",
-          "damage": 90,
-          "cooldown": 1.5
-        },
-        "burst": {
-          "label": "Claw Charged Attack",
-          "damage": 130,
-          "cooldown": 5,
-          "situational": false
-        },
-        "attacks": [
-          "Claw Attack",
-          "Claw Charged Attack"
-        ],
-        "bleedPerSecond": 0,
-        "bleedHealRate": 0.032,
-        "estimated": false,
-        "huntLimit": 1,
-        "huntUnlimited": false,
-        "engagementLimit": 2,
-        "engagementUnlimited": false
-      },
       "giganotosaurus": {
         "id": "giganotosaurus",
         "name": "Giganotosaurus",
@@ -10530,6 +10501,36 @@
           "Charged Bite"
         ],
         "bleedPerSecond": 0.142,
+        "bleedHealRate": 0.032,
+        "estimated": false,
+        "huntLimit": 1,
+        "huntUnlimited": false,
+        "engagementLimit": 2,
+        "engagementUnlimited": false
+      },
+      "therizinosaurus": {
+        "id": "therizinosaurus",
+        "name": "Therizinosaurus",
+        "cw": 5500,
+        "hp": 1000,
+        "armor": 1.1,
+        "dps": 68,
+        "primary": {
+          "label": "Claw Attack",
+          "damage": 90,
+          "cooldown": 1.5
+        },
+        "burst": {
+          "label": "Claw Charged Attack",
+          "damage": 130,
+          "cooldown": 5,
+          "situational": false
+        },
+        "attacks": [
+          "Claw Attack",
+          "Claw Charged Attack"
+        ],
+        "bleedPerSecond": 0,
         "bleedHealRate": 0.032,
         "estimated": false,
         "huntLimit": 1,

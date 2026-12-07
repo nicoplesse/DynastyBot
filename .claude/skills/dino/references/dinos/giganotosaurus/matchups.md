@@ -14,6 +14,16 @@ Tyrannotitan is linked by a specific profile rule. The speed gap is small (900 v
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 36 pro Haupttreffer vom Angreifer (28 bis zum Kill), 41 zurück (22 bis zum Kill)
 - Profilbezug: The profile names this playable as prey or a target.
 
+### Therizinosaurus – sehr hoch (territorial-rival)
+Therizinosaurus can create a very narrow escape window
+
+Therizinosaurus is linked by a specific profile rule. The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land. 1 Therizinosaurus vs 1 Giganotosaurus: the Therizinosaurus side wins in about 16 s with 39% of its health left.
+- Verfolgung: The speed gap is small (850 vs 850), but Therizinosaurus has the pursuit edge on land.
+- Kampf (du solo gegen ihre volle legale Gruppe): 1 Therizinosaurus vs 1 Giganotosaurus: the Therizinosaurus side wins in about 16 s with 39% of its health left. (Kampfgewicht 5500 vs 5500)
+- Kampf (beide Seiten legal max): 1 Therizinosaurus vs 2 Giganotosaurus: the Giganotosaurus side wins in about 14 s with 58% of its health left.
+- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 82 pro Haupttreffer vom Angreifer (13 bis zum Kill), 41 zurück (25 bis zum Kill)
+- Profilbezug: The profile names a direct aggression or rivalry rule.
+
 ### Tyrannosaurus – hoch (predator)
 Tyrannosaurus can create a real pursuit problem
 
@@ -52,16 +62,6 @@ Allosaurus is inside the legal hunt range. Allosaurus is 22% faster on land; a c
 - Kampf (du solo gegen ihre volle legale Gruppe): 3 Allosaurus vs 1 Giganotosaurus: the Allosaurus side wins in about 16 s with 51% of its health left. (Kampfgewicht 3750 vs 5500)
 - Kampf (beide Seiten legal max): 3 Allosaurus vs 2 Giganotosaurus: the Giganotosaurus side wins in about 16 s with 61% of its health left.
 - Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 31 pro Haupttreffer vom Angreifer (33 bis zum Kill), 66 zurück (10 bis zum Kill)
-- Profilbezug: Its profile permits hunting through Apex tier.
-
-### Maip – sehr hoch (predator)
-Maip can create a very narrow escape window
-
-Maip is inside the legal hunt range. Maip is 21% faster on land; a clean escape is unlikely once spotted. 3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left.
-- Verfolgung: Maip is 21% faster on land; a clean escape is unlikely once spotted.
-- Kampf (du solo gegen ihre volle legale Gruppe): 3 Maip vs 1 Giganotosaurus: the Maip side wins in about 11 s with 68% of its health left. (Kampfgewicht 4000 vs 5500)
-- Kampf (beide Seiten legal max): 3 Maip vs 2 Giganotosaurus: the Giganotosaurus side wins in about 19 s with 46% of its health left.
-- Treffer 1 gegen 1 (Schaden × CW-Verhältnis ÷ Armor): 40 pro Haupttreffer vom Angreifer (26 bis zum Kill), 62 zurück (11 bis zum Kill)
 - Profilbezug: Its profile permits hunting through Apex tier.
 
 ## Chancen (wen du jagen/schlagen kannst)

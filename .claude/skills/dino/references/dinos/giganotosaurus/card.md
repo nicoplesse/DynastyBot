@@ -60,11 +60,11 @@ You are an Apex daytime hunter who thrives alone. Bonds are fragile: brothers, a
 
 **Gefährlich für dich:**
 - **Tyrannotitan** (sehr hoch): Tyrannotitan can create a very narrow escape window
+- **Therizinosaurus** (sehr hoch): Therizinosaurus can create a very narrow escape window
 - **Tyrannosaurus** (hoch): Tyrannosaurus can create a real pursuit problem
 - **Yutyrannus** (conditional): Yutyrannus matters only if it gets the right opening
 - **Pycnonemosaurus** (sehr hoch): Pycnonemosaurus can create a very narrow escape window
 - **Allosaurus** (sehr hoch): Allosaurus can create a very narrow escape window
-- **Maip** (sehr hoch): Maip can create a very narrow escape window
 
 **Beute & Chancen:**
 - **Tyrannosaurus** (spürbar): Tyrannosaurus is legal quarry, but not a comfortable fight

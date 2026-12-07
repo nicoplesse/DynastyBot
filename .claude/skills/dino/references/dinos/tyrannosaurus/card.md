@@ -62,10 +62,10 @@ You are an Apex carnivore (6,000 combat weight) that lives alone or with a partn
 **Gefährlich für dich:**
 - **Yutyrannus** (sehr hoch): Yutyrannus can create a very narrow escape window
 - **Tyrannotitan** (sehr hoch): Tyrannotitan can create a very narrow escape window
+- **Therizinosaurus** (sehr hoch): Therizinosaurus can create a very narrow escape window
 - **Giganotosaurus** (spürbar): Giganotosaurus can create a credible fight
 - **Sarcosuchus** (sehr hoch): Sarcosuchus can create a very narrow escape window
 - **Maip** (sehr hoch): Maip can create a very narrow escape window
-- **Pycnonemosaurus** (sehr hoch): Pycnonemosaurus can create a very narrow escape window
 
 **Beute & Chancen:**
 - **Tyrannotitan** (spürbar): Tyrannotitan can usually refuse the chase

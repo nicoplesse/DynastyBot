@@ -60,8 +60,8 @@ You live in a huge nomadic herd made of family pods, each led by its eldest fema
 - **Allosaurus** (spürbar): Allosaurus can create a credible fight
 - **Austroraptor** (spürbar): Austroraptor can create a credible fight
 - **Rhamphorhynchus** (spürbar): Rhamphorhynchus can create a credible fight
-- **Therizinosaurus** (spürbar): Therizinosaurus can create a credible fight
 - **Giganotosaurus** (conditional): Giganotosaurus matters only if it gets the right opening
+- **Sarcosuchus** (sehr hoch): Sarcosuchus can create a very narrow escape window
 
 **Beute & Chancen:**
 
