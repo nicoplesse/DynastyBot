@@ -1,10 +1,10 @@
 # Savanne
 
-Das Land zwischen Nordküste und Kartenmitte: eine buschige Küste, ein steiler Übergang und der große Nadelwald Cedrus.
+Das Land zwischen Nordküste und Kartenmitte: eine buschige Küste, ein steiler Übergang, der große Nadelwald Cedrus und im Westen das Hügelland der Black Fern Hills.
 
-**Gebiete:** Tallbrush Coasts · Steep Run · Cedrus Forest
-**Fläche:** 13 % der Landfläche
-**Nachbarn:** Wüste im Westen, Tropisch und Delta im Osten, Berge im Süden
+**Gebiete:** Tallbrush Coasts · Steep Run · Cedrus Forest · Black Fern Hills
+**Fläche:** 24 % der Landfläche, das zweitgrößte Ökosystem
+**Nachbarn:** Wüste im Nordwesten, Tropisch und Delta im Osten, Wald und Berge im Süden
 
 ## Landschaft
 
@@ -13,11 +13,13 @@ Das Land zwischen Nordküste und Kartenmitte: eine buschige Küste, ein steiler 
 | Tallbrush Coasts | buschige Küste am Nordmeer | Twofalls Hollow |
 | Steep Run | steiler Übergang zur Wüste | |
 | Cedrus Forest | großer Nadelwald mit Wasserläufen | Littleclaw Pond, Azure Crater |
+| Black Fern Hills | Hügelland am Westrand | Swamp Reservoirs, Rotwood Bog, Mud Perch |
 
 ## Wasser
 
 - **Tallbrush Coasts:** Meer an der Küste, Tümpel und Wasserläufe im Hinterland.
 - **Cedrus Forest:** Littleclaw Pond und die Wasserläufe durch den Wald.
+- **Black Fern Hills:** Swamp Reservoirs, Rotwood Bog und Mud Perch.
 - **Steep Run:** kaum Wasser.
 
 ## Nahrungskette

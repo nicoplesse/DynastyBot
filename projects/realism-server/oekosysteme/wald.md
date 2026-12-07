@@ -4,7 +4,7 @@ Zwei große Wälder im Westen und Osten, verbunden durch die bewaldeten Hollow H
 
 **Gebiete:** Redwoods · Hollow Hills · Wollemi Forest
 **Fläche:** 33 % der Landfläche, das größte Ökosystem
-**Nachbarn:** Berge im Norden, Wüste im Nordwesten
+**Nachbarn:** Berge im Norden, Savanne im Nordwesten
 
 ## Landschaft
 

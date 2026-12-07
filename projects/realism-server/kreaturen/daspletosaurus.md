@@ -18,7 +18,7 @@ Der König der Wüste, aber ein kleiner König: kräftig gebaut, mit wuchtigem S
 ## So funktionierst du am besten
 
 - **Kein großes Rudel.** Du lebst allein oder zu zweit, höchstens als kleine Familie. Weibchen ziehen ihre Jungen in einem eigenen kleinen Kreis groß. Männchen streifen allein oder als Brüderpaar umher. Die Gruppengröße ist noch offen.
-- **Riesige Reviere.** Die Beute ist dünn gesät, deshalb brauchst du viel Fläche: Dry Fang Canyon und Black Fern Hills.
+- **Riesige Reviere.** Die Beute ist dünn gesät, deshalb brauchst du viel Fläche im Dry Fang Canyon.
 - **Unterwegs in der Dämmerung und nachts.** Mittags liegst du im Schatten der Canyons und Überhänge, nachts ziehst du von Oase zu Oase.
 - **Die Oasen sind dein Jagdgrund.** Früher oder später muss jeder ans Wasser.
 - **Du bleibst in der Wüste.** Draußen triffst du auf größere Jäger und verlierst deinen Vorteil.

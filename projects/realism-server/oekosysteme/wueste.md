@@ -2,20 +2,19 @@
 
 Brutal heiß, wenig Wasser, kaum Leben. Die Wüste gehört nur den Tieren, die für sie gemacht sind. Alle anderen halten es hier nicht aus.
 
-**Gebiete:** Dry Fang Canyon · Black Fern Hills
-**Fläche:** 20 % der Landfläche
-**Nachbarn:** Savanne im Osten, Wald und Berge im Süden
+**Gebiete:** Dry Fang Canyon
+**Fläche:** 9 % der Landfläche, das kleinste Ökosystem
+**Nachbarn:** Savanne im Osten und Süden
 
 ## Landschaft
 
 | Gebiet | Charakter | Orte |
 |---|---|---|
 | Dry Fang Canyon | Felscanyon im Nordwesten | Sharptooth Oasis, Helix Pond, Triad Falls, Rockfall Hill |
-| Black Fern Hills | Hügelland am Westrand | Swamp Reservoirs, Rotwood Bog, Mud Perch |
 
 ## Wasser
 
-Nur an wenigen Stellen, den Oasen der Wüste: Sharptooth Oasis, Helix Pond und Triad Falls im Canyon, Swamp Reservoirs, Rotwood Bog und Mud Perch in den Hügeln. Um diese Stellen dreht sich das Leben.
+Nur an wenigen Stellen, den Oasen der Wüste: Sharptooth Oasis, Helix Pond und Triad Falls. Um diese drei Stellen dreht sich das Leben.
 
 ## Nur für Wüstenbewohner
 
