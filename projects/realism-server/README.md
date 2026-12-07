@@ -89,12 +89,27 @@ Wer frisst am liebsten wen, geschätzt aus Größe (CW), Jagdweise und Angebot, 
 | [Camptosaurus](kreaturen/camptosaurus.md) | alle außer Wüste | Wanderer | offen |
 | [Struthiomimus](kreaturen/struthiomimus.md) | alle außer Wüste | Wanderer | offen |
 
+## Wasser-Kreaturen
+
+Erste Zuordnung, Seiten folgen.
+
+| Kreatur | Wasser-Ökosysteme | Rolle | Lebt wie |
+|---|---|---|---|
+| Tylosaurus | Küste, Ozean | Apex-Jäger im Meer | Weißer Hai |
+| Kaiwhekea | Küste, Ozean | Jäger | Seelöwe |
+| Eurhinosaurus | Küste | Futterquelle der Tropen | offen, Vorschlag: Spinnerdelfin |
+| Leedsichthys | Ozean | Filtrierer | Walhai |
+| Spinosaurus | Brackwasser | Jäger | offen, Vorschlag: Tiger der Sundarbans |
+| Deinosuchus | Brackwasser | Apex-Lauerer | Leistenkrokodil |
+| Deinocheirus | Brackwasser | Pflanzenfresser | Flusspferd |
+| Sarcosuchus | Süßwasser | Lauerer, wandert an Land von Tümpel zu Tümpel | Sumpfkrokodil (Vorschlag) |
+| Riesensalamander (Mod: Japanese Giant Salamander von Divine Beasts) | Süßwasser | ruhiger Lauerer | Japanischer Riesensalamander |
+
 ## Geparkt
 
 Noch nicht entschieden:
 
 - [Allosaurus](kreaturen/allosaurus.md) als Jaguar, wegen der Feindschaft mit dem Stegosaurus
-- Deinocheirus: kommt zu den Semi-Aquaten, der Plan folgt
 - Pycnonemosaurus: vielleicht der Gepard der Savanne
 - Bewusst ausgelassen: Dilophosaurus
 - Pflanzenfresser noch ohne Platz: Yunnanosaurus
