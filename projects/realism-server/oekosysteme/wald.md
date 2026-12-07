@@ -1,0 +1,38 @@
+# Wald
+
+Zwei große Wälder im Westen und Osten, verbunden durch die bewaldeten Hollow Hills. Viel Deckung und verlässliches Wasser.
+
+**Gebiete:** Redwoods · Hollow Hills · Wollemi Forest
+**Fläche:** 33 % der Landfläche, das größte Ökosystem
+**Nachbarn:** Berge im Norden, Wüste im Nordwesten
+
+## Landschaft
+
+| Gebiet | Charakter | Orte |
+|---|---|---|
+| Redwoods | Mammutbäume, ein Fluss in Schleifen | Redwoods Meander, Redwood Wind, Frog Pond |
+| Hollow Hills | bewaldete Hügel mit Senken | Dome, Star Ravine |
+| Wollemi Forest | uralter Wald mit Bach und großem See | Grand Falls, Longneck Pass |
+
+## Wasser
+
+- **Redwoods:** der Fluss durch Redwoods Meander, der See bei Redwood Wind und Frog Pond.
+- **Wollemi Forest:** der Bach und der große See bei Grand Falls.
+- **Hollow Hills:** kleine Tümpel.
+
+## Nahrungskette
+
+| Rang | Kreatur | Auch in |
+|---|---|---|
+| Apex-Jäger | [Tyrannosaurus](../kreaturen/tyrannosaurus.md) | Berge |
+| Apex-Pflanzenfresser | [Eotriceratops](../kreaturen/eotriceratops.md) | |
+| Weitere Jäger | [Achillobator](../kreaturen/achillobator.md), [Latenivenatrix](../kreaturen/latenivenatrix.md), [Yutyrannus](../kreaturen/yutyrannus.md) im Rudel | |
+| Weitere Pflanzenfresser | [Anodontosaurus](../kreaturen/anodontosaurus.md), hält in der Kältezeit Winterschlaf in Höhlen | Berge |
+| Kleintiere & Aasfresser | offen | |
+| Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, der Beute packt | Berge |
+| Zu Hause in der Regenzeit | [Iguanodon](../kreaturen/iguanodon.md) | Berge |
+| Durchzug | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Iguanodon](../kreaturen/iguanodon.md), [Camptosaurus](../kreaturen/camptosaurus.md), [Struthiomimus](../kreaturen/struthiomimus.md) | alle außer Wüste |
+
+**Rivalität:** Tyrannosaurus und Eotriceratops. Packt der Rex das Eo von hinten, hat das Eo ein Problem. Bekommt der Rex frontal die Hörner, kassiert er schweren Schaden.
+
+**Kältezeit:** die Zeit des Yutyrannus. Die Beute ist geschwächt, die Wanderer ziehen auf dem Heimweg durch, und das Rudel jagt jetzt am erfolgreichsten.

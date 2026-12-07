@@ -1,0 +1,26 @@
+# Suchomimus
+
+**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet, vor allem die Wasserarme von Twisted Forest)
+**Rolle:** Jäger
+**Beute:** [Lurdusaurus](lurdusaurus.md), Fisch
+**Gefahr:** [Tyrannotitan](tyrannotitan.md)
+**Lebt wie:** ein Jaguar
+
+## Werte: so soll er sich anfühlen
+
+- **Im Wasser schnell und tödlich:** Er schwimmt schneller als seine Beute, taucht und kämpft unter Wasser.
+- **An Land tödlich, aber kurz:** explosiver Antritt und ein harter Biss für den Überfall, nicht für lange Verfolgungen.
+- **Mehr Ausdauer:** genug für Kampf und Schwimmen, dazu schnelle Erholung.
+- **Nicht robust (Vorschlag):** Er teilt aus, steckt aber weniger ein als der Tyrannotitan.
+
+## So funktionierst du am besten
+
+- **Lauern am Ufer.** Die Lurdusaurus grasen am Wasser. Du schlägst zu, bevor die Gruppe dich sieht.
+- **Ins Wasser folgen.** Dort bist du der Schnellste.
+- **Fisch geht immer.** Wenn sonst nichts zu holen ist, fischst du.
+- **Allein.** Du hast dein eigenes Revier.
+- **Dem Tyrannotitan aus dem Weg.** Den offenen Kampf verlierst du.
+
+## Hintergrund
+
+Suchomimus, Lurdusaurus und Sarcosuchus lebten zusammen im selben tropischen Flusssystem im heutigen Niger, vor etwa 120 Millionen Jahren. Dort lebte auch Eocarcharia, ein Verwandter des Tyrannotitan.
