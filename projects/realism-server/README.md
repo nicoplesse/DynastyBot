@@ -95,7 +95,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 
 ## Wasser-Kreaturen
 
-Erste Zuordnung, Seiten folgen.
+Erste Zuordnung, die meisten Seiten folgen.
 
 | Kreatur | Wasser-Ökosysteme | Rolle | Lebt wie |
 |---|---|---|---|
@@ -103,6 +103,7 @@ Erste Zuordnung, Seiten folgen.
 | Kaiwhekea | Küste, Ozean | Jäger | Seelöwe |
 | Eurhinosaurus | Küste | Futterquelle der Tropen | offen, Vorschlag: Spinnerdelfin |
 | Leedsichthys | Ozean | Filtrierer | Walhai |
+| [Tropeognathus](kreaturen/tropeognathus.md) | über dem Ozean, landet nur in Coastal Bluffs zum Balzen und Nisten | Flieger, Fischjäger | Albatros |
 | Spinosaurus | Brackwasser | Jäger | offen, Vorschlag: Tiger der Sundarbans |
 | Deinosuchus | Brackwasser | Apex-Lauerer | Leistenkrokodil |
 | Deinocheirus | Brackwasser | Pflanzenfresser | Flusspferd |

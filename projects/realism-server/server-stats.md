@@ -218,12 +218,12 @@ Dazu `<Art>.BodyFoodDecayPerSecond`: So schnell verrottet der Kadaver dieser Art
 
 Ein Grundwert wird je nach dem, was die Kreatur gerade tut, verstärkt oder abgeschwächt.
 
-**Zustände:** `Resting` (liegen), `Sleeping` (schlafen), `Standing`, `Walking`, `Trotting`, `Sprinting`, `Crouching`, `CrouchWalking`, `Jumping`, `Swimming`, `TrotSwimming`, `FastSwimming`, `Diving`, `TrotDiving`, `FastDiving`. Beim Tempo zusätzlich `Flying`, `FastFlying`, `SlowFlying`, `Gliding`, `FastGliding`, `SlowGliding`, `Climbing`, `ClimbingUp`.
+**Zustände:** `Resting` (liegen), `Sleeping` (schlafen), `Standing`, `Walking`, `Trotting`, `Sprinting`, `Crouching`, `CrouchWalking`, `Jumping`, `Swimming`, `TrotSwimming`, `FastSwimming`, `Diving`, `TrotDiving`, `FastDiving`. Bei Fliegern zusätzlich `Flying`, `FastFlying`, `SlowFlying`, `Hovering`, `Gliding`, `FastGliding`, `SlowGliding`, beim Tempo außerdem `Climbing` und `ClimbingUp`.
 
 | Multiplikator | Rex-Standard |
 |---|---|
 | `HealthRecovery` | liegen 1.15, schlafen 1.5 |
-| `StaminaRecovery` | liegen 3, schlafen 5 |
+| `StaminaRecovery` | liegen 3, schlafen 5. Bei Fliegern gibt es auch Werte fürs Fliegen und Gleiten (Thalassodromeus: überall 1) |
 | `IncomingDamage` | liegen 2, schlafen 4: Wer schläft, nimmt viermal so viel Schaden |
 | `HungerDepletionRate` / `ThirstDepletionRate` | überall 1 (Tylosaurus an Land: gehen 4, Trab 8, Sprint 16) |
 | `HungerDamage` / `ThirstDamage` | überall 1 |
@@ -238,7 +238,7 @@ Ein Grundwert wird je nach dem, was die Kreatur gerade tut, verstärkt oder abge
 
 Jede Fähigkeit hat eigene Werte. Die Namen folgen einem Muster: Schaden (`BiteDamage`, `TailAttackDamage`, `StompDamage`), Abklingzeit (`...Cooldown`), Ausdauerkosten (`...Cost`, `...StaminaCost`), Knochenbruch (`...BoneBreakAmount`), Rückstoß (`...KnockbackForce`), Reichweite und Dauer (`...Radius`, `...Range`, `...Duration`), Gift (`VenomousBiteVenomAmount`) und die Boni passiver Fähigkeiten (`HideLightweightArmor`, `ResilientScalesBleedHeal`, `PowerCoupleHungerDrainMultiplier`).
 
-Ausdauer pro Sekunde: `StaminaTrotCostPerSecond`, `StaminaSprintCostPerSecond`, `StaminaSwimCostPerSecond` (bei NexLink „Swimg“ geschrieben), `StaminaFastSwimCostPerSecond`, `StaminaDiveCostPerSecond`, `StaminaFastDiveCostPerSecond` und `StaminaJumpCost`.
+Ausdauer pro Sekunde: `StaminaTrotCostPerSecond`, `StaminaSprintCostPerSecond`, `StaminaSwimCostPerSecond` (bei NexLink „Swimg“ geschrieben), `StaminaFastSwimCostPerSecond`, `StaminaDiveCostPerSecond`, `StaminaFastDiveCostPerSecond` und `StaminaJumpCost`. Bei Fliegern dazu `StaminaFlyCostPerSecond`, `StaminaFastFlyCostPerSecond`, `StaminaSlowFlyCostPerSecond`, `StaminaHoveringCostPerSecond`, `StaminaGlidingCostPerSecond`, `StaminaFastGlidingCostPerSecond` und `StaminaSlowGlidingCostPerSecond` (Thalassodromeus: Fliegen 0.83, Gleiten 0.4).
 
 Beim Rex sind es über 100 Werte: Biss, Knochenbrecher-Biss, Schwanz, Bone Snap, Charge, Stampfen, Packen, Brüllen, Rampage und alle Passiven. Die vollständigen Listen pro Art stehen bei NexLink.
 
@@ -363,7 +363,7 @@ Die Aufschläge auf Hunger, Durst und Erholung sind viele Zeilen pro Art. Dafür
 - [Community Server Wiki: Stat Changes (CurveOverrides)](https://hosting.pathoftitans.wiki/guide/stat-changes)
 - [Community Server Wiki: Chat Commands](https://hosting.pathoftitans.wiki/guide/chat-commands)
 - [Community Server Wiki: Critters](https://hosting.pathoftitans.wiki/guide/critters) · [Nesting](https://hosting.pathoftitans.wiki/guide/nesting) · [Source RCON](https://hosting.pathoftitans.wiki/setup/source-rcon)
-- [NexLink Core: Curve Overrides](https://nexlinkcore.com/guides/path-of-titans/curve-overrides), [Tyrannosaurus](https://nexlinkcore.com/guides/path-of-titans/curve-overrides/alderons/path-of-titans-tyrannosaurus), [Tylosaurus](https://nexlinkcore.com/guides/path-of-titans/curve-overrides/alderons/path-of-titans-tylosaurus)
+- [NexLink Core: Curve Overrides](https://nexlinkcore.com/guides/path-of-titans/curve-overrides), [Tyrannosaurus](https://nexlinkcore.com/guides/path-of-titans/curve-overrides/alderons/path-of-titans-tyrannosaurus), [Tylosaurus](https://nexlinkcore.com/guides/path-of-titans/curve-overrides/alderons/path-of-titans-tylosaurus), [Thalassodromeus](https://nexlinkcore.com/guides/path-of-titans/curve-overrides/alderons/path-of-titans-thalassodromeus)
 - [NexLink Core: Game.ini](https://nexlinkcore.com/guides/path-of-titans/setup/path-of-titans-how-to-configurate-game-ini) · [Weather Control](https://nexlinkcore.com/guides/path-of-titans/guides/path-of-titans-weather-control)
 - [Fragnet: Server Config Options](https://docs.fragnet.net/games/pathoftitans/server-config-options)
 - [xGamingServer: Server Config](https://xgamingserver.com/docs/path-of-titans/server-config)
