@@ -1,28 +1,31 @@
 # Metriacanthosaurus
 
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Kerngebiet)
-**Rolle:** Jäger und Aasfresser mit Giftbiss
-**Beute:** am liebsten [Lambeosaurus](lambeosaurus.md) und Aas, dazu Eier und Nestlinge aus den Nestern von [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md) in der Regenzeit und Pilze. Mit Geduld auch einen [Amargasaurus](amargasaurus.md), so wie Komodowarane Wasserbüffel zu Fall bringen
+**Rolle:** Aasfresser und Jäger mit Giftbiss
+**Beute:** am liebsten Aas und [Lambeosaurus](lambeosaurus.md), dazu Eier und Nestlinge aus den Nestern von [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md) in der Regenzeit und Pilze. Mit Geduld auch einen [Amargasaurus](amargasaurus.md), den dein Gift geschwächt hat
 **Gefahr:** die Rudel des [Torvosaurus](torvosaurus.md)
-**Lebt wie:** ein Komodowaran
+**Lebt wie:** ein Beutelteufel, unter Spielern „die Teufel“
 
 ## Werte: so soll er sich anfühlen
 
-- **Pilze und Aas machen dich giftig:** Beides frisst du, und beides lädt deinen Giftbiss auf. Im Spiel ist das schon so angelegt: Pilze bringen mehr Gift als Aas.
+- **Pilze und Aas machen dich giftig:** Beides frisst du, und beides lädt deinen Giftbiss auf. Im Spiel ist das schon so angelegt: Pilze und das Fleisch toter Metrias bringen doppelt so viel Gift wie Aas.
 - **Das Gift arbeitet für dich:** Du musst nicht sofort töten. Ein Biss reicht, den Rest erledigt das Gift.
+- **Ein Tier der Nacht:** Im Spiel passt dazu die Fähigkeit Prowler. Nachts kostet dich der Sprint 15 % weniger Ausdauer, tagsüber nimmst du 10 % weniger Schaden.
+- **Deine Schreie:** Mit Draining Scream und Sundering Cry machst du Gegner in deiner Nähe eine Minute lang müder und verwundbarer.
 - **Kein Sprinter:** Du hetzt nicht. Du folgst der Spur, bis die Beute schwach wird.
 - **Wehrhaft:** In die Enge getrieben, bist du gefährlich.
 
 ## So funktionierst du am besten
 
-- **Beißen und warten.** Wie der Komodowaran beißt du zu, lässt los und folgst der Beute in Ruhe, bis das Gift wirkt.
+- **Am Tag ins Versteck.** Tagsüber ruhst du im Schatten der Wälder am Oberlauf, im Dickicht oder im flachen Wasser des Moors, so wie der Beutelteufel den Tag in seinem Bau verbringt. In der Trockenzeit erst recht.
+- **Die Reste der anderen.** Nachts ziehst du los. Wo Werwölfe und Vampire gejagt haben, bleibt Aas für dich übrig. Du riechst es von weit her und frisst alles, auch die Knochen.
+- **Beißen und warten.** Was du selbst jagst, beißt du, lässt los und folgst ihm in Ruhe, bis das Gift wirkt.
 - **Das Delta ist dein Pilzwald.** Du suchst den feuchten Boden im Wald am Oberlauf und im Moor nach Pilzen ab.
-- **Die Reste der anderen.** Wo Werwölfe und Vampire jagen, bleibt Aas für dich übrig. Du riechst es von weit her.
 - **Nester ausgraben.** In der Regenzeit brüten Parasaurolophus und Barsboldia im Delta. Ihre Eier und Nestlinge holst du, wenn die Eltern nicht aufpassen.
-- **Allein, aber am Kadaver zusammen.** Ihr lebt jeder für sich. Am Aas trefft ihr euch, und der Größte frisst zuerst.
+- **Allein, aber am Kadaver zusammen.** Ihr lebt jeder für sich. Am Aas trefft ihr euch und streitet laut um die besten Stücke, mit Kreischen, Knurren und weit aufgerissenem Maul. Dabei wird auch gebissen.
 
 ## Hintergrund
 
 Metriacanthosaurus heißt „mäßig gestachelte Echse“ und lebte im Jura im heutigen England. Tiere, die ihr Gift aus der Nahrung holen, gibt es wirklich: Pfeilgiftfrösche bekommen es aus den Insekten, die sie fressen.
 
-Der Komodowaran passt auch deshalb: Lange glaubte man, Aasreste im Maul machten seinen Biss so gefährlich. Inzwischen weiß man, dass er Giftdrüsen hat. Er beißt Hirsche und sogar Wasserbüffel, folgt ihnen, bis sie geschwächt sind, riecht Aas über weite Strecken und frisst auch Eier. Am Kadaver kommen oft mehrere zusammen, die Größten zuerst. Bei uns stimmt beides: Aas und Pilze laden das Gift auf.
+Der Beutelteufel ist das größte noch lebende Raubbeuteltier und lebt auf Tasmanien. Seinen Namen bekam er auch wegen seiner Schreie in der Nacht. Er frisst vor allem Aas, samt Knochen und Fell, tötet aber auch Tiere, die größer sind als er. Gemessen an seiner Größe beißt kaum ein Säugetier so kräftig. Am Kadaver kommen oft mehrere zusammen und streiten laut um die besten Stücke. Bei diesen Bissen überträgt sich sogar ein ansteckender Krebs, der die Beutelteufel stark dezimiert hat. Ein Biss, der krank macht: Bei uns ist es das Gift aus Aas und Pilzen.

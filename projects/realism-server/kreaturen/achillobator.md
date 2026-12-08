@@ -15,7 +15,7 @@
 
 - **Kerngebiet:** Hier liegen dein Lager und deine besten Jagdgründe. Hier bist du die meiste Zeit, und hier ziehen Weibchen ihre Jungen auf.
 - **Streifgebiet:** Es ist groß und überschneidet sich mit denen deiner Nachbarn. Das Gebiet eines Männchens umfasst die Gebiete mehrerer Weibchen, aber kaum das eines anderen Männchens. Einen Rivalen duldest du nicht, Kämpfe zwischen Männchen können tödlich enden. Die Gebiete der Weibchen überschneiden sich oft, häufig sind es Verwandte.
-- **Markierstellen statt Treffpunkte:** Begegnen wollt ihr euch nicht. Wo sich eure Wege kreuzen, an Pfaden und Pässen, meldest du dich. Echte Pumas scharren dort Laub zu Haufen und markieren sie, im Spiel rufst du. So weiß dein Nachbar, dass gerade jemand da war, und weicht aus.
+- **Markierstellen statt Treffpunkte:** Begegnen wollt ihr euch nicht. Wo sich eure Wege kreuzen, an Pfaden und Pässen, meldest du dich. Echte Pumas scharren dort Laub zu Haufen und markieren sie. Im Spiel rufst du. So weiß dein Nachbar, dass gerade jemand da war, und weicht aus.
 - **Teilen am Riss:** Manchmal duldest du einen Nachbarn an deinem Riss. Wer bei dir mitfressen durfte, lässt dich später auch bei sich fressen.
 - **Jagen allein:** Gejagt wird allein. Nur Mütter ziehen eine Weile mit ihren fast erwachsenen Jungen umher.
 

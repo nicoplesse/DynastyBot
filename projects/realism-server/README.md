@@ -90,7 +90,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Lambeosaurus](kreaturen/lambeosaurus.md) | Delta | Pflanzenfresser | offen |
 | [Torvosaurus](kreaturen/torvosaurus.md) | Delta | Apex-Jäger im Rudel | Wolf, „die Werwölfe“ |
 | [Maip](kreaturen/maip.md) | Delta | Jäger der Nacht | Vampirfledermaus, „die Vampire“ |
-| [Metriacanthosaurus](kreaturen/metriacanthosaurus.md) | Delta | Jäger und Aasfresser mit Giftbiss | Komodowaran |
+| [Metriacanthosaurus](kreaturen/metriacanthosaurus.md) | Delta | Aasfresser und Jäger mit Giftbiss | Beutelteufel, „die Teufel“ |
 | [Thalassodromeus](kreaturen/thalassodromeus.md) | Delta | Flieger, Fischer und Aasfresser im Schwarm | Kolkrabe, fischt wie eine Möwe |
 | [Rhamphorhynchus](kreaturen/rhamphorhynchus.md) | Delta, auf den Amargasaurus | Flieger, Putzer und Fischer | Madenhacker |
 | [Daspletosaurus](kreaturen/daspletosaurus.md) | Wüste | Apex-Jäger | Wüstenlöwe der Namib |

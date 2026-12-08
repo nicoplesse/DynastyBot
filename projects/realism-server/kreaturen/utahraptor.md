@@ -12,13 +12,22 @@
 - **Wendig im Steilhang:** Er bewegt sich sicher im steilen Gelände.
 - **Kurze Jagd:** genug Ausdauer für eine Verfolgung den Hang hinab, nicht für lange Hetzjagden.
 
+## Dein Revier
+
+- **Kerngebiet:** Steile Felshänge mit weitem Blick und ein Lager unter einem Felsüberhang. Hier bist du die meiste Zeit, und hier ziehen Weibchen ihre Jungen auf.
+- **Streifgebiet:** Es ist riesig und zieht sich an Graten, Felswänden und Talgründen entlang. Es überschneidet sich mit denen deiner Nachbarn, das Gebiet eines Männchens mit denen mehrerer Weibchen. Gemeinsame Wege nutzt ihr zu unterschiedlichen Zeiten, wie die Hauskatzen nach ihrem Fahrplan.
+- **Markierstellen statt Treffpunkte:** Begegnen wollt ihr euch nicht. Auf Graten, an Pässen und am Fuß von Felswänden meldest du dich. Echte Schneeleoparden markieren dort Felsen und scharren Kratzstellen, oft an denselben Stellen wie ihre Nachbarn. Im Spiel rufst du. Wer dich hört, weicht aus.
+- **Am Riss bleiben:** Eine große Beute reicht dir für Tage. Du ruhst in der Nähe und frisst immer wieder, so wie ein Schneeleopard drei, vier Tage bei seinem Riss bleibt.
+- **Jagen allein:** Gejagt wird allein. Nur Mütter ziehen fast zwei Jahre mit ihren Jungen umher.
+
 ## So funktionierst du am besten
 
 - **Lauern über dem Hang.** Du wartest oberhalb deiner Beute und springst hinunter.
 - **Nie frontal an den Pachy.** Sein Kopf ist ein Rammbock. Pack ihn von oben oder von hinten.
-- **Allein.** Du hast ein großes Revier und jagst für dich.
 - **Dem Rex aus dem Weg.** Gegen ihn hast du keine Chance.
 
 ## Hintergrund
 
 Utahraptor ist der größte bekannte Raptor. In Utah fand man einen Gesteinsblock mit mehreren Utahraptoren verschiedenen Alters zusammen mit einem Pflanzenfresser, vielleicht gemeinsam im Treibsand gefangen. Ob sie in Gruppen lebten, ist offen.
+
+Schneeleoparden leben allein in riesigen Streifgebieten, die sich mit denen ihrer Nachbarn überschneiden. Sie gehen sich trotzdem aus dem Weg, oft nutzen sie dieselben Wege zu unterschiedlichen Zeiten. Ihre Markierstellen an Felsen auf Graten und am Fuß von Felswänden besuchen meist mehrere Tiere.
