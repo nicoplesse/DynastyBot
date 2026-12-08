@@ -30,7 +30,7 @@ Die Berge teilen sich den Apex-Jäger mit dem Wald. Ihr Apex-Pflanzenfresser ist
 | Apex-Jäger | [Tyrannosaurus](../kreaturen/tyrannosaurus.md) | Wald |
 | Apex-Pflanzenfresser | [Therizinosaurus](../kreaturen/therizinosaurus.md) | |
 | Weitere Jäger | [Utahraptor](../kreaturen/utahraptor.md) | |
-| Weitere Pflanzenfresser | [Pachycephalosaurus](../kreaturen/pachycephalosaurus.md), [Anodontosaurus](../kreaturen/anodontosaurus.md) | Wald (Anodontosaurus) |
+| Weitere Pflanzenfresser | [Pachycephalosaurus](../kreaturen/pachycephalosaurus.md), [Yunnanosaurus](../kreaturen/yunnanosaurus.md) in Herden, [Anodontosaurus](../kreaturen/anodontosaurus.md), [Tenontosaurus](../kreaturen/tenontosaurus.md) auf den Bergwiesen | Wald (Anodontosaurus, Tenontosaurus) |
 | Kleintiere & Aasfresser | offen | |
 | Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, holt junge Pachys aus dem Steilhang | Wald |
 | Zu Hause in der Regenzeit | [Iguanodon](../kreaturen/iguanodon.md) | Wald |

@@ -27,7 +27,7 @@ Zwei große Wälder im Westen und Osten, verbunden durch die bewaldeten Hollow H
 | Apex-Jäger | [Tyrannosaurus](../kreaturen/tyrannosaurus.md) | Berge |
 | Apex-Pflanzenfresser | [Eotriceratops](../kreaturen/eotriceratops.md) | |
 | Weitere Jäger | [Achillobator](../kreaturen/achillobator.md), [Latenivenatrix](../kreaturen/latenivenatrix.md), [Yutyrannus](../kreaturen/yutyrannus.md) im Rudel | |
-| Weitere Pflanzenfresser | [Anodontosaurus](../kreaturen/anodontosaurus.md), hält in der Kältezeit Winterschlaf in Höhlen; Vorschlag: Tenontosaurus und Kentrosaurus, Beute in Achillobator-Größe ([Nahrungskette](../nahrungskette.md)) | Berge (Anodontosaurus) |
+| Weitere Pflanzenfresser | [Anodontosaurus](../kreaturen/anodontosaurus.md), hält in der Kältezeit Winterschlaf in Höhlen; [Tenontosaurus](../kreaturen/tenontosaurus.md) in Herden, der Hirsch des Waldes; [Pachyrhinosaurus](../kreaturen/pachyrhinosaurus.md) in Herden, die sich dem Rudel im Kreis stellen | Berge (Anodontosaurus, Tenontosaurus) |
 | Kleintiere & Aasfresser | offen | |
 | Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, der Beute packt | Berge |
 | Zu Hause in der Regenzeit | [Iguanodon](../kreaturen/iguanodon.md) | Berge |
@@ -35,4 +35,4 @@ Zwei große Wälder im Westen und Osten, verbunden durch die bewaldeten Hollow H
 
 **Rivalität:** Tyrannosaurus und Eotriceratops. Packt der Rex das Eo von hinten, hat das Eo ein Problem. Bekommt der Rex frontal die Hörner, kassiert er schweren Schaden.
 
-**Kältezeit:** die Zeit des Yutyrannus. Die Beute ist geschwächt, die Wanderer ziehen auf dem Heimweg durch, und das Rudel jagt jetzt am erfolgreichsten.
+**Kältezeit:** die Zeit des Yutyrannus. Die Beute ist geschwächt, die Wanderer ziehen auf dem Heimweg durch, die Tenontosaurus-Herden stehen unten im Wald, nur die kältefesten Pachyrhinosaurus bleiben bei Kräften, und das Rudel jagt jetzt am erfolgreichsten.

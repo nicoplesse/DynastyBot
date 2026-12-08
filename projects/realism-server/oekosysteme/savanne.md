@@ -28,10 +28,12 @@ Das Land zwischen Nordküste und Kartenmitte: eine buschige Küste, ein steiler 
 |---|---|---|
 | Apex-Jäger | [Giganotosaurus](../kreaturen/giganotosaurus.md) | |
 | Apex-Pflanzenfresser | [Argentinosaurus](../kreaturen/argentinosaurus.md), ab Subadult | zieht durch die Wüste, Kinderstube in den Tropen |
-| Weitere Jäger | [Ceratosaurus](../kreaturen/ceratosaurus.md) | |
-| Weitere Pflanzenfresser | [Apatosaurus](../kreaturen/apatosaurus.md), ab Subadult; Vorschlag: Pachyrhinosaurus und Styracosaurus, Beute für das ganze Jahr ([Nahrungskette](../nahrungskette.md)) | Apatosaurus zieht durch die Wüste, Kinderstube in den Tropen |
+| Weitere Jäger | [Ceratosaurus](../kreaturen/ceratosaurus.md); [Pycnonemosaurus](../kreaturen/pycnonemosaurus.md), der Gepard, jagt am Tag | |
+| Weitere Pflanzenfresser | [Apatosaurus](../kreaturen/apatosaurus.md), ab Subadult; [Styracosaurus](../kreaturen/styracosaurus.md) in Herden, Beute für das ganze Jahr; [Miragaia](../kreaturen/miragaia.md), das Stachelschwein | Apatosaurus zieht durch die Wüste, Kinderstube in den Tropen |
 | Kleintiere & Aasfresser | offen | |
 | Zu Hause in der Regenzeit | [Parasaurolophus](../kreaturen/parasaurolophus.md) | Delta |
 | Durchzug | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Iguanodon](../kreaturen/iguanodon.md), [Camptosaurus](../kreaturen/camptosaurus.md), [Struthiomimus](../kreaturen/struthiomimus.md) | alle außer Wüste |
 
-**Sauropodenjagd:** Gigas jagen allein, tun sich für Sauropoden aber zu zweit oder zu dritt zusammen. Hauptbeute sind Subadulte auf ihrer ersten Wanderung und Tiere, die geschwächt aus der Wüste kommen.
+**Löwe, Hyäne und Gepard:** Der Giga ist der Löwe der Savanne, der Ceratosaurus die Hyäne, der Pycnonemosaurus der Gepard. Löwe und Hyäne nehmen sich gegenseitig die Beute ab. Der Gepard ist schneller als alle, aber kein Kämpfer: Kommt ein Clan oder ein Giga an seinen Riss, gibt er ihn ab. Darum jagt er am Tag, wenn die Clans ruhen.
+
+**Sauropodenjagd:** Gigas jagen allein, tun sich für Sauropoden aber zu zweit oder zu dritt zusammen. Hauptbeute sind Subadulte auf ihrer ersten Wanderung und Tiere, die geschwächt aus der Wüste kommen, so wie die Löwen von Savuti in Botswana in der Trockenzeit junge Elefanten jagen.

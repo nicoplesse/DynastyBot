@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Twisted Forest, an den Wasserarmen)
 **Rolle:** Jäger am und im Wasser
-**Beute:** am liebsten Fisch, dazu junge [Lurdusaurus](lurdusaurus.md) und kleine Tiere am Ufer
+**Beute:** am liebsten Fisch, dazu junge [Lurdusaurus](lurdusaurus.md), junge [Kentrosaurus](kentrosaurus.md) und kleine Tiere am Ufer
 **Gefahr:** [Suchomimus](suchomimus.md), [Tyrannotitan](tyrannotitan.md)
 **Lebt wie:** ein Riesenotter
 

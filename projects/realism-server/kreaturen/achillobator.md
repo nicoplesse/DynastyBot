@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
 **Rolle:** Jäger
-**Beute:** am liebsten Tiere in deiner Größe, wie der Hirsch beim Puma. Die fehlen im Wald noch (Vorschlag: Tenontosaurus, siehe [Nahrungskette](../nahrungskette.md)). Bis dahin [Struthiomimus](struthiomimus.md) und [Camptosaurus](camptosaurus.md) auf dem Durchzug und junge [Iguanodon](iguanodon.md)
+**Beute:** am liebsten [Tenontosaurus](tenontosaurus.md), wie der Hirsch beim Puma. Dazu [Struthiomimus](struthiomimus.md) und [Camptosaurus](camptosaurus.md) auf dem Durchzug und junge [Iguanodon](iguanodon.md), Kälber der [Pachyrhinosaurus](pachyrhinosaurus.md), siehe [Nahrungskette](../nahrungskette.md)
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md) und das Rudel des [Yutyrannus](yutyrannus.md), sie nehmen dir die Beute ab
 **Lebt wie:** ein Puma
 

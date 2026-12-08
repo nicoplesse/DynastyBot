@@ -17,6 +17,7 @@
 - **Dein Zuhause ist der Himmel über dem Ozean.** Du segelst über Kelp Vale, Abyssal Depths und Stonebed Shoal und holst dir Fisch von der Oberfläche. An Land gehst du nirgends, außer in Coastal Bluffs.
 - **Balz auf dem nördlichen Turm.** Auf dem nördlichen Felsturm von Coastal Bluffs werbt ihr umeinander. Albatrosse balzen mit langen Tänzen: Schnabelklappern, Verbeugen, Flügel spreizen.
 - **Nest auf dem östlichen Turm.** Gebrütet wird auf dem östlichen Felsturm. Dafür kommst du an Land, sonst nicht.
+- **Die ersten Flüge sind gefährlich.** Wer als Junges vor den Coastal Bluffs ins Wasser fällt, ist Beute des Tylosaurus. Vor Hawaii warten Tigerhaie jeden Sommer genau so auf die jungen Albatrosse.
 - **Ein Paar, oft fürs Leben (Vorschlag).** Albatrosse bleiben ihrem Partner meist ein Leben lang treu und finden sich jedes Jahr am selben Nistplatz wieder.
 
 ## Werte umsetzen

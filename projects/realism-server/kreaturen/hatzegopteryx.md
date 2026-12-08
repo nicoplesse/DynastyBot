@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Wald](../oekosysteme/wald.md) und [Berge](../oekosysteme/berge.md)
 **Rolle:** Flieger, Greifvogel
-**Beute:** am liebsten junge [Pachycephalosaurus](pachycephalosaurus.md), dazu [Camptosaurus](camptosaurus.md) und Jungtiere, die sich ins Offene wagen. Nur, was er packen und tragen kann
+**Beute:** am liebsten junge [Pachycephalosaurus](pachycephalosaurus.md), dazu Kälber der [Tenontosaurus](tenontosaurus.md), Kälber der [Yunnanosaurus](yunnanosaurus.md), [Camptosaurus](camptosaurus.md) und Jungtiere, die sich ins Offene wagen. Nur, was er packen und tragen kann
 **Gefahr:** am Boden die großen Jäger
 **Lebt wie:** ein Steinadler
 

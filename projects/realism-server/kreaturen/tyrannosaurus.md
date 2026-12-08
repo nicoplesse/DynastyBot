@@ -3,7 +3,7 @@
 **Ökosysteme:** [Wald](../oekosysteme/wald.md) · [Berge](../oekosysteme/berge.md)
 **Rolle:** Apex-Jäger in beiden
 **Rivalen:** [Eotriceratops](eotriceratops.md) im Wald, [Therizinosaurus](therizinosaurus.md) in den Bergen
-**Beute:** am liebsten [Iguanodon](iguanodon.md), dazu [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md) auf dem Durchzug, Kälber und geschwächte [Eotriceratops](eotriceratops.md), Aas und die Risse anderer Jäger
+**Beute:** am liebsten [Iguanodon](iguanodon.md), dazu [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md) auf dem Durchzug, Kälber der [Tenontosaurus](tenontosaurus.md), Kälber und geschwächte [Eotriceratops](eotriceratops.md), [Pachyrhinosaurus](pachyrhinosaurus.md) auf den Lichtungen, in den Bergen [Yunnanosaurus](yunnanosaurus.md), Aas und die Risse anderer Jäger
 **Lebt wie:** ein Grizzlybär
 
 ## Werte: so soll er sich anfühlen

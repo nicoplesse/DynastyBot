@@ -27,7 +27,7 @@
 
 ## Dein Rivale: Giganotosaurus
 
-Ein Giga allein hat keine Chance gegen dich. Zur Jagd auf Sauropoden tun sich die Gigas aber zu zweit oder zu dritt zusammen.
+Ein Giga allein hat keine Chance gegen dich. Zur Jagd auf Sauropoden tun sich die Gigas aber zu zweit oder zu dritt zusammen, wie die Löwen, die in Savuti in Botswana junge Elefanten jagen.
 
 Giganotosaurus lebte kurz vor Argentinosaurus in derselben Gegend Patagoniens. Sein enger Verwandter Mapusaurus lebte direkt neben ihm. Von Mapusaurus fand man mindestens sieben Tiere an einer Stelle, vielleicht ein Jagdtrupp.
 

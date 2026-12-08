@@ -12,34 +12,35 @@ Für jeden eingeordneten Fleischfresser die bevorzugte Beute, abgeleitet aus sei
 
 | Jäger | CW | Jagt wie | Bevorzugte Beute |
 |---|---|---|---|
-| [Tyrannosaurus](kreaturen/tyrannosaurus.md) | 6000 | Grizzly, allein | **Iguanodon** (0,7×) als Alltagsbeute: groß genug, um sich zu lohnen, ohne Hörner oder Klauen. Dazu Parasaurolophus und Barsboldia auf dem Durchzug, Kälber und geschwächte Eotriceratops, Aas und gestohlene Risse. Pachys sind ihm zu flink, wie dem Grizzly die Steinböcke. |
-| [Yutyrannus](kreaturen/yutyrannus.md) | 3250 | Wolf, Rudel | **Iguanodon** (1,3×) und **Parasaurolophus** (1,7×) auf dem Heimweg in der Kältezeit, dazu geschwächte Eotriceratops. Die Rolle der Wapitis bei den Yellowstone-Wölfen. |
-| [Achillobator](kreaturen/achillobator.md) | 2800 | Puma, allein | **Tiere in eigener Größe**, wie der Hirsch beim Puma. Die fehlen im Wald noch, bis dahin Struthiomimus (0,5×), Camptosaurus (0,4×) und junge Iguanodon. |
-| [Latenivenatrix](kreaturen/latenivenatrix.md) | 1400 | Katze, allein | **Camptosaurus** (0,75×) auf dem Durchzug, dazu Jungtiere und Nestlinge. Ein echtes Kleintier fehlt. |
-| [Utahraptor](kreaturen/utahraptor.md) | 2100 | Schneeleopard, allein | **Pachycephalosaurus** (1×), wie Blauschafe und Steinböcke beim Schneeleoparden. Dazu Camptosaurus und Struthiomimus auf dem Durchzug. |
-| [Hatzegopteryx](kreaturen/hatzegopteryx.md) | 3100 | Steinadler, aus der Luft | **Junge Pachycephalosaurus**, dazu Camptosaurus und Jungtiere, die sich ins Offene wagen. Nur, was er packen und tragen kann. |
+| [Tyrannosaurus](kreaturen/tyrannosaurus.md) | 6000 | Grizzly, allein | **Iguanodon** (0,7×) als Alltagsbeute: groß genug, um sich zu lohnen, ohne Hörner oder Klauen. Dazu Parasaurolophus und Barsboldia auf dem Durchzug, Kälber der Tenontosaurus, Kälber und geschwächte Eotriceratops, Pachyrhinosaurus (0,75×) auf den Lichtungen, in den Bergen Yunnanosaurus (0,75×), Aas und gestohlene Risse. Pachys sind ihm zu flink, wie dem Grizzly die Steinböcke. |
+| [Yutyrannus](kreaturen/yutyrannus.md) | 3250 | Wolf, Rudel | **Tenontosaurus** (0,75×) das ganze Jahr, die Rolle der Wapitis bei den Yellowstone-Wölfen, und **Pachyrhinosaurus** (1,4×), der Moschusochse: Hält die Herde ihren Kreis, kommt das Rudel kaum durch. In der Kältezeit dazu Iguanodon (1,3×) und Parasaurolophus (1,7×) auf dem Heimweg und geschwächte Eotriceratops. |
+| [Achillobator](kreaturen/achillobator.md) | 2800 | Puma, allein | **Tenontosaurus** (0,85×), wie der Hirsch beim Puma. Dazu Struthiomimus (0,5×), Camptosaurus (0,4×), junge Iguanodon und Kälber der Pachyrhinosaurus. Einen erwachsenen Pachyrhinosaurus (1,6×) holt er allein nicht. |
+| [Latenivenatrix](kreaturen/latenivenatrix.md) | 1400 | Katze, allein | **Camptosaurus** (0,75×) auf dem Durchzug, dazu Kälber der Tenontosaurus, Jungtiere und Nestlinge. Ein echtes Kleintier fehlt. |
+| [Utahraptor](kreaturen/utahraptor.md) | 2100 | Schneeleopard, allein | **Pachycephalosaurus** (1×), wie Blauschafe und Steinböcke beim Schneeleoparden. Dazu Tenontosaurus (1,1×) auf den Bergwiesen, Kälber der Yunnanosaurus, Camptosaurus und Struthiomimus auf dem Durchzug. |
+| [Hatzegopteryx](kreaturen/hatzegopteryx.md) | 3100 | Steinadler, aus der Luft | **Junge Pachycephalosaurus**, dazu Kälber der Tenontosaurus und Yunnanosaurus, Camptosaurus und Jungtiere, die sich ins Offene wagen. Nur, was er packen und tragen kann. |
 
 ## Tropisch
 
 | Jäger | CW | Jagt wie | Bevorzugte Beute |
 |---|---|---|---|
-| [Tyrannotitan](kreaturen/tyrannotitan.md) | 5500 | Eisbär | **Lurdusaurus** (0,6×), die „Robbe“ am Ufer. Dazu junge Sauropoden, Barsboldia in der Regenzeit im Twisted Forest und Wanderer, die die Wasserarme queren. |
-| [Suchomimus](kreaturen/suchomimus.md) | 5000 | Jaguar | **Lurdusaurus** (0,65×), wie das Wasserschwein beim Jaguar. Dazu Fisch und Kälber der Barsboldia. |
-| [Concavenator](kreaturen/concavenator.md) | 2100 | Riesenotter, Familie | **Fisch**, dazu junge Lurdusaurus und kleine Tiere am Ufer. |
+| [Tyrannotitan](kreaturen/tyrannotitan.md) | 5500 | Eisbär | **Lurdusaurus** (0,6×), die „Robbe“ am Ufer. Dazu Nasutoceratops (0,6×), junge Sauropoden, Barsboldia in der Regenzeit im Twisted Forest und Wanderer, die die Wasserarme queren. |
+| [Suchomimus](kreaturen/suchomimus.md) | 5000 | Jaguar | **Lurdusaurus** (0,65×) und **Kentrosaurus** (0,55×), wie Wasserschwein und Pekari beim Jaguar. Dazu Nasutoceratops (0,65×) an den Sumpfrändern, wie der Sumpfhirsch im Pantanal, Fisch und Kälber der Barsboldia. |
+| [Concavenator](kreaturen/concavenator.md) | 2100 | Riesenotter, Familie | **Fisch**, dazu junge Lurdusaurus, junge Kentrosaurus und kleine Tiere am Ufer. |
 | [Quetzalcoatlus](kreaturen/quetzalcoatlus.md) | 2750 | Marabu, zu Fuß | **Junge Sauropoden**, die vom Vulkan herunterkommen, so wie Marabus Flamingoküken aus den Brutkolonien holen. Dazu Jungtiere und Aas. |
 
 ## Savanne
 
 | Jäger | CW | Jagt wie | Bevorzugte Beute |
 |---|---|---|---|
-| [Giganotosaurus](kreaturen/giganotosaurus.md) | 5500 | allein, für Sauropoden zu zweit oder dritt | Allein **Parasaurolophus** (1×), wenn die Herden in der Regenzeit in der Savanne brüten. Zu zweit oder dritt **subadulte und geschwächte Sauropoden**. |
-| [Ceratosaurus](kreaturen/ceratosaurus.md) | 2600 | Tüpfelhyäne, Clan | **Parasaurolophus** (2,1×), wie das Gnu bei der Hyäne. Dazu Struthiomimus und Camptosaurus auf dem Durchzug und die Kadaver der Gigas. |
+| [Giganotosaurus](kreaturen/giganotosaurus.md) | 5500 | Löwe, meist allein, für Sauropoden zu zweit oder dritt | Allein **Parasaurolophus** (1×), wenn die Herden in der Regenzeit in der Savanne brüten, und das ganze Jahr **Styracosaurus** (0,5×). Zu zweit oder dritt **subadulte und geschwächte Sauropoden**. Miragaia nur, wenn der Hunger groß ist. |
+| [Ceratosaurus](kreaturen/ceratosaurus.md) | 2600 | Tüpfelhyäne, Clan | **Parasaurolophus** (2,1×), wie das Gnu bei der Hyäne, und das ganze Jahr **Styracosaurus** (1,1×). Dazu Struthiomimus und Camptosaurus auf dem Durchzug, junge Miragaia und die Kadaver der Gigas. |
+| [Pycnonemosaurus](kreaturen/pycnonemosaurus.md) | 3500 | Gepard, allein, Männchen zu zweit oder dritt | **Struthiomimus** (0,4×) und **Camptosaurus** (0,3×) auf dem Durchzug, wie die Gazellen beim Gepard. In der Regenzeit Kälber des Parasaurolophus, dazu junge Styracosaurus. Den Riss verliert er an die Clans der Ceratosaurier. |
 
 ## Delta
 
 | Jäger | CW | Jagt wie | Bevorzugte Beute |
 |---|---|---|---|
-| [Torvosaurus](kreaturen/torvosaurus.md) | 4500 | Rudel, am Tag | **Barsboldia** (1,2×), wie die Löwen im Okavango, die sich auf Kaffernbüffel spezialisiert haben. Dazu Kälber von Parasaurolophus und das ganze Jahr Lambeosaurus (0,8×). Als Rudel auch Amargasaurus. |
+| [Torvosaurus](kreaturen/torvosaurus.md) | 4500 | Rudel, am Tag | **Barsboldia** (1,2×), wie die Wölfe im kanadischen Wood-Buffalo-Nationalpark, die Bisons jagen. Dazu Kälber von Parasaurolophus und das ganze Jahr Lambeosaurus (0,8×). Als Rudel auch Amargasaurus. |
 | [Maip](kreaturen/maip.md) | 4000 | Vampir, nachts zu zweit oder dritt | **Große Herdentiere, die nachts ruhen:** Amargasaurus und Barsboldia. Er verwundet und lässt ausbluten. Dazu Lambeosaurus. |
 | [Metriacanthosaurus](kreaturen/metriacanthosaurus.md) | 3100 | Wildschwein, Allesfresser | **Aas, Pilze, Eier und Nestlinge** aus den Nestern von Parasaurolophus und Barsboldia in der Regenzeit, so wie Wildschweine Bodennester plündern. |
 
@@ -54,6 +55,7 @@ Für jeden eingeordneten Fleischfresser die bevorzugte Beute, abgeleitet aus sei
 ## Lücken
 
 - **Wüste und Delta funktionieren:** Jeder Jäger hat Beute in passender Größe. Die Wüste ist mit 9 % der Fläche aber dicht besetzt.
-- **Wald: Es fehlen mittlere und kleine Pflanzenfresser.** Das ganze Jahr leben dort nur Eotriceratops (5500) und der gepanzerte Anodontosaurus (4500). Für Achillobator und Latenivenatrix gibt es nichts in ihrer Größe. Vorschlag: **Tenontosaurus** (2400) als „Hirsch“ des Achillobator, Tenontosaurus wird auch in echt oft zusammen mit Raptoren gefunden. Dazu **Kentrosaurus** (2700).
-- **Savanne: Außerhalb der Regenzeit fehlt Beute.** Das ganze Jahr leben dort nur die Sauropoden, für einen einzelnen Giga zu groß. Vorschlag: **Pachyrhinosaurus** (4500, Moschusochse und Karibu) als Alltagsbeute des Giga und **Styracosaurus** (2800) für den Clan der Ceratosaurier.
-- **Tropen: Alles hängt am Lurdusaurus.** Tyrannotitan, Suchomimus und teils Concavenator jagen dieselbe Art. Kleine Beute für Concavenator und Quetzalcoatlus fehlt.
+- **Wald: Die mittlere Beute steht, Kleintiere fehlen.** Der **Tenontosaurus** (2400) ist der Hirsch für Achillobator und das Rudel des Yutyrannus, der **Pachyrhinosaurus** (4500) der Moschusochse: große Beute für Rudel und Rex, seine Kälber für den Puma. Für die Latenivenatrix (1400) gibt es weiter nur Durchzügler und Kälber, ein echtes Kleintier fehlt. In der Kältezeit schläft der Anodontosaurus, dann leben fest im Wald nur Eotriceratops, Tenontosaurus und Pachyrhinosaurus.
+- **Savanne: Die Beute für das ganze Jahr steht, der Gepard hat keine eigene Gazelle.** Der **Styracosaurus** (2800) ernährt den Giga allein (0,5×) und den Clan der Ceratosaurier (1,1×). Die Gazellen des Pycnonemosaurus, Struthiomimus und Camptosaurus, ziehen nur durch. Vorschlag: Der Camptosaurus bekommt die Savanne als Zuhause in der Regenzeit, so wie die Thomson-Gazellen in der Serengeti mit den Gnus ziehen.
+- **Berge: Mehr Leben durch den Yunnanosaurus.** Der **Yunnanosaurus** (4500) ist die Herde der Berge wie der Takin im Himalaya: Beute für den Rex (0,75×), seine Kälber für Utahraptor und Hatzegopteryx. Deren Lieblingsbeute bleibt der Pachycephalosaurus, so wie Schneeleoparden vor allem von Blauschafen und Steinböcken leben.
+- **Tropen: Die Last ist verteilt, aber es wird eng.** Der Suchomimus jagt Lurdusaurus und **Kentrosaurus** (2700) wie der Jaguar Wasserschwein und Pekari, dazu den **Nasutoceratops** (3200, Mod-Wert) wie den Sumpfhirsch. Er ist auch die zweite große Beute des Tyrannotitan. Dafür leben auf 12 % der Landfläche jetzt vier Pflanzenfresserarten fest, dazu die Barsboldia in der Regenzeit und die Kinderstube der Sauropoden. Kleine Beute für den Quetzalcoatlus fehlt weiter.

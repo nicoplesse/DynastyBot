@@ -32,7 +32,7 @@ Dschungel und Inseln im Nordosten: ein Vulkan-Archipel, Seeklippen, eine Inselke
 | Apex-Jäger | [Tyrannotitan](../kreaturen/tyrannotitan.md) | |
 | Apex-Pflanzenfresser | [Stegosaurus](../kreaturen/stegosaurus.md) | |
 | Weitere Jäger | [Suchomimus](../kreaturen/suchomimus.md); [Concavenator](../kreaturen/concavenator.md), Riesenotter in Familien | |
-| Weitere Pflanzenfresser | [Lurdusaurus](../kreaturen/lurdusaurus.md) | |
+| Weitere Pflanzenfresser | [Lurdusaurus](../kreaturen/lurdusaurus.md); [Kentrosaurus](../kreaturen/kentrosaurus.md) in großen Herden; [Nasutoceratops](../kreaturen/nasutoceratops.md) in kleinen Gruppen an den Sumpfrändern des Twisted Forest | |
 | Kleintiere & Aasfresser | offen | |
 | Flieger | [Quetzalcoatlus](../kreaturen/quetzalcoatlus.md), lebt am Boden; [Tropeognathus](../kreaturen/tropeognathus.md), lebt über dem Ozean und landet nur in Coastal Bluffs: Balz auf dem nördlichen, Nest auf dem östlichen Felsturm | Ozean (Tropeognathus) |
 | Zu Hause in der Regenzeit | [Barsboldia](../kreaturen/barsboldia.md), nur im Twisted Forest | Delta |

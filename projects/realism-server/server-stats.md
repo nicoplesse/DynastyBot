@@ -315,8 +315,13 @@ So werden die Eigenschaften aus den Kreaturen-Seiten zu Werten.
 | **Winterschlaf** (Anodontosaurus) | in der Kältezeit `Multiplier.HungerDepletionRate.Sleeping` und `.ThirstDepletionRate.Sleeping` fast 0, `Multiplier.HealthRecovery.Sleeping` hoch. Wer schläft, verbraucht kaum etwas. Aber: `Multiplier.IncomingDamage.Sleeping` (Standard 4) macht ihn in der Höhle verwundbar |
 | **Wehrhaft, Schwanz als Peitsche** | `TailAttackDamage`, `TailAttackKnockbackForce`, `KnockbackMultiplier`, `SpikeDamageMultiplier` |
 | **Wuchtiger Biss, Knochenbrecher** | `BiteDamage`, `...BoneBreakAmount`, `Multiplier.AttackSubSpecies.BoneBreakIncrease` |
+| **Schnittwunden, Blutung** (Giganotosaurus) | `BiteBleedAmount`, `ChargedBiteBleedAmount`, `RendingBiteBleedAmount` hoch, beim Opfer `BleedingHealRate` runter. Geht nur bei Bissen, die schon bluten: beim Giga ja (0.25 und 0.5), beim Rex nicht |
+| **Großer Magen, lange satt** (Giganotosaurus wie der Löwe, Megalodon wie der Weiße Hai) | `MaxHunger` und `FoodConsumptionRate` hoch, `Multiplier.HungerDepletionRate.Resting` und `.Sleeping` runter. Beim Megalodon die `HungerDepletionRate` selbst, denn ein Hai schwimmt immer |
+| **Speckpanzer** (Himalayasaurus wie das Walross) | `Armor` je Stufe hoch (Spiel-Standard fast überall 1.0 bis 1.2, nur Leedsichthys 2.0), dazu `Multiplier.IncomingDamage.Resting` und `.Sleeping` runter. Sonst nimmt er im Schlaf viermal so viel Schaden, und der Panzer ist am Strand weg |
+| **Ruht an Land** (Himalayasaurus) | `Multiplier.MovementSpeedMultiplier.Walking` niedrig, `Multiplier.HungerDepletionRate.Walking` und `.ThirstDepletionRate.Walking` hoch wie beim Tylosaurus, `.Resting` niedrig: Liegen ist billig, Robben teuer |
 | **Lauerer** | Werte der Fähigkeit `SurpriseAttack...` (Tempo-Bonus, Dauer), dazu der schnelle Antritt oben |
 | **Packt und trägt** (Hatzegopteryx) | `CarryCapacity`, Werte der Pack-Fähigkeit (`Clamp...`) |
+| **Was er packt, stirbt** (Megalodon) | `ClampStam` 0 (heute 2.5 Ausdauer pro Sekunde beim Festhalten), `BuckingStaminaDrain` 0 (heute 10 je Bocken der Beute, alle 2 Sekunden), `WideGapeCarryCapacityBuff` 0 (Muscle Booster, heute +700 Tragkraft), `CarryCapacity` als Adult 4400. Die Namen stehen so in der Mod, ihre Wirkung ist aus dem Namen geschlossen und muss im Spiel geprüft werden, ebenso `ClampUnlockDuration` (60) |
 | **Rudel, Clan, Herde, Einzelgänger** | `GroupSlotSizeOverrides` pro Art und `MaxGroupSize`: Bei 10 Plätzen und 5 pro Torvosaurus passen zwei in eine Gruppe, bei 10 pro Achillobator keiner dazu |
 | **Wächst langsam / schnell** | `GrowthPerSecond` |
 | **Aas hält lange** | `ServerDeadBodyTime`, `BodyFoodDecayPerSecond` der Beute |
@@ -354,7 +359,8 @@ Die Aufschläge auf Hunger, Durst und Erholung sind viele Zeilen pro Art. Dafür
 - Wie `GroupSlotSizeOverrides` genau zählt
 - Welche Tags `/waterquality` für die Gewässer auf Riparia erwartet
 - Ob `Snow` per `/weather` geht oder nur über `WeatherEvents`
-- Welche Werte die Mod-Kreaturen (Riesensalamander) offenlegen
+- Welche Werte die Mod-Kreaturen (Riesensalamander, Himalayasaurus mit `ArazoaHimalaya.`) offenlegen
+- Ob der Himalayasaurus an Land überhaupt kriechen und dort liegen kann
 - Mod-Liste: Die Hoster nennen mal `GameUserSettings.ini`, mal `Mods.ini` (Abschnitt `[PathOfTitans.Mods]`, Zeilen `EnabledMods=<Mod-ID>`)
 
 ## Quellen

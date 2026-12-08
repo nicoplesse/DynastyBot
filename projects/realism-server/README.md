@@ -60,21 +60,29 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Therizinosaurus](kreaturen/therizinosaurus.md) | Berge | Apex-Pflanzenfresser | Berggorilla |
 | [Anodontosaurus](kreaturen/anodontosaurus.md) | Wald, Berge | Pflanzenfresser, Winterschlaf in Höhlen | offen |
 | [Pachycephalosaurus](kreaturen/pachycephalosaurus.md) | Berge | Pflanzenfresser | Steinbock |
+| [Yunnanosaurus](kreaturen/yunnanosaurus.md) | Berge | Pflanzenfresser in Herden | Takin |
 | [Utahraptor](kreaturen/utahraptor.md) | Berge | Jäger | Schneeleopard |
 | [Achillobator](kreaturen/achillobator.md) | Wald | Jäger | Puma |
 | [Latenivenatrix](kreaturen/latenivenatrix.md) | Wald | kleiner Jäger | Katze mit Hauskatzen-Revier |
 | [Yutyrannus](kreaturen/yutyrannus.md) | Wald | Jäger im Rudel | Wolf, Jäger der Kältezeit |
+| [Tenontosaurus](kreaturen/tenontosaurus.md) | Wald, Berge | Pflanzenfresser in Herden | Hirsch (Wapiti) |
+| [Pachyrhinosaurus](kreaturen/pachyrhinosaurus.md) | Wald | Pflanzenfresser in Herden | Moschusochse |
 | [Hatzegopteryx](kreaturen/hatzegopteryx.md) | Wald, Berge | Flieger, Greifvogel | Steinadler |
 | [Tyrannotitan](kreaturen/tyrannotitan.md) | Tropisch | Apex-Jäger | Eisbär |
 | [Stegosaurus](kreaturen/stegosaurus.md) | Tropisch | Apex-Pflanzenfresser | offen |
 | [Suchomimus](kreaturen/suchomimus.md) | Tropisch | Jäger | Jaguar |
 | [Lurdusaurus](kreaturen/lurdusaurus.md) | Tropisch | Pflanzenfresser | Wasserschwein (Capybara) |
+| [Kentrosaurus](kreaturen/kentrosaurus.md) | Tropisch | Pflanzenfresser in großen Herden | Weißbartpekari |
+| [Nasutoceratops](kreaturen/nasutoceratops.md) (Mod: Nasutoceratops) | Tropisch | Pflanzenfresser in kleinen Gruppen | Sumpfhirsch |
 | [Quetzalcoatlus](kreaturen/quetzalcoatlus.md) | Tropisch | Flieger am Boden | Marabu (Vorschlag) |
 | [Concavenator](kreaturen/concavenator.md) | Tropisch | Jäger am Wasser | Riesenotter |
-| [Giganotosaurus](kreaturen/giganotosaurus.md) | Savanne | Apex-Jäger | offen |
+| [Giganotosaurus](kreaturen/giganotosaurus.md) | Savanne | Apex-Jäger | Löwe |
 | [Argentinosaurus](kreaturen/argentinosaurus.md) | Savanne, zieht durch die Wüste, Kinderstube in den Tropen | Apex-Pflanzenfresser, Wanderer | Afrikanischer Elefant (Vorschlag) |
 | [Apatosaurus](kreaturen/apatosaurus.md) | Savanne, zieht durch die Wüste, Kinderstube in den Tropen | Pflanzenfresser, Wanderer | offen |
 | [Ceratosaurus](kreaturen/ceratosaurus.md) | Savanne | Jäger und Aasfresser | Tüpfelhyäne |
+| [Pycnonemosaurus](kreaturen/pycnonemosaurus.md) | Savanne | Jäger, Sprinter | Gepard |
+| [Styracosaurus](kreaturen/styracosaurus.md) | Savanne | Pflanzenfresser in Herden | Rappenantilope |
+| [Miragaia](kreaturen/miragaia.md) | Savanne | Pflanzenfresser in Familien | Stachelschwein |
 | [Amargasaurus](kreaturen/amargasaurus.md) | Delta | Apex-Pflanzenfresser | Wasserbüffel |
 | [Lambeosaurus](kreaturen/lambeosaurus.md) | Delta | Pflanzenfresser | offen |
 | [Torvosaurus](kreaturen/torvosaurus.md) | Delta (Vorschlag) | Apex-Jäger im Rudel | Wolf, „die Werwölfe“ |
@@ -99,15 +107,17 @@ Erste Zuordnung, die meisten Seiten folgen.
 
 | Kreatur | Wasser-Ökosysteme | Rolle | Lebt wie |
 |---|---|---|---|
-| Tylosaurus | Küste, Ozean | Apex-Jäger im Meer | Seeleopard und Weißer Hai |
+| Tylosaurus | Küste, Ozean | Apex-Jäger im Meer | Seeleopard |
 | Kaiwhekea | Küste, Ozean | Jäger | Seelöwe |
+| [Megalodon](kreaturen/megalodon.md) (Mod: Megalodon) | Ozean, in der Kältezeit Brackwasser im Süden | Jäger der Riesen, der größte Hai | Weißer Hai |
 | Eurhinosaurus | Küste | Futterquelle der Tropen | offen, Vorschlag: Spinnerdelfin |
 | Leedsichthys | Ozean | Filtrierer | Walhai |
+| [Himalayasaurus](kreaturen/himalayasaurus.md) (Mod: Himalayasaurus von Arazoa) | Ozean, Küste, ruht an den Stränden der Tropen | Fischfresser, Riese mit Speckpanzer | Seeelefant, gepanzert wie ein Walross |
 | [Tropeognathus](kreaturen/tropeognathus.md) | über dem Ozean, landet nur in Coastal Bluffs zum Balzen und Nisten | Flieger, Fischjäger | Albatros |
-| Spinosaurus | Brackwasser | Jäger | offen, Vorschlag: Tiger der Sundarbans |
+| [Spinosaurus](kreaturen/spinosaurus.md) | Brackwasser | Jäger im Flachwasser, Fischer | Tiger der Sundarbans, fischt wie ein Reiher |
 | Deinosuchus | Brackwasser | Apex-Lauerer | Leistenkrokodil |
 | Deinocheirus | Brackwasser | Pflanzenfresser | Flusspferd |
-| Sarcosuchus | Süßwasser | Lauerer, wandert an Land von Tümpel zu Tümpel | Sumpfkrokodil (Vorschlag) |
+| Sarcosuchus | Süßwasser | Lauerer, wandert an Land von Tümpel zu Tümpel | Sumpfkrokodil |
 | Riesensalamander (Mod: Japanese Giant Salamander von Divine Beasts) | Süßwasser | ruhiger Lauerer | Japanischer Riesensalamander |
 
 ## Geparkt
@@ -115,10 +125,7 @@ Erste Zuordnung, die meisten Seiten folgen.
 Noch nicht entschieden:
 
 - [Allosaurus](kreaturen/allosaurus.md) als Jaguar, wegen der Feindschaft mit dem Stegosaurus
-- Pycnonemosaurus: vielleicht der Gepard der Savanne
-- Bewusst ausgelassen: Dilophosaurus
-- Pflanzenfresser noch ohne Platz: Yunnanosaurus
-- Vorgeschlagen für die Lücken in der [Nahrungskette](nahrungskette.md): Tenontosaurus und Kentrosaurus im Wald, Pachyrhinosaurus und Styracosaurus in der Savanne
+- Bewusst ausgelassen: Dilophosaurus, Livyatan (das Modell gefällt nicht), ein Urwal (keine passende Mod)
 
 ## Vorlagen
 
