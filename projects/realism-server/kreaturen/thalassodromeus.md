@@ -1,10 +1,10 @@
 # Thalassodromeus
 
-**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Vorschlag): der Fluss von Big Tree Overlook bis zu den Mudflats und das Moor von Stillwater Bog
+**Ökosysteme:** [Delta](../oekosysteme/delta.md): der Fluss von Big Tree Overlook bis zu den Mudflats und das Moor von Stillwater Bog
 **Rolle:** Flieger, Fischer und Aasfresser im Schwarm
-**Beute:** am liebsten Fisch, dazu Aas an den Rissen der Werwölfe und [Rhamphorhynchus](rhamphorhynchus.md), wenn er sich erwischen lässt (Vorschlag)
+**Beute:** am liebsten Fisch, dazu Aas an den Rissen der Werwölfe und [Rhamphorhynchus](rhamphorhynchus.md), wenn er sich erwischen lässt
 **Gefahr:** außerhalb des Deltas der [Hatzegopteryx](hatzegopteryx.md), am Wasser der Deinosuchus
-**Lebt wie:** ein Kolkrabe, der fischt wie eine Möwe (Vorschlag)
+**Lebt wie:** ein Kolkrabe, der fischt wie eine Möwe
 
 ## Werte: so soll er sich anfühlen
 

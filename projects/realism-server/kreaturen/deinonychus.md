@@ -4,7 +4,7 @@
 **Rolle:** kleiner Jäger
 **Beute:** am liebsten [Psittacosaurus](psittacosaurus.md) und [Dryosaurus](dryosaurus.md), dazu die Nester der [Citipati](citipati.md) und Aas, das der Wüstenlöwe übrig lässt
 **Gefahr:** [Daspletosaurus](daspletosaurus.md), [Megalania](megalania.md)
-**Lebt wie:** ein Schabrackenschakal (Vorschlag): allein, zu zweit oder als Familie
+**Lebt wie:** ein Schabrackenschakal: allein, zu zweit oder als Familie
 
 Er spielt hier die Rolle des Velociraptor, des echten Raptors der Gobi-Wüste.
 

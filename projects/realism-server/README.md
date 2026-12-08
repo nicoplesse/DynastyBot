@@ -8,9 +8,9 @@ Ideen und Vorlagen für einen eigenen Path-of-Titans-Realism-Server.
 - **Kurze Profile als Leitfaden.** Die richtige Lebensweise erkennst du daran, dass sie so am besten funktioniert.
 - **Ökosysteme statt POI-Listen.** Die Karte (Riparia) ist in Ökosysteme aufgeteilt. Jede Kreatur bekommt ihre Ökosysteme und weiß damit sofort: Dort gehöre ich hin, dort bleibe ich.
 - **Jedes Ökosystem hat seine Apex-Jäger und Apex-Pflanzenfresser.**
-- **Jedes Ökosystem hat seinen Flieger, und jeder Flieger hat eine Nische, die zu seinen Fähigkeiten passt.** Der Hatzegopteryx beherrscht den Himmel über Wald, Bergen und Savanne (Vorschlag: auch über der Wüste) und duldet dort keinen anderen Flieger. Die anderen leben, wo er nicht ist: der Quetzalcoatlus in den Tropen, Thalassodromeus und Rhamphorhynchus im Delta (Vorschlag), der Tropeognathus über dem Ozean. Siehe [Flieger](#flieger).
+- **Jedes Ökosystem hat seinen Flieger, und jeder Flieger hat eine Nische, die zu seinen Fähigkeiten passt.** Der Hatzegopteryx beherrscht den Himmel über Wald, Bergen, Savanne und Wüste und duldet dort keinen anderen Flieger. Die anderen leben, wo er nicht ist: der Quetzalcoatlus in den Tropen, Thalassodromeus und Rhamphorhynchus im Delta, der Tropeognathus über dem Ozean. Siehe [Flieger](#flieger).
 - **Die Ausnahme sind die Wanderer.** Fünf Arten ziehen durch alle Ökosysteme außer der Wüste: Parasaurolophus (wie das Gnu, ein Läufer), Barsboldia (wie der Kaffernbüffel, ein Kämpfer), Iguanodon, Camptosaurus und Struthiomimus. In der Regenzeit brüten Parasaurolophus in Delta und Savanne, Barsboldia in den Tropen und im Delta, Iguanodon in Wald und Bergen. Die Sauropoden (Apatosaurus, Argentinosaurus) leben in der Savanne, ziehen durch die Wüste und nisten am Vulkan der Tropen. Ihre Jungen bleiben dort, bis sie Subadult sind.
-- **Die Wüste ist anders.** Brutal heiß: Nur angepasste, eher kleinere Tiere leben dort, alle anderen können sie nicht betreten, und die Wüstenbewohner bleiben drin. Nur Apatosaurus und Argentinosaurus ziehen ab Subadult durch, bleiben dürfen sie nicht.
+- **Die Wüste ist anders.** Brutal heiß: Nur angepasste, eher kleinere Tiere leben dort, alle anderen können sie nicht betreten, und die Wüstenbewohner bleiben drin. Nur Apatosaurus und Argentinosaurus ziehen ab Subadult durch, bleiben dürfen sie nicht. Am Himmel ist der Hatzegopteryx die Ausnahme: Er jagt auch über der Wüste.
 - **Drei Jahreszeiten.** Regenzeit, Trockenzeit und Kältezeit, jede mit eigenen Effekten. In der Regenzeit ist jeder Wanderer in seinem eigenen Ökosystem zu Hause und brütet dort. In der Trockenzeit wird das Futter knapp, und die Wanderer ziehen auf Futtersuche über die Karte, nur nicht in die Wüste. In der Kältezeit ziehen sie zurück nach Hause und suchen unterwegs Schutz vor der Kälte.
 - **Kurze, blutige Kämpfe.** Vor allem Apex gegen Apex ist schnell entschieden, und es zählt, wo man trifft: Packt der Rex das Eo von hinten, hat das Eo ein Problem, bekommt er die Hörner, der Rex.
 
@@ -64,12 +64,12 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Yunnanosaurus](kreaturen/yunnanosaurus.md) | Berge | Pflanzenfresser in Herden | Takin |
 | [Utahraptor](kreaturen/utahraptor.md) | Berge | Jäger | Schneeleopard |
 | [Achillobator](kreaturen/achillobator.md) | Wald | Jäger | Puma |
-| [Latenivenatrix](kreaturen/latenivenatrix.md) | Wald | kleiner Jäger | Katze mit Hauskatzen-Revier |
+| [Alioramus](kreaturen/alioramus.md) | Wald | kleiner Jäger, allein, als Paar oder im Rudel | Kojote (Vorschlag) |
 | [Yutyrannus](kreaturen/yutyrannus.md) | Wald | Jäger im Rudel | Wolf, Jäger der Kältezeit |
 | [Tenontosaurus](kreaturen/tenontosaurus.md) | Wald, Berge | Pflanzenfresser in Herden | Hirsch (Wapiti) |
 | [Pachyrhinosaurus](kreaturen/pachyrhinosaurus.md) | Wald | Pflanzenfresser in Herden | Moschusochse |
-| [Hatzegopteryx](kreaturen/hatzegopteryx.md) | Wald, Berge, Savanne, Wüste (Vorschlag) | Flieger, Greifvogel, duldet keinen anderen Flieger | Steinadler |
-| [Microraptor](kreaturen/microraptor.md) | Wald (Vorschlag), in den Baumkronen | Gleiter, Kleintier und Aasfresser, Späher der Großen | Gleithörnchen |
+| [Hatzegopteryx](kreaturen/hatzegopteryx.md) | Wald, Berge, Savanne, Wüste | Flieger, Greifvogel, duldet keinen anderen Flieger | Steinadler |
+| [Microraptor](kreaturen/microraptor.md) | Wald, in den Baumkronen | Gleiter, Kleintier und Aasfresser, Späher der Großen | Gleithörnchen |
 | [Tyrannotitan](kreaturen/tyrannotitan.md) | Tropisch | Apex-Jäger | Eisbär |
 | [Stegosaurus](kreaturen/stegosaurus.md) | Tropisch | Apex-Pflanzenfresser | offen |
 | [Suchomimus](kreaturen/suchomimus.md) | Tropisch | Jäger | Jaguar |
@@ -85,21 +85,21 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Pycnonemosaurus](kreaturen/pycnonemosaurus.md) | Savanne | Jäger, Sprinter | Gepard |
 | [Styracosaurus](kreaturen/styracosaurus.md) | Savanne | Pflanzenfresser in Herden | Rappenantilope |
 | [Miragaia](kreaturen/miragaia.md) | Savanne | Pflanzenfresser in Familien | Stachelschwein |
-| [Allosaurus](kreaturen/allosaurus.md) | Savanne (Vorschlag), lauert im Cedrus Forest | Jäger, Lauerer | Leopard (Vorschlag) |
+| [Allosaurus](kreaturen/allosaurus.md) | Savanne, lauert im Cedrus Forest | Jäger, Lauerer | Leopard |
 | [Amargasaurus](kreaturen/amargasaurus.md) | Delta | Apex-Pflanzenfresser | Wasserbüffel |
 | [Lambeosaurus](kreaturen/lambeosaurus.md) | Delta | Pflanzenfresser | offen |
 | [Torvosaurus](kreaturen/torvosaurus.md) | Delta | Apex-Jäger im Rudel | Wolf, „die Werwölfe“ |
 | [Maip](kreaturen/maip.md) | Delta | Jäger der Nacht | Vampirfledermaus, „die Vampire“ |
-| [Metriacanthosaurus](kreaturen/metriacanthosaurus.md) | Delta | Jäger und Aasfresser mit Giftbiss | Komodowaran (Vorschlag) |
-| [Thalassodromeus](kreaturen/thalassodromeus.md) | Delta (Vorschlag) | Flieger, Fischer und Aasfresser im Schwarm | Kolkrabe, fischt wie eine Möwe (Vorschlag) |
-| [Rhamphorhynchus](kreaturen/rhamphorhynchus.md) | Delta (Vorschlag), auf den Amargasaurus | Flieger, Putzer und Fischer | Madenhacker (Vorschlag) |
+| [Metriacanthosaurus](kreaturen/metriacanthosaurus.md) | Delta | Jäger und Aasfresser mit Giftbiss | Komodowaran |
+| [Thalassodromeus](kreaturen/thalassodromeus.md) | Delta | Flieger, Fischer und Aasfresser im Schwarm | Kolkrabe, fischt wie eine Möwe |
+| [Rhamphorhynchus](kreaturen/rhamphorhynchus.md) | Delta, auf den Amargasaurus | Flieger, Putzer und Fischer | Madenhacker |
 | [Daspletosaurus](kreaturen/daspletosaurus.md) | Wüste | Apex-Jäger | Wüstenlöwe der Namib |
 | [Albertaceratops](kreaturen/albertaceratops.md) | Wüste | Apex-Pflanzenfresser | Spießbock (Oryx) |
 | [Citipati](kreaturen/citipati.md) | Wüste | Pflanzenfresser | Strauß |
 | [Psittacosaurus](kreaturen/psittacosaurus.md) | Wüste | Kleintier | Klippschliefer |
 | [Dryosaurus](kreaturen/dryosaurus.md) | Wüste | Kleintier | Erdmännchen |
 | [Megalania](kreaturen/megalania.md) | Wüste | Jäger | Perentie (Riesenwaran) |
-| [Deinonychus](kreaturen/deinonychus.md) | Wüste | kleiner Jäger, allein, zu zweit oder als Familie | Schabrackenschakal (Vorschlag) |
+| [Deinonychus](kreaturen/deinonychus.md) | Wüste | kleiner Jäger, allein, zu zweit oder als Familie | Schabrackenschakal |
 | [Parasaurolophus](kreaturen/parasaurolophus.md) | alle außer Wüste | Wanderer | Gnu |
 | [Barsboldia](kreaturen/barsboldia.md) | alle außer Wüste | Wanderer, Kraftpaket | Kaffernbüffel |
 | [Iguanodon](kreaturen/iguanodon.md) | alle außer Wüste | Wanderer | offen |
@@ -120,7 +120,7 @@ Erste Zuordnung, die meisten Seiten folgen.
 | [Himalayasaurus](kreaturen/himalayasaurus.md) (Mod: Himalayasaurus von Arazoa) | Ozean, Küste, ruht an den Stränden der Tropen | Fischfresser, Riese mit Speckpanzer | Seeelefant, gepanzert wie ein Walross |
 | [Tropeognathus](kreaturen/tropeognathus.md) | über dem Ozean, landet nur in Coastal Bluffs zum Balzen und Nisten | Flieger, Fischjäger | Albatros |
 | [Spinosaurus](kreaturen/spinosaurus.md) | Brackwasser | Jäger im Flachwasser, Fischer | Tiger der Sundarbans, fischt wie ein Reiher |
-| [Austroraptor](kreaturen/austroraptor.md) | Brackwasser: Coastland Swamp und Mudflats im Delta, bis in die Stonebed Shallows | Jäger am Wasser, Fischer im Watt | Fischkatze (Vorschlag) |
+| [Austroraptor](kreaturen/austroraptor.md) | Brackwasser: Coastland Swamp und Mudflats im Delta, bis in die Stonebed Shallows | Jäger am Wasser, Fischer im Watt | Fischkatze |
 | Deinosuchus | Brackwasser | Apex-Lauerer | Leistenkrokodil |
 | Deinocheirus | Brackwasser | Pflanzenfresser | Flusspferd |
 | Sarcosuchus | Süßwasser | Lauerer, wandert an Land von Tümpel zu Tümpel | Sumpfkrokodil |
@@ -132,12 +132,12 @@ Jeder Flieger hat eine Nische, die zu seinen Fähigkeiten passt. Der Hatzegopter
 
 | Flieger | Ökosysteme | Nische | Passende Fähigkeiten | Lebt wie |
 |---|---|---|---|---|
-| [Hatzegopteryx](kreaturen/hatzegopteryx.md) | Wald, Berge, Savanne, Wüste (Vorschlag) | Greifvogel: packt Beute und trägt sie fort, Herr des Himmels | Grab, Wing Beat, Peck | Steinadler |
+| [Hatzegopteryx](kreaturen/hatzegopteryx.md) | Wald, Berge, Savanne, Wüste | Greifvogel: packt Beute und trägt sie fort, Herr des Himmels | Grab, Wing Beat, Peck | Steinadler |
 | [Quetzalcoatlus](kreaturen/quetzalcoatlus.md) | Tropisch | Jäger zu Fuß, fliegt nur, um weite Strecken zu überbrücken | Punch, Skewer, Thermal Winds | Marabu |
 | [Tropeognathus](kreaturen/tropeognathus.md) | über dem Ozean, landet nur in Coastal Bluffs | Fischer auf hoher See | Fisher, Hydrodynamic Wings, Diving Snap | Albatros |
-| [Thalassodromeus](kreaturen/thalassodromeus.md) | Delta (Vorschlag) | Fischer im Schwarm am Fluss, Rabe der Werwölfe | Nictitating Membrane, Dive Bomb, Flock Migration | Kolkrabe, fischt wie eine Möwe (Vorschlag) |
-| [Rhamphorhynchus](kreaturen/rhamphorhynchus.md) | Delta (Vorschlag) | Putzer auf den Amargasaurus, Fischer, für niemanden eine Gefahr | Attach, Scab Picker, Spear Fishing, Webbed Feet | Madenhacker (Vorschlag) |
-| [Microraptor](kreaturen/microraptor.md) (Gleiter) | Wald (Vorschlag) | lebt in den Baumkronen, Späher der Großen | Broad Wingspan, Cheer Up, ahmt Rufe nach | Gleithörnchen |
+| [Thalassodromeus](kreaturen/thalassodromeus.md) | Delta | Fischer im Schwarm am Fluss, Rabe der Werwölfe | Nictitating Membrane, Dive Bomb, Flock Migration | Kolkrabe, fischt wie eine Möwe |
+| [Rhamphorhynchus](kreaturen/rhamphorhynchus.md) | Delta | Putzer auf den Amargasaurus, Fischer, für niemanden eine Gefahr | Attach, Scab Picker, Spear Fishing, Webbed Feet | Madenhacker |
+| [Microraptor](kreaturen/microraptor.md) (Gleiter) | Wald | lebt in den Baumkronen, Späher der Großen | Broad Wingspan, Cheer Up, ahmt Rufe nach | Gleithörnchen |
 
 Die Namen der Fähigkeiten stammen aus den Stat-Listen in `data/reference/baselines.json`.
 
@@ -145,9 +145,10 @@ Die Namen der Fähigkeiten stammen aus den Stat-Listen in `data/reference/baseli
 
 Noch nicht entschieden:
 
-- Compsognathus als Bande im Twisted Forest, wie Nasenbären (Vorschlag). Nur, wenn die Rolle trägt.
-- Pteranodon (Mod) als Flieger der Küste, wie ein Fregattvogel (Vorschlag). Nur, wenn er dazukommt.
+- Pteranodon (Mod) als Flieger der Küste, wie ein Fregattvogel. Nur, wenn er dazukommt.
+- Latenivenatrix: Als Katze fand sie im Wald fast nur Durchzügler und Kälber, ihren Platz hat der Alioramus übernommen. Sie kommt zurück, wenn es im Wald Kleintiere am Boden gibt.
 - Bewusst ausgelassen: Dilophosaurus, Livyatan (das Modell gefällt nicht), ein Urwal (keine passende Mod)
+- Bewusst ausgelassen: Compsognathus, für ihn fehlt eine Rolle, die ein Spieler gern spielt
 
 ## Vorlagen
 

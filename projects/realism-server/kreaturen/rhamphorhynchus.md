@@ -1,10 +1,10 @@
 # Rhamphorhynchus
 
-**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Vorschlag), immer bei den Herden der [Amargasaurus](amargasaurus.md)
+**Ökosysteme:** [Delta](../oekosysteme/delta.md), immer bei den Herden der [Amargasaurus](amargasaurus.md)
 **Rolle:** Flieger, Putzer und Fischer
 **Beute:** am liebsten Fisch, dazu Parasiten und Schorf von seinem Wirt und Aas
-**Gefahr:** der Schwarm des [Thalassodromeus](thalassodromeus.md), beim Fischen der Deinosuchus (Vorschlag)
-**Lebt wie:** ein Madenhacker (Vorschlag)
+**Gefahr:** der Schwarm des [Thalassodromeus](thalassodromeus.md), beim Fischen der Deinosuchus
+**Lebt wie:** ein Madenhacker
 
 ## Werte: so soll er sich anfühlen
 

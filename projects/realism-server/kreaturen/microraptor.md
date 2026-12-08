@@ -1,9 +1,9 @@
 # Microraptor
 
-**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Vorschlag), in den Baumkronen von Redwoods, Hollow Hills und Wollemi Forest
+**Ökosysteme:** [Wald](../oekosysteme/wald.md), in den Baumkronen von Redwoods, Hollow Hills und Wollemi Forest
 **Rolle:** Gleiter in den Baumkronen, Kleintier und Aasfresser
 **Beute:** am liebsten Aas, Insekten und Kleintiere, dazu Eier und Nestlinge in den Bäumen
-**Gefahr:** am Himmel der [Hatzegopteryx](hatzegopteryx.md), am Boden die [Latenivenatrix](latenivenatrix.md) (Vorschlag)
+**Gefahr:** am Himmel der [Hatzegopteryx](hatzegopteryx.md), am Boden der [Alioramus](alioramus.md)
 **Lebt wie:** ein Gleithörnchen
 
 ## Werte: so soll er sich anfühlen

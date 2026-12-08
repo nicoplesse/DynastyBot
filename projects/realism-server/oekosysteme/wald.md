@@ -26,13 +26,15 @@ Zwei große Wälder im Westen und Osten, verbunden durch die bewaldeten Hollow H
 |---|---|---|
 | Apex-Jäger | [Tyrannosaurus](../kreaturen/tyrannosaurus.md) | Berge |
 | Apex-Pflanzenfresser | [Eotriceratops](../kreaturen/eotriceratops.md) | |
-| Weitere Jäger | [Achillobator](../kreaturen/achillobator.md), [Latenivenatrix](../kreaturen/latenivenatrix.md), [Yutyrannus](../kreaturen/yutyrannus.md) im Rudel | |
+| Weitere Jäger | [Achillobator](../kreaturen/achillobator.md), [Yutyrannus](../kreaturen/yutyrannus.md) im Rudel, [Alioramus](../kreaturen/alioramus.md) allein, als Paar oder im Rudel | |
 | Weitere Pflanzenfresser | [Anodontosaurus](../kreaturen/anodontosaurus.md), hält in der Kältezeit Winterschlaf in Höhlen; [Tenontosaurus](../kreaturen/tenontosaurus.md) in Herden, der Hirsch des Waldes; [Pachyrhinosaurus](../kreaturen/pachyrhinosaurus.md) in Herden, die sich dem Rudel im Kreis stellen | Berge (Anodontosaurus, Tenontosaurus) |
-| Kleintiere & Aasfresser | [Microraptor](../kreaturen/microraptor.md), das Gleithörnchen in den Baumkronen und Späher der Großen (Vorschlag) | |
-| Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, der Beute packt und keinen anderen Flieger duldet | Berge, Savanne, Wüste (Vorschlag) |
+| Kleintiere & Aasfresser | [Microraptor](../kreaturen/microraptor.md), das Gleithörnchen in den Baumkronen und Späher der Großen | |
+| Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, der Beute packt und keinen anderen Flieger duldet | Berge, Savanne, Wüste |
 | Zu Hause in der Regenzeit | [Iguanodon](../kreaturen/iguanodon.md) | Berge |
 | Durchzug | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Iguanodon](../kreaturen/iguanodon.md), [Camptosaurus](../kreaturen/camptosaurus.md), [Struthiomimus](../kreaturen/struthiomimus.md) | alle außer Wüste |
 
 **Rivalität:** Tyrannosaurus und Eotriceratops. Packt der Rex das Eo von hinten, hat das Eo ein Problem. Bekommt der Rex frontal die Hörner, kassiert er schweren Schaden.
 
 **Kältezeit:** die Zeit des Yutyrannus. Die Beute ist geschwächt, die Wanderer ziehen auf dem Heimweg durch, die Tenontosaurus-Herden stehen unten im Wald, nur die kältefesten Pachyrhinosaurus bleiben bei Kräften, und das Rudel jagt jetzt am erfolgreichsten.
+
+**Wie im Yellowstone:** Der Rex ist der Grizzly, der Yutyrannus der Wolf, der Achillobator der Puma und der Alioramus der Kojote (Vorschlag). Alle jagen den Tenontosaurus, den Hirsch des Waldes. Der Alioramus braucht dafür das Rudel, frisst die Reste der anderen und muss sich vor ihnen allen in Acht nehmen.

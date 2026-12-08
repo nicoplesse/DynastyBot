@@ -2,7 +2,7 @@
 
 **Ökosysteme:** alle außer der [Wüste](../oekosysteme/wueste.md), als Wanderer; Zuhause in der Regenzeit offen
 **Rolle:** Wanderer (kleiner Pflanzenfresser in Herden)
-**Gefahr:** die Jäger der Ökosysteme, die du durchziehst, auch die kleinen wie die [Latenivenatrix](latenivenatrix.md)
+**Gefahr:** die Jäger der Ökosysteme, die du durchziehst, auch die kleinen wie der [Alioramus](alioramus.md)
 **Lebt wie:** offen
 
 ## Werte: so soll er sich anfühlen

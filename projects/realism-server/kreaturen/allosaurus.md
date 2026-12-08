@@ -1,11 +1,11 @@
 # Allosaurus
 
-**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Vorschlag), lauert im Cedrus Forest
+**Ökosysteme:** [Savanne](../oekosysteme/savanne.md), lauert im Cedrus Forest
 **Rolle:** Jäger, Lauerer
-**Rivale:** [Miragaia](miragaia.md) (Vorschlag)
-**Beute:** am liebsten [Miragaia](miragaia.md), an den sich sonst keiner wagt, und [Styracosaurus](styracosaurus.md), dazu [Camptosaurus](camptosaurus.md) und [Struthiomimus](struthiomimus.md) auf dem Durchzug (Vorschlag)
-**Gefahr:** [Giganotosaurus](giganotosaurus.md) und die Clans der [Ceratosaurus](ceratosaurus.md), die ihm den Riss abnehmen (Vorschlag)
-**Lebt wie:** ein Leopard (Vorschlag)
+**Rivale:** [Miragaia](miragaia.md)
+**Beute:** am liebsten [Miragaia](miragaia.md), an den sich sonst keiner wagt, und [Styracosaurus](styracosaurus.md), dazu [Camptosaurus](camptosaurus.md) und [Struthiomimus](struthiomimus.md) auf dem Durchzug
+**Gefahr:** [Giganotosaurus](giganotosaurus.md) und die Clans der [Ceratosaurus](ceratosaurus.md), die ihm den Riss abnehmen
+**Lebt wie:** ein Leopard
 
 ## Werte: so soll er sich anfühlen
 

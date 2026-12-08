@@ -1,8 +1,10 @@
 # Latenivenatrix
 
+> **Geparkt:** Als Katze fand sie im Wald fast nur Durchzügler und Kälber. Ihren Platz hat der [Alioramus](alioramus.md) übernommen.
+
 **Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
 **Rolle:** kleiner Jäger
-**Beute:** am liebsten [Camptosaurus](camptosaurus.md) auf dem Durchzug, dazu Kälber der [Tenontosaurus](tenontosaurus.md), Jungtiere und Nestlinge. Kleintiere am Boden fehlen im Wald noch. Dazu der [Microraptor](microraptor.md), wenn er von den Bäumen herunterkommt (Vorschlag)
+**Beute:** am liebsten [Camptosaurus](camptosaurus.md) auf dem Durchzug, dazu Kälber der [Tenontosaurus](tenontosaurus.md), Jungtiere und Nestlinge. Kleintiere am Boden fehlen im Wald noch. Dazu der [Microraptor](microraptor.md), wenn er von den Bäumen herunterkommt
 **Gefahr:** [Achillobator](achillobator.md), [Tyrannosaurus](tyrannosaurus.md), von oben der [Hatzegopteryx](hatzegopteryx.md)
 **Lebt wie:** eine Katze, mit dem Revierverhalten freilebender Hauskatzen
 

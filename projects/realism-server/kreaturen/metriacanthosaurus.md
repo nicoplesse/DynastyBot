@@ -2,15 +2,15 @@
 
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Kerngebiet)
 **Rolle:** Jäger und Aasfresser mit Giftbiss
-**Beute:** am liebsten [Lambeosaurus](lambeosaurus.md) und Aas, dazu Eier und Nestlinge aus den Nestern von [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md) in der Regenzeit und Pilze. Mit Geduld auch einen [Amargasaurus](amargasaurus.md), so wie Komodowarane Wasserbüffel zu Fall bringen (Vorschlag)
+**Beute:** am liebsten [Lambeosaurus](lambeosaurus.md) und Aas, dazu Eier und Nestlinge aus den Nestern von [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md) in der Regenzeit und Pilze. Mit Geduld auch einen [Amargasaurus](amargasaurus.md), so wie Komodowarane Wasserbüffel zu Fall bringen
 **Gefahr:** die Rudel des [Torvosaurus](torvosaurus.md)
-**Lebt wie:** ein Komodowaran (Vorschlag)
+**Lebt wie:** ein Komodowaran
 
 ## Werte: so soll er sich anfühlen
 
 - **Pilze und Aas machen dich giftig:** Beides frisst du, und beides lädt deinen Giftbiss auf. Im Spiel ist das schon so angelegt: Pilze bringen mehr Gift als Aas.
 - **Das Gift arbeitet für dich:** Du musst nicht sofort töten. Ein Biss reicht, den Rest erledigt das Gift.
-- **Kein Sprinter (Vorschlag):** Du hetzt nicht. Du folgst der Spur, bis die Beute schwach wird.
+- **Kein Sprinter:** Du hetzt nicht. Du folgst der Spur, bis die Beute schwach wird.
 - **Wehrhaft:** In die Enge getrieben, bist du gefährlich.
 
 ## So funktionierst du am besten

@@ -28,7 +28,7 @@ Ein Flusslauf von der Quelle bis zur Mündung: oben bewaldet, in der Mitte ein S
 | Weitere Jäger | [Maip](../kreaturen/maip.md), „die Vampire“; [Metriacanthosaurus](../kreaturen/metriacanthosaurus.md), Giftbeißer und Aasfresser; [Austroraptor](../kreaturen/austroraptor.md), Fischer im Watt der Mudflats und im Coastland Swamp | |
 | Weitere Pflanzenfresser | [Lambeosaurus](../kreaturen/lambeosaurus.md) | |
 | Kleintiere & Aasfresser | offen | |
-| Flieger | [Thalassodromeus](../kreaturen/thalassodromeus.md) im Schwarm, der Rabe der Werwölfe (Vorschlag); [Rhamphorhynchus](../kreaturen/rhamphorhynchus.md), der Madenhacker der Herde (Vorschlag) | |
+| Flieger | [Thalassodromeus](../kreaturen/thalassodromeus.md) im Schwarm, der Rabe der Werwölfe; [Rhamphorhynchus](../kreaturen/rhamphorhynchus.md), der Madenhacker der Herde | |
 | Zu Hause in der Regenzeit | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md) | Savanne (Para), Tropisch (Barsboldia) |
 | Durchzug | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Iguanodon](../kreaturen/iguanodon.md), [Camptosaurus](../kreaturen/camptosaurus.md), [Struthiomimus](../kreaturen/struthiomimus.md) | alle außer Wüste |
 
@@ -37,6 +37,6 @@ Ein Flusslauf von der Quelle bis zur Mündung: oben bewaldet, in der Mitte ein S
 - **Die meiste Beute der Karte.** In der Regenzeit brüten Parasaurolophus und Barsboldia im Delta, dazu leben hier Amargasaurus und Lambeosaurus. Darum teilen sich zwei Jäger das Delta, die sich nicht ausstehen können.
 - **Bei Tag die Werwölfe.** Die Rudel des Torvosaurus jagen am Tag und in der Dämmerung.
 - **Bei Nacht die Vampire.** Der Maip ruht tagsüber im Schatten der großen Bäume am Oberlauf und jagt nachts.
-- **Der Rabe der Werwölfe (Vorschlag).** Ein Schwarm Thalassodromeus zieht mit den Rudeln, warnt sie vor fremden Rudeln und frisst dafür an ihren Rissen.
+- **Der Rabe der Werwölfe.** Ein Schwarm Thalassodromeus zieht mit den Rudeln, warnt sie vor fremden Rudeln und frisst dafür an ihren Rissen.
 - **Die Dämmerung ist Kampfzeit.** Dann überschneiden sich beide. Sie streiten um Beute und töten die Jungen der anderen, so wie Löwen die Jungen von Geparden und Hyänen töten.
-- **Die Reste bekommt der Metriacanthosaurus.** Er riecht Aas von weit her und frisst die Pilze des Deltas, beides macht seinen Biss giftig. Wie ein Komodowaran beißt er zu und wartet, bis das Gift wirkt (Vorschlag).
+- **Die Reste bekommt der Metriacanthosaurus.** Er riecht Aas von weit her und frisst die Pilze des Deltas, beides macht seinen Biss giftig. Wie ein Komodowaran beißt er zu und wartet, bis das Gift wirkt.

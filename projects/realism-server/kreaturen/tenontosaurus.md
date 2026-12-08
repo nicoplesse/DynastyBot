@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Wald](../oekosysteme/wald.md) und [Berge](../oekosysteme/berge.md)
 **Rolle:** Pflanzenfresser in Herden, die Alltagsbeute des Waldes
-**Gefahr:** [Achillobator](achillobator.md), das Rudel des [Yutyrannus](yutyrannus.md), in den Bergen der [Utahraptor](utahraptor.md), für Kälber auch [Tyrannosaurus](tyrannosaurus.md), [Latenivenatrix](latenivenatrix.md) und [Hatzegopteryx](hatzegopteryx.md)
+**Gefahr:** [Achillobator](achillobator.md), das Rudel des [Yutyrannus](yutyrannus.md), die Rudel der [Alioramus](alioramus.md), in den Bergen der [Utahraptor](utahraptor.md), für Kälber auch [Tyrannosaurus](tyrannosaurus.md) und [Hatzegopteryx](hatzegopteryx.md)
 **Lebt wie:** ein Hirsch, genauer der Wapiti
 
 ## Werte: so soll er sich anfühlen

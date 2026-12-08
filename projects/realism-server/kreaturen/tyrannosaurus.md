@@ -18,7 +18,7 @@
 - **Einzelgänger mit großem Streifgebiet.** Du ziehst durch Wald und Berge. Ihr trefft euch nur zur Paarung, das Weibchen zieht die Jungen allein groß.
 - **Du nimmst dir, was du willst.** Wie ein Grizzly vertreibst du kleinere Jäger von ihrer Beute und frisst auch Aas.
 - **Pack das Eo und den Theri von hinten.** Frontal läufst du in Hörner oder Klauen.
-- **Dein Späher (Vorschlag).** Ein Microraptor kann sich dir anschließen. Rastest du, wacht er über dir im Baum, warnt dich vor fremden Rex und Rudeln und frisst dafür an deinem Riss mit.
+- **Dein Späher.** Ein Microraptor kann sich dir anschließen. Rastest du, wacht er über dir im Baum, warnt dich vor fremden Rex und Rudeln und frisst dafür an deinem Riss mit.
 
 ## Deine Rivalen: Eotriceratops und Therizinosaurus
 

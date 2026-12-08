@@ -4,7 +4,7 @@
 **Rolle:** Jäger am Wasser, Fischer im Watt
 **Beute:** am liebsten Fisch, dazu Kleintiere am Ufer und Aas
 **Gefahr:** im Wasser der [Spinosaurus](spinosaurus.md) und der Deinosuchus, an Land die Rudel des [Torvosaurus](torvosaurus.md)
-**Lebt wie:** eine Fischkatze (Vorschlag)
+**Lebt wie:** eine Fischkatze
 
 ## Werte: so soll er sich anfühlen
 
