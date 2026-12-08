@@ -4,7 +4,7 @@ Für jeden eingeordneten Fleischfresser die bevorzugte Beute, abgeleitet aus sei
 
 ## So ist sie geschätzt
 
-- **Größe:** CW (Combat Weight) aus den Dynasty-Profilen (`data/processed/index.json`). In Klammern steht, wie groß die Beute im Verhältnis zum Jäger ist. Ausnahme: der Alioramus mit 1800 statt 2400 (Vorschlag), damit er schwächer bleibt als Achillobator und Utahraptor, siehe [seine Seite](kreaturen/alioramus.md).
+- **Größe:** CW (Combat Weight) aus den Dynasty-Profilen (`data/processed/index.json`). In Klammern steht, wie groß die Beute im Verhältnis zum Jäger ist. Ausnahme: der Alioramus mit 1800 statt 2400, damit er schwächer bleibt als Achillobator und Utahraptor, siehe [seine Seite](kreaturen/alioramus.md).
 - **Jagdweise:** nach dem realen Vorbild. Einzeljäger wie Katzen und Bären nehmen Beute bis etwa zur eigenen Größe (0,5–1×), Rudel und Clans wie Wolf, Hyäne und Löwe bis zur doppelten (1–2×), Flieger und kleine Jäger deutlich kleinere Tiere und Jungtiere.
 - **Angebot:** nur, was im Ökosystem lebt, in der Regenzeit brütet oder durchzieht.
 

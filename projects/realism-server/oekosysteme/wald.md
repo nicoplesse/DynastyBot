@@ -37,4 +37,4 @@ Zwei große Wälder im Westen und Osten, verbunden durch die bewaldeten Hollow H
 
 **Kältezeit:** die Zeit des Yutyrannus. Die Beute ist geschwächt, die Wanderer ziehen auf dem Heimweg durch, die Tenontosaurus-Herden stehen unten im Wald, nur die kältefesten Pachyrhinosaurus bleiben bei Kräften, und das Rudel jagt jetzt am erfolgreichsten.
 
-**Wie im Yellowstone:** Der Rex ist der Grizzly, der Yutyrannus der Wolf, der Achillobator der Puma und der Alioramus der Kojote (Vorschlag). Alle jagen den Tenontosaurus, den Hirsch des Waldes. Der Alioramus braucht dafür das Rudel, frisst die Reste der anderen und muss sich vor ihnen allen in Acht nehmen.
+**Wie im Yellowstone:** Der Rex ist der Grizzly, der Yutyrannus der Wolf, der Achillobator der Puma und der Alioramus der Kojote. Alle jagen den Tenontosaurus, den Hirsch des Waldes. Der Alioramus braucht dafür das Rudel, frisst die Reste der anderen und muss sich vor ihnen allen in Acht nehmen.

@@ -64,7 +64,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Yunnanosaurus](kreaturen/yunnanosaurus.md) | Berge | Pflanzenfresser in Herden | Takin |
 | [Utahraptor](kreaturen/utahraptor.md) | Berge | Jäger | Schneeleopard |
 | [Achillobator](kreaturen/achillobator.md) | Wald | Jäger | Puma |
-| [Alioramus](kreaturen/alioramus.md) | Wald | kleiner Jäger, allein, als Paar oder im Rudel | Kojote (Vorschlag) |
+| [Alioramus](kreaturen/alioramus.md) | Wald | kleiner Jäger, allein, als Paar oder im Rudel | Kojote |
 | [Yutyrannus](kreaturen/yutyrannus.md) | Wald | Jäger im Rudel | Wolf, Jäger der Kältezeit |
 | [Tenontosaurus](kreaturen/tenontosaurus.md) | Wald, Berge | Pflanzenfresser in Herden | Hirsch (Wapiti) |
 | [Pachyrhinosaurus](kreaturen/pachyrhinosaurus.md) | Wald | Pflanzenfresser in Herden | Moschusochse |

@@ -300,7 +300,7 @@ So werden die Eigenschaften aus den Kreaturen-Seiten zu Werten.
 | Eigenschaft auf der Seite | Stellschrauben |
 |---|---|
 | **Robust / nicht robust** | `MaxHealth`, `Armor`, `Multiplier.IncomingDamage`. Vorsicht mit `CombatWeight`: Es verschiebt jedes Duell |
-| **Klein / kein Riese** | `CombatWeight`, `MaxHealth`, `BodyFoodAmount`. Beispiel Alioramus: `CombatWeight` 300, 750, 1200, 1500, 1800 statt bis 2400 (Vorschlag), damit er schwächer bleibt als Achillobator (2800) und Utahraptor (2100) |
+| **Klein / kein Riese** | `CombatWeight`, `MaxHealth`, `BodyFoodAmount`. Beispiel Alioramus: `CombatWeight` 300, 750, 1200, 1500, 1800 statt bis 2400, damit er schwächer bleibt als Achillobator (2800) und Utahraptor (2100) |
 | **Kurze, blutige Kämpfe** | Schaden aller Angriffe hoch oder `MaxHealth` runter, `BleedingHealRate` runter, `Generic.InCombat.HealthRecovery.Multiplier` runter |
 | **Läufer, Ausdauer, weite Wege** | `MaxStamina`, `StaminaRecoveryRate`, `StaminaTrotCostPerSecond`, `StaminaSprintCostMultiplier`, `TrottingSpeedMultiplier` |
 | **Schneller Antritt, keine Ausdauer (Grizzly, Lauerer)** | `SprintingSpeedMultiplier` und `GroundAccelerationMultiplier` hoch, `MaxStamina` runter, `StaminaSprintCostPerSecond` hoch |
