@@ -53,6 +53,7 @@ Welche Unterart zu welcher Variante passt, ist ebenfalls ein Vorschlag.
 - **Du jagst am Tag.** Nachts ruhst du in einer Mulde oder einem selbst gegrabenen Bau. Die Nacht gehört im Delta den Vampiren und den Teufeln.
 - **Der Wasserbüffel des Deltas.** Deine liebste Beute im Delta ist der Amargasaurus. Er muss oft trinken, darum lauerst du an der Tränke. Alte Bullen, die allein ziehen, sind deine beste Chance. Du beißt zu, lässt los und folgst ihm, bis das Gift wirkt. Dazu Lambeosaurus und in der Regenzeit Kälber und Eier von Parasaurolophus und Barsboldia.
 - **In der Savanne lebst du vom Aas.** Du riechst jeden Kadaver von weit her: die Risse der Gigas und die Riesen, die geschwächt aus der Wüste kommen und liegen bleiben. An den Wasserstellen lauerst du auf Styracosaurus, in der Regenzeit auf die Kälber des Parasaurolophus.
+- **Du darfst Teufel fressen.** Den Metriacanthosaurus fressen sonst nur die Vampire und der Deinosuchus. Einen geschwächten Teufel, der dir am Kadaver zu nahe kommt, nimmst du, so wie Komodowarane auch andere Warane fressen.
 - **Am Kadaver die Größten zuerst.** Hat einer von euch große Beute gemacht, kommen bald andere dazu. Die Größten fressen zuerst. Die Kleinen warten oder holen sich Stücke vom Rand.
 
 ## Baumdrache: die Tropen

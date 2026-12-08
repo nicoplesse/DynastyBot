@@ -4,7 +4,7 @@
 **Rolle:** Apex-Jäger im Rudel
 **Rivale:** [Amargasaurus](amargasaurus.md), als Rudel
 **Erzfeind:** [Maip](maip.md)
-**Beute:** am liebsten [Barsboldia](barsboldia.md), dazu Kälber von [Parasaurolophus](parasaurolophus.md), [Lambeosaurus](lambeosaurus.md) und [Metriacanthosaurus](metriacanthosaurus.md). Als Rudel auch [Amargasaurus](amargasaurus.md)
+**Beute:** am liebsten [Barsboldia](barsboldia.md), dazu Kälber von [Parasaurolophus](parasaurolophus.md) und [Lambeosaurus](lambeosaurus.md). Als Rudel auch [Amargasaurus](amargasaurus.md)
 **Lebt wie:** ein Wolf, unter Spielern „die Werwölfe“
 
 ## Werte: so soll er sich anfühlen

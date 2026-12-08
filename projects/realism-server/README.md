@@ -6,6 +6,7 @@ Ideen und Vorlagen für einen eigenen Path-of-Titans-Realism-Server.
 
 - **Werte statt Text.** Die Werte jeder Kreatur (Schaden, Tempo, Schwimmen …) werden so angepasst, dass sie sich von selbst richtig anfühlt. Das Profil muss dann wenig erklären.
 - **Kurze Profile als Leitfaden.** Die richtige Lebensweise erkennst du daran, dass sie so am besten funktioniert.
+- **Feste Begriffe.** Größenklassen, Wachstum, Ernährung, Rollen im Ökosystem sowie Primary und Secondary stehen in den [Profil-Richtlinien](profil-richtlinien.md).
 - **Ökosysteme statt POI-Listen.** Die Karte (Riparia) ist in Ökosysteme aufgeteilt. Jede Kreatur bekommt ihre Ökosysteme und weiß damit sofort: Dort gehöre ich hin, dort bleibe ich.
 - **Jedes Ökosystem hat seine Apex-Jäger und Apex-Pflanzenfresser.**
 - **Jedes Ökosystem hat seinen Flieger, und jeder Flieger hat eine Nische, die zu seinen Fähigkeiten passt.** Der Hatzegopteryx beherrscht den Himmel über Wald, Bergen, Savanne und Wüste und duldet dort keinen anderen Flieger. Die anderen leben, wo er nicht ist: der Quetzalcoatlus in den Tropen, Thalassodromeus und Rhamphorhynchus im Delta, der Tropeognathus über dem Ozean. Siehe [Flieger](#flieger).
