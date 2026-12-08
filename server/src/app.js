@@ -12,6 +12,7 @@ import { createGalleryStore } from './gallery.js';
 import { defaultIsleDir, isleSummary, loadIsle } from './isle.js';
 import { aquaticSummary, defaultAquaticDir, loadAquatic } from './aquatic.js';
 import { DISCORD_LIMIT, RASTER, defaultStagingDir, loadStaging, stagingSummary } from './staging.js';
+import { defaultRealismDir, loadRealism, loadRealismBaseImage, loadRealismMap } from './realism.js';
 
 const extensions = new Set(['png', 'jpg', 'jpeg', 'webp']);
 const upload = multer({
@@ -72,6 +73,7 @@ export function createApp({
   isleDir = defaultIsleDir,
   aquaticDir = defaultAquaticDir,
   stagingDir = defaultStagingDir,
+  realismDir = defaultRealismDir,
   galleryDir = join(dirname(resolve(herdDir)), 'gallery'),
 } = {}) {
   const app = express();
@@ -340,6 +342,25 @@ export function createApp({
       if (index < 0) throw httpError(404, 'Aquatic profile not found.');
       const neighbour = offset => aquaticSummary(profiles[(index + offset + profiles.length) % profiles.length]);
       res.json({ ...profiles[index], position: index + 1, count: profiles.length, previous: neighbour(-1), next: neighbour(1) });
+    } catch (error) { next(error); }
+  });
+
+  // Eigener Realism-Server: the user's own server concept, read live from projects/realism-server/.
+  app.get('/api/realism', async (_req, res, next) => {
+    try { res.json(await loadRealism(realismDir)); }
+    catch (error) { next(error); }
+  });
+
+  app.get('/api/realism/map', async (_req, res, next) => {
+    try { res.json(await loadRealismMap(realismDir)); }
+    catch (error) { next(error); }
+  });
+
+  app.get('/api/realism/map/base', async (_req, res, next) => {
+    try {
+      const image = await loadRealismBaseImage(realismDir);
+      if (!image) throw httpError(404, 'Map image not found.');
+      res.type(image.type).send(image.data);
     } catch (error) { next(error); }
   });
 

@@ -21,14 +21,15 @@ import { ModeFlag, PlayModeSwitch, catalogAnalog, modeLabels, profileAnalog, use
 import { IslePage } from './IsleView';
 import { AquaticPage } from './AquaticView';
 import { StagingPage } from './StagingView';
+import { RealismPage } from './RealismView';
 import { ExplorerTopline, PageError, PageLoading, go } from './ui';
 import './explorer.css';
 
 export function Explorer({ route }: { route: string }) {
-  const active = route.startsWith('/rules') ? 'rules' : route.startsWith('/animals') ? 'animals' : route.startsWith('/ecosystems') ? 'ecosystems' : route.startsWith('/clamps') ? 'clamps' : route.startsWith('/routes') ? 'routes' : route.startsWith('/foodweb') ? 'foodweb' : route.startsWith('/radar') ? 'radar' : route.startsWith('/restnests') ? 'restnests' : route.startsWith('/temperature') ? 'temperature' : route.startsWith('/herd') ? 'herd' : route.startsWith('/friedhof') ? 'friedhof' : route.startsWith('/gallery') ? 'gallery' : route.startsWith('/isle') ? 'isle' : route.startsWith('/aquatic') ? 'aquatic' : route.startsWith('/staging') ? 'staging' : 'profiles';
+  const active = route.startsWith('/rules') ? 'rules' : route.startsWith('/animals') ? 'animals' : route.startsWith('/ecosystems') ? 'ecosystems' : route.startsWith('/clamps') ? 'clamps' : route.startsWith('/routes') ? 'routes' : route.startsWith('/foodweb') ? 'foodweb' : route.startsWith('/radar') ? 'radar' : route.startsWith('/restnests') ? 'restnests' : route.startsWith('/temperature') ? 'temperature' : route.startsWith('/herd') ? 'herd' : route.startsWith('/friedhof') ? 'friedhof' : route.startsWith('/gallery') ? 'gallery' : route.startsWith('/isle') ? 'isle' : route.startsWith('/aquatic') ? 'aquatic' : route.startsWith('/staging') ? 'staging' : route.startsWith('/realism') ? 'realism' : 'profiles';
   return <div className="app-shell explorer-shell">
     <ExplorerNav active={active} route={route} />
-    <main className="explorer-main">{active === 'staging' ? <StagingPage route={route} /> : active === 'aquatic' ? <AquaticPage route={route} /> : active === 'isle' ? <IslePage route={route} /> :active === 'herd' ? <HerdPage route={route} /> : active === 'friedhof' ? <CemeteryPage /> : active === 'gallery' ? <GalleryPage route={route} /> : active === 'rules' ? <RulesPage /> : active === 'animals' ? <AnimalFinder route={route} /> : active === 'ecosystems' ? <EcosystemsPage route={route} /> : active === 'clamps' ? <ClampsPage route={route} /> : active === 'routes' ? <RoutesPage route={route} /> : active === 'foodweb' ? <FoodWebPage route={route} /> : active === 'radar' ? <PoiRadarPage route={route} /> : active === 'restnests' ? <RestNestsPage route={route} /> : active === 'temperature' ? <TemperaturePage route={route} /> : <ProfilesPage profileId={route.split('/')[2] || null} />}</main>
+    <main className="explorer-main">{active === 'realism' ? <RealismPage route={route} /> : active === 'staging' ? <StagingPage route={route} /> : active === 'aquatic' ? <AquaticPage route={route} /> : active === 'isle' ? <IslePage route={route} /> :active === 'herd' ? <HerdPage route={route} /> : active === 'friedhof' ? <CemeteryPage /> : active === 'gallery' ? <GalleryPage route={route} /> : active === 'rules' ? <RulesPage /> : active === 'animals' ? <AnimalFinder route={route} /> : active === 'ecosystems' ? <EcosystemsPage route={route} /> : active === 'clamps' ? <ClampsPage route={route} /> : active === 'routes' ? <RoutesPage route={route} /> : active === 'foodweb' ? <FoodWebPage route={route} /> : active === 'radar' ? <PoiRadarPage route={route} /> : active === 'restnests' ? <RestNestsPage route={route} /> : active === 'temperature' ? <TemperaturePage route={route} /> : <ProfilesPage profileId={route.split('/')[2] || null} />}</main>
   </div>;
 }
 
@@ -41,7 +42,7 @@ function JumpLink({ id, children }: { id: string; children: ReactNode }) {
 }
 
 // Profiles opens a sub-menu: the full directory, the ecosystem overview and one entry per ecosystem.
-function ExplorerNav({ active, route }: { active: 'profiles' | 'rules' | 'animals' | 'ecosystems' | 'clamps' | 'routes' | 'foodweb' | 'radar' | 'restnests' | 'temperature' | 'herd' | 'friedhof' | 'gallery' | 'isle' | 'aquatic' | 'staging'; route: string }) {
+function ExplorerNav({ active, route }: { active: 'profiles' | 'rules' | 'animals' | 'ecosystems' | 'clamps' | 'routes' | 'foodweb' | 'radar' | 'restnests' | 'temperature' | 'herd' | 'friedhof' | 'gallery' | 'isle' | 'aquatic' | 'staging' | 'realism'; route: string }) {
   const [open, setOpen] = useState(true);
   const [ecosystems, setEcosystems] = useState<Ecosystem[]>([]);
   useEffect(() => { api.ecosystems().then(index => setEcosystems(index.ecosystems)).catch(() => setEcosystems([])); }, []);
@@ -81,6 +82,7 @@ function ExplorerNav({ active, route }: { active: 'profiles' | 'rules' | 'animal
       <div className="nav-caption nav-caption-inline">PROJEKT</div>
       <button className={`nav-item nav-aquatic ${active === 'aquatic' ? 'active' : ''}`} aria-current={active === 'aquatic' ? 'page' : undefined} onClick={() => go('/aquatic')} title="Eigene Suggestion an Dynasty Realism"><span className="nav-symbol">≋</span> <span className="nav-label" data-short="Aquatic">Aquatic Update</span></button>
       <button className={`nav-item nav-aquatic ${active === 'staging' ? 'active' : ''}`} aria-current={active === 'staging' ? 'page' : undefined} onClick={() => go('/staging')} title="Alle Aquatic-Profile im Discord-Format, nur Englisch"><span className="nav-symbol">▤</span> <span className="nav-label" data-short="Staging">Aquatic Staging</span></button>
+      <button className={`nav-item nav-realism ${active === 'realism' ? 'active' : ''}`} aria-current={active === 'realism' ? 'page' : undefined} onClick={() => go('/realism')} title="Planung des eigenen Realism-Servers"><span className="nav-symbol">✦</span> <span className="nav-label" data-short="Server">Eigener Server</span></button>
       <div className="nav-divider" />
       <div className="nav-caption nav-caption-inline">EXKURS</div>
       <button className={`nav-item nav-isle ${active === 'isle' ? 'active' : ''}`} aria-current={active === 'isle' ? 'page' : undefined} onClick={() => go('/isle')} title="The Isle (Evrima), ein anderes Spiel"><span className="nav-symbol">✶</span> <span className="nav-label">The Isle</span></button>
