@@ -22,7 +22,7 @@ Dschungel und Inseln im Nordosten: ein Vulkan-Archipel, Seeklippen, eine Inselke
 ## Kinderstube der Sauropoden
 
 - **Der Gipfel gehört den Sauropoden.** Nahe der Lava auf Volcano Islands wird genistet. Dorthin dürfen nur Apatosaurus und Argentinosaurus, ihre Babys sind dort sicher.
-- **Ab Juvenile müssen die Jungen hinunter.** Sie bleiben in den Tropen, bis sie Subadult sind. Hier jagen sie Tyrannotitan und Quetzalcoatlus.
+- **Ab Juvenile müssen die Jungen hinunter.** Sie bleiben in den Tropen, bis sie Subadult sind. Hier jagen sie Tyrannotitan, Quetzalcoatlus und im Twisted Forest der Megalania.
 - **Die Eltern ziehen weiter.** Sie legen die Eier und gehen. Die Jungen wachsen allein auf.
 
 ## Nahrungskette
@@ -31,7 +31,7 @@ Dschungel und Inseln im Nordosten: ein Vulkan-Archipel, Seeklippen, eine Inselke
 |---|---|---|
 | Apex-Jäger | [Tyrannotitan](../kreaturen/tyrannotitan.md) | |
 | Apex-Pflanzenfresser | [Stegosaurus](../kreaturen/stegosaurus.md) | |
-| Weitere Jäger | [Suchomimus](../kreaturen/suchomimus.md); [Concavenator](../kreaturen/concavenator.md), Riesenotter in Familien | |
+| Weitere Jäger | [Suchomimus](../kreaturen/suchomimus.md); [Concavenator](../kreaturen/concavenator.md), Riesenotter in Familien; [Megalania](../kreaturen/megalania.md), der Baumdrache, lauert im Twisted Forest auf den Stämmen über dem Wasser | |
 | Weitere Pflanzenfresser | [Lurdusaurus](../kreaturen/lurdusaurus.md); [Kentrosaurus](../kreaturen/kentrosaurus.md) in großen Herden; [Nasutoceratops](../kreaturen/nasutoceratops.md) in kleinen Gruppen an den Sumpfrändern des Twisted Forest | |
 | Kleintiere & Aasfresser | offen | |
 | Flieger | [Quetzalcoatlus](../kreaturen/quetzalcoatlus.md), lebt am Boden; [Tropeognathus](../kreaturen/tropeognathus.md), lebt über dem Ozean und landet nur in Coastal Bluffs: Balz auf dem nördlichen, Nest auf dem östlichen Felsturm | Ozean (Tropeognathus) |
@@ -41,5 +41,7 @@ Dschungel und Inseln im Nordosten: ein Vulkan-Archipel, Seeklippen, eine Inselke
 | Jungtiere | junge [Argentinosaurus](../kreaturen/argentinosaurus.md) und [Apatosaurus](../kreaturen/apatosaurus.md), bis Subadult | |
 
 **Rivalität:** Tyrannotitan und Stegosaurus. Der Tyrannotitan muss von vorne oder von der Seite packen. Kommt er von hinten, bekommt er die Stacheln.
+
+**Der Baumdrache:** Der Megalania hängt im Twisted Forest reglos an den Stämmen über den Wasserarmen und ist schnell unten, wenn etwas vorbeikommt. In der Regenzeit plündert er die Nester der Barsboldia.
 
 **Durchzug:** Die Wanderer ziehen nur durch Twisted Forest, nicht auf die Inseln.

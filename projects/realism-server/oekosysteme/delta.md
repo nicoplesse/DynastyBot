@@ -25,7 +25,7 @@ Ein Flusslauf von der Quelle bis zur Mündung: oben bewaldet, in der Mitte ein S
 |---|---|---|
 | Apex-Jäger | [Torvosaurus](../kreaturen/torvosaurus.md) im Rudel, „die Werwölfe“ | |
 | Apex-Pflanzenfresser | [Amargasaurus](../kreaturen/amargasaurus.md) | |
-| Weitere Jäger | [Maip](../kreaturen/maip.md), „die Vampire“; [Metriacanthosaurus](../kreaturen/metriacanthosaurus.md), „die Teufel“, Aasfresser mit Giftbiss; [Austroraptor](../kreaturen/austroraptor.md), Fischer im Watt der Mudflats und im Coastland Swamp | |
+| Weitere Jäger | [Maip](../kreaturen/maip.md), „die Vampire“; [Metriacanthosaurus](../kreaturen/metriacanthosaurus.md), „die Teufel“, Aasfresser mit Giftbiss; [Austroraptor](../kreaturen/austroraptor.md), Fischer im Watt der Mudflats und im Coastland Swamp; [Megalania](../kreaturen/megalania.md), der Komodo-Drache, lauert am Tag an der Tränke | |
 | Weitere Pflanzenfresser | [Lambeosaurus](../kreaturen/lambeosaurus.md) | |
 | Kleintiere & Aasfresser | offen | |
 | Flieger | [Thalassodromeus](../kreaturen/thalassodromeus.md) im Schwarm, der Rabe der Werwölfe; [Rhamphorhynchus](../kreaturen/rhamphorhynchus.md), der Madenhacker der Herde | |
@@ -39,4 +39,5 @@ Ein Flusslauf von der Quelle bis zur Mündung: oben bewaldet, in der Mitte ein S
 - **Bei Nacht die Vampire.** Der Maip ruht tagsüber im Schatten der großen Bäume am Oberlauf und jagt nachts.
 - **Der Rabe der Werwölfe.** Ein Schwarm Thalassodromeus zieht mit den Rudeln, warnt sie vor fremden Rudeln und frisst dafür an ihren Rissen.
 - **Die Dämmerung ist Kampfzeit.** Dann überschneiden sich beide. Sie streiten um Beute und töten die Jungen der anderen, so wie Löwen die Jungen von Geparden und Hyänen töten.
-- **Die Reste bekommen die Teufel.** Der Metriacanthosaurus lebt wie ein Beutelteufel. Nachts frisst er, was Werwölfe und Vampire übrig lassen, und am Kadaver hört man die Teufel kreischen. Aas und die Pilze des Deltas machen seinen Biss giftig. Er beißt zu und wartet, bis das Gift wirkt.
+- **Am Tag an der Tränke der Komodo-Drache.** Der Megalania lauert an Ufer und Tränke auf den Amargasaurus. Er beißt zu, lässt los und folgt ihm, bis das Gift wirkt.
+- **Die Reste bekommen die Teufel.** Der Metriacanthosaurus lebt wie ein Beutelteufel. Nachts frisst er, was Werwölfe, Vampire und Komodo-Drachen übrig lassen, und am Kadaver hört man die Teufel kreischen. Aas und die Pilze des Deltas machen seinen Biss giftig. Er beißt zu und wartet, bis das Gift wirkt.

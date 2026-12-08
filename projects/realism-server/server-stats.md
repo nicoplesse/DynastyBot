@@ -244,7 +244,7 @@ Beim Rex sind es über 100 Werte: Biss, Knochenbrecher-Biss, Schwanz, Bone Snap,
 
 ### Unterarten: `<Art>.Multiplier.<Unterart>.<Wert>`
 
-Auch die Boni der Unterarten sind einstellbar, etwa `Tylosaurus.Multiplier.Nepaeolicus.SwimStaminaCostMultiplier` (0.9) oder `Tylosaurus.Multiplier.Proriger.HealthRecoveryBuff` (0.15). Damit lassen sich Unterarten als Ökotypen nutzen, zum Beispiel Barsboldia aus dem Delta gegen die kleinere Waldform aus dem Twisted Forest.
+Auch die Boni der Unterarten sind einstellbar, etwa `Tylosaurus.Multiplier.Nepaeolicus.SwimStaminaCostMultiplier` (0.9) oder `Tylosaurus.Multiplier.Proriger.HealthRecoveryBuff` (0.15). Damit lassen sich Unterarten als Ökotypen nutzen, zum Beispiel Barsboldia aus dem Delta gegen die kleinere Waldform aus dem Twisted Forest. Beim [Megalania](kreaturen/megalania.md) sind die drei Unterarten seine drei Varianten (Vorschlag): `Megalania.Multiplier.StandardSubSpecies.*` für den Wüstendrachen, `BulkySubSpecies` für den Komodo-Drachen, `SpeedySubSpecies` für den Baumdrachen.
 
 ### Für den ganzen Server: `Global.*` und `Generic.*`
 

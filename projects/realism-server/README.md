@@ -11,6 +11,7 @@ Ideen und Vorlagen für einen eigenen Path-of-Titans-Realism-Server.
 - **Jedes Ökosystem hat seinen Flieger, und jeder Flieger hat eine Nische, die zu seinen Fähigkeiten passt.** Der Hatzegopteryx beherrscht den Himmel über Wald, Bergen, Savanne und Wüste und duldet dort keinen anderen Flieger. Die anderen leben, wo er nicht ist: der Quetzalcoatlus in den Tropen, Thalassodromeus und Rhamphorhynchus im Delta, der Tropeognathus über dem Ozean. Siehe [Flieger](#flieger).
 - **Die Ausnahme sind die Wanderer.** Fünf Arten ziehen durch alle Ökosysteme außer der Wüste: Parasaurolophus (wie das Gnu, ein Läufer), Barsboldia (wie der Kaffernbüffel, ein Kämpfer), Iguanodon, Camptosaurus und Struthiomimus. In der Regenzeit brüten Parasaurolophus in Delta und Savanne, Barsboldia in den Tropen und im Delta, Iguanodon in Wald und Bergen. Die Sauropoden (Apatosaurus, Argentinosaurus) leben in der Savanne, ziehen durch die Wüste und nisten am Vulkan der Tropen. Ihre Jungen bleiben dort, bis sie Subadult sind.
 - **Die Wüste ist anders.** Brutal heiß: Nur angepasste, eher kleinere Tiere leben dort, alle anderen können sie nicht betreten, und die Wüstenbewohner bleiben drin. Nur Apatosaurus und Argentinosaurus ziehen ab Subadult durch, bleiben dürfen sie nicht. Am Himmel ist der Hatzegopteryx die Ausnahme: Er jagt auch über der Wüste.
+- **Eine Art, mehrere Varianten.** Lebt eine Art in mehreren Ökosystemen ganz verschieden, bekommt sie dort eigene Varianten mit eigenem Vorbild und eigenem Revier. Werte pro Gebiet gibt es nicht, darum unterscheiden sich die Varianten über die Unterarten. Erstes Beispiel ist der [Megalania](kreaturen/megalania.md): Wüstendrache in der Wüste, Komodo-Drache in Delta und Savanne, Baumdrache in den Tropen.
 - **Drei Jahreszeiten.** Regenzeit, Trockenzeit und Kältezeit, jede mit eigenen Effekten. In der Regenzeit ist jeder Wanderer in seinem eigenen Ökosystem zu Hause und brütet dort. In der Trockenzeit wird das Futter knapp, und die Wanderer ziehen auf Futtersuche über die Karte, nur nicht in die Wüste. In der Kältezeit ziehen sie zurück nach Hause und suchen unterwegs Schutz vor der Kälte.
 - **Kurze, blutige Kämpfe.** Vor allem Apex gegen Apex ist schnell entschieden, und es zählt, wo man trifft: Packt der Rex das Eo von hinten, hat das Eo ein Problem, bekommt er die Hörner, der Rex.
 
@@ -98,7 +99,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Citipati](kreaturen/citipati.md) | Wüste | Pflanzenfresser | Strauß |
 | [Psittacosaurus](kreaturen/psittacosaurus.md) | Wüste | Kleintier | Klippschliefer |
 | [Dryosaurus](kreaturen/dryosaurus.md) | Wüste | Kleintier | Erdmännchen |
-| [Megalania](kreaturen/megalania.md) | Wüste | Jäger | Perentie (Riesenwaran) |
+| [Megalania](kreaturen/megalania.md) | Wüste, Delta, Savanne, Tropen, je nach Variante | Lauerer und Aasfresser mit Giftbiss, in drei Varianten | Perentie (Wüste), Komodowaran (Delta, Savanne), Papuawaran (Tropen) |
 | [Deinonychus](kreaturen/deinonychus.md) | Wüste | kleiner Jäger, allein, zu zweit oder als Familie | Schabrackenschakal |
 | [Parasaurolophus](kreaturen/parasaurolophus.md) | alle außer Wüste | Wanderer | Gnu |
 | [Barsboldia](kreaturen/barsboldia.md) | alle außer Wüste | Wanderer, Kraftpaket | Kaffernbüffel |

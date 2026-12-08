@@ -30,7 +30,7 @@ Nur an wenigen Stellen, den Oasen der Wüste: Sharptooth Oasis, Helix Pond und T
 |---|---|---|
 | Apex-Jäger | [Daspletosaurus](../kreaturen/daspletosaurus.md) | |
 | Apex-Pflanzenfresser | [Albertaceratops](../kreaturen/albertaceratops.md) | |
-| Weitere Jäger | [Megalania](../kreaturen/megalania.md), [Deinonychus](../kreaturen/deinonychus.md) | |
+| Weitere Jäger | [Megalania](../kreaturen/megalania.md), der Wüstendrache; [Deinonychus](../kreaturen/deinonychus.md) | |
 | Weitere Pflanzenfresser | [Citipati](../kreaturen/citipati.md) | |
 | Kleintiere | [Psittacosaurus](../kreaturen/psittacosaurus.md), [Dryosaurus](../kreaturen/dryosaurus.md) | |
 | Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), stößt wie der Kaffernadler auf die Kleintiere an den Felsen herab | Wald, Berge, Savanne |

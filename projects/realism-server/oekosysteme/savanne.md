@@ -28,7 +28,7 @@ Das Land zwischen Nordküste und Kartenmitte: eine buschige Küste, ein steiler 
 |---|---|---|
 | Apex-Jäger | [Giganotosaurus](../kreaturen/giganotosaurus.md) | |
 | Apex-Pflanzenfresser | [Argentinosaurus](../kreaturen/argentinosaurus.md), ab Subadult | zieht durch die Wüste, Kinderstube in den Tropen |
-| Weitere Jäger | [Ceratosaurus](../kreaturen/ceratosaurus.md); [Pycnonemosaurus](../kreaturen/pycnonemosaurus.md), der Gepard, jagt am Tag; [Allosaurus](../kreaturen/allosaurus.md), der Leopard im Cedrus Forest | |
+| Weitere Jäger | [Ceratosaurus](../kreaturen/ceratosaurus.md); [Pycnonemosaurus](../kreaturen/pycnonemosaurus.md), der Gepard, jagt am Tag; [Allosaurus](../kreaturen/allosaurus.md), der Leopard im Cedrus Forest; [Megalania](../kreaturen/megalania.md), der Komodo-Drache an Küste und Sümpfen, lebt vor allem von Aas | |
 | Weitere Pflanzenfresser | [Apatosaurus](../kreaturen/apatosaurus.md), ab Subadult; [Styracosaurus](../kreaturen/styracosaurus.md) in Herden, Beute für das ganze Jahr; [Miragaia](../kreaturen/miragaia.md), das Stachelschwein | Apatosaurus zieht durch die Wüste, Kinderstube in den Tropen |
 | Kleintiere & Aasfresser | offen | |
 | Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, holt Kälber und kleine Wanderer aus dem Grasland | Wald, Berge, Wüste |
@@ -38,5 +38,7 @@ Das Land zwischen Nordküste und Kartenmitte: eine buschige Küste, ein steiler 
 **Löwe, Hyäne und Gepard:** Der Giga ist der Löwe der Savanne, der Ceratosaurus die Hyäne, der Pycnonemosaurus der Gepard. Löwe und Hyäne nehmen sich gegenseitig die Beute ab. Der Gepard ist schneller als alle, aber kein Kämpfer: Kommt ein Clan oder ein Giga an seinen Riss, gibt er ihn ab. Darum jagt er am Tag, wenn die Clans ruhen.
 
 **Der Leopard:** Der Allosaurus lauert im Cedrus Forest und zieht seine Beute in den Wald, bevor Giga oder Clan kommen. Er wagt sich an den Miragaia, den die anderen meiden, so wie Leoparden auch Stachelschweine jagen.
+
+**Der Komodo-Drache:** Der Megalania lebt an der Küste der Tallbrush Coasts und in den Sümpfen der Black Fern Hills. Er frisst vor allem Aas und riecht jeden Kadaver von weit her, auch die Riesen, die geschwächt aus der Wüste kommen. An den Wasserstellen lauert er auf Styracosaurus und auf die Kälber des Parasaurolophus.
 
 **Sauropodenjagd:** Gigas jagen allein, tun sich für Sauropoden aber zu zweit oder zu dritt zusammen. Hauptbeute sind Subadulte auf ihrer ersten Wanderung und Tiere, die geschwächt aus der Wüste kommen, so wie die Löwen von Savuti in Botswana in der Trockenzeit junge Elefanten jagen.

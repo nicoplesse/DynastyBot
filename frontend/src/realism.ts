@@ -24,7 +24,9 @@ export interface REcosystem {
   highlights: Array<{ title: string; text: string }>; extra: Array<{ title: string; blocks: RBlock[] }>;
 }
 export type RelationKind = 'jagt' | 'gefahr' | 'rivale' | 'konkurrent';
-export interface RRelation { from: string; to: string; kind: RelationKind; primary: boolean; proposed: boolean; stage: 'jung' | 'eier' | 'subadult' | 'geschwächt' | null; sources: string[] }
+// onlyIn / primaryIn: a species with variants (rows in several sections of nahrungskette.md) hunts,
+// or prefers its prey, only in these ecosystems. Without them a relation holds everywhere.
+export interface RRelation { from: string; to: string; kind: RelationKind; primary: boolean; proposed: boolean; stage: 'jung' | 'eier' | 'subadult' | 'geschwächt' | null; sources: string[]; onlyIn?: string[]; primaryIn?: string[] }
 export interface RCheck { id: string; label: string; state: 'ja' | 'teils' | 'nein' }
 export interface RCreature {
   id: string; name: string; status: Status; hasPage: boolean; water: boolean;
@@ -42,7 +44,7 @@ export interface RealismData {
   title: string; intro: string; principles: string[]; waterNote: string;
   migrants: string[]; ecosystems: REcosystem[]; creatures: RCreature[]; relations: RRelation[];
   foods: Record<string, string>;
-  foodChain: { intro: string; method: RBlock[]; gaps: Array<{ ecosystems: string[]; text: string }>; hunters: Array<{ id: string; section: string; cw: number | null; style: string; text: string }> };
+  foodChain: { intro: string; method: RBlock[]; gaps: Array<{ ecosystems: string[]; text: string }>; hunters: Array<{ id: string; section: string; ecosystems: string[]; variant: string | null; cw: number | null; style: string; text: string }> };
   unplaced: string[];
 }
 export interface RZonePath { id: string; color: string; d: string; label: { x: number; y: number } | null }
@@ -149,6 +151,23 @@ export interface EcoState {
   here: Map<string, How>;
   hunters: HunterCheck[];
   gaps: Gap[];
+  // The relations as they hold in this ecosystem: those of other variants left out, their favourites not starred.
+  relations: RRelation[];
+}
+
+// A species with variants lives differently in each ecosystem: there its food chain row names the
+// variant and how it hunts ("Komodo-Drache: Komodowaran, am Tag, beißt und folgt").
+export function variantIn(planner: Planner, id: string, ecoId: string): string | null {
+  const rows = planner.data.foodChain.hunters.filter(row => row.id === id);
+  if (rows.length < 2) return null;
+  const row = rows.find(entry => entry.ecosystems.includes(ecoId));
+  return row ? [row.variant, row.style].filter(Boolean).join(': ') : null;
+}
+
+export function relationsIn(planner: Planner, ecoId: string): RRelation[] {
+  return planner.data.relations
+    .filter(relation => !relation.onlyIn || relation.onlyIn.includes(ecoId))
+    .map(relation => relation.primary && relation.primaryIn && !relation.primaryIn.includes(ecoId) ? { ...relation, primary: false } : relation);
 }
 
 export function analyse(planner: Planner, eco: REcosystem, season: Season, withProposals: boolean): EcoState {
@@ -156,7 +175,7 @@ export function analyse(planner: Planner, eco: REcosystem, season: Season, withP
   const members = eco.members.map(member => ({ ...member, how: member.proposed && !withProposals ? null : presence(member, season, ctx) }));
   const here = new Map<string, How>();
   for (const member of members) if (member.how) here.set(member.id, member.how);
-  const relations = planner.data.relations;
+  const relations = relationsIn(planner, eco.id);
 
   // For "Ganzes Jahr" a prey counts as reliable if it is reliably here in at least one season.
   const howFor = (id: string): How | null => {
@@ -244,7 +263,7 @@ export function analyse(planner: Planner, eco: REcosystem, season: Season, withP
 
   const order = { rot: 0, gelb: 1, info: 2 };
   gaps.sort((a, b) => order[a.level] - order[b.level]);
-  return { members, here, hunters, gaps };
+  return { members, here, hunters, gaps, relations };
 }
 
 // Gap counts of an ecosystem over the whole year, for the overview chips.
