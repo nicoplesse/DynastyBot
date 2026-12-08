@@ -3,7 +3,7 @@
 **Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet), zieht durch die [Wüste](../oekosysteme/wueste.md), Kinderstube in den [Tropen](../oekosysteme/tropisch.md)
 **Rolle:** Apex-Pflanzenfresser und Wanderer
 **Rivale:** [Giganotosaurus](giganotosaurus.md)
-**Lebt wie:** ein Afrikanischer Elefant (Vorschlag)
+**Lebt wie:** ein Afrikanischer Elefant
 
 ## Werte: so soll er sich anfühlen
 

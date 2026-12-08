@@ -13,7 +13,7 @@
 ## So funktionierst du am besten
 
 - **Die Gruppe ist alles.** Du lebst in einer großen Gruppe. Wie groß sie sein darf, ist noch offen.
-- **Einer steht Wache.** Während die anderen fressen, schaut einer von erhöhter Stelle aus. Sieht er einen Jäger, ruft er, und alle rennen in Deckung.
+- **Einer steht Wache.** Während die anderen fressen, schaut einer von erhöhter Stelle aus. Sieht er einen Jäger, ruft er, und alle rennen in Deckung. Auch der Himmel gehört dazu, denn von oben stößt der Hatzegopteryx herab (Vorschlag).
 - **Im offenen Gelände, nie weit weg von Deckung.** Du lebst in den offenen Flächen der Wüste, nicht in den Felsen wie der Psittacosaurus. Entfern dich nie weiter von einem Versteck, als du rennen kannst.
 
 ## Hintergrund

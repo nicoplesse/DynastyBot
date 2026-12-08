@@ -21,6 +21,7 @@ Nur an wenigen Stellen, den Oasen der Wüste: Sharptooth Oasis, Helix Pond und T
 - **Zu heiß für alle anderen.** Wer nicht an die Wüste angepasst ist, kann sie nicht betreten.
 - **Wüstenbewohner bleiben drin.** In der Wüste schützt sie, dass sie Hitze und wenig Wasser aushalten. Draußen treffen sie auf größere Tiere und verlieren diesen Vorteil.
 - **Alles etwas kleiner.** Riesen gibt es hier nicht, die Wüste ernährt sie nicht.
+- **Ausnahme am Himmel: der Hatzegopteryx (Vorschlag).** Er segelt hoch über der Hitze, rastet auf den Klippen von Dry Fang Canyon und kommt nur zum Zustoßen herunter.
 - **Ausnahme: Apatosaurus und Argentinosaurus ab Subadult auf der Durchreise.** Sie halten die Hitze aus, aber nicht den Durst. Sie ziehen von Oase zu Oase und dann wieder hinaus. Bleiben dürfen sie nicht.
 
 ## Nahrungskette
@@ -32,4 +33,5 @@ Nur an wenigen Stellen, den Oasen der Wüste: Sharptooth Oasis, Helix Pond und T
 | Weitere Jäger | [Megalania](../kreaturen/megalania.md), [Deinonychus](../kreaturen/deinonychus.md) | |
 | Weitere Pflanzenfresser | [Citipati](../kreaturen/citipati.md) | |
 | Kleintiere | [Psittacosaurus](../kreaturen/psittacosaurus.md), [Dryosaurus](../kreaturen/dryosaurus.md) | |
+| Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md) (Vorschlag), stößt wie der Kaffernadler auf die Kleintiere an den Felsen herab | Wald, Berge, Savanne |
 | Durchzug | [Argentinosaurus](../kreaturen/argentinosaurus.md), [Apatosaurus](../kreaturen/apatosaurus.md), ab Subadult, nur auf der Durchreise | Savanne, Tropisch |

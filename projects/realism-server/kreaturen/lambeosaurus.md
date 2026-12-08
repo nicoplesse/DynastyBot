@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Kerngebiet)
 **Rolle:** Pflanzenfresser
-**Gefahr:** [Torvosaurus](torvosaurus.md) und [Maip](maip.md) (Vorschlag)
+**Gefahr:** [Torvosaurus](torvosaurus.md) und [Maip](maip.md)
 **Lebt wie:** offen
 
 ## Werte: so soll er sich anfühlen

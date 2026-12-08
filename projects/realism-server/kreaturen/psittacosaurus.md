@@ -3,7 +3,7 @@
 **Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
 **Rolle:** Kleintier (Pflanzenfresser)
 **Gefahr:** fast alle Jäger der Wüste
-**Lebt wie:** ein Klippschliefer (Vorschlag)
+**Lebt wie:** ein Klippschliefer
 
 ## Werte: so soll er sich anfühlen
 
@@ -14,4 +14,4 @@
 
 - **Felsen sind dein Zuhause.** Du lebst in kleinen Gruppen an den Felsen im Canyon und versteckst dich in Spalten und unter Überhängen.
 - **Morgens in die Sonne, mittags in den Schatten.** Du wärmst dich auf dem Fels auf und verschwindest, wenn es zu heiß wird.
-- **Einer hält Wache.** Während die anderen fressen, passt einer auf und warnt die Gruppe.
+- **Einer hält Wache.** Während die anderen fressen, passt einer auf und warnt die Gruppe. Er schaut auch nach oben: Über dem Canyon kreist der Hatzegopteryx (Vorschlag).

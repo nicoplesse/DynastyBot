@@ -1,6 +1,6 @@
 # Torvosaurus
 
-**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Vorschlag)
+**Ökosysteme:** [Delta](../oekosysteme/delta.md)
 **Rolle:** Apex-Jäger im Rudel
 **Rivale:** [Amargasaurus](amargasaurus.md), als Rudel
 **Erzfeind:** [Maip](maip.md)
@@ -18,6 +18,7 @@
 - **Das Rudel.** Ein Elternpaar mit seinen Jungen. Wie groß das Rudel sein darf, ist noch offen.
 - **Euer Revier.** Ihr verteidigt es gegen andere Rudel und gegen den Maip.
 - **Die Regenzeit ist eure Zeit.** Parasaurolophus und Barsboldia brüten im Delta, ihre Kälber sind eure Beute.
+- **Eure Raben (Vorschlag).** Ein Schwarm Thalassodromeus zieht mit euch. Er warnt euch vor fremden Rudeln und frisst dafür an euren Rissen mit.
 - **Erzfeind Maip.** Ihr jagt dieselbe Beute im selben Gebiet. Trefft ihr in der Dämmerung aufeinander, wird gekämpft, vor allem um die Jungen.
 
 ## Hintergrund

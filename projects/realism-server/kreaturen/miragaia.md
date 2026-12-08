@@ -2,6 +2,7 @@
 
 **Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet)
 **Rolle:** Pflanzenfresser, die Beute, die keiner will
+**Rivale:** [Allosaurus](allosaurus.md) (Vorschlag)
 **Gefahr:** die Clans des [Ceratosaurus](ceratosaurus.md) und hungrige [Giganotosaurus](giganotosaurus.md), aber nur, wenn sie an deinen Kopf kommen
 **Lebt wie:** ein Stachelschwein
 

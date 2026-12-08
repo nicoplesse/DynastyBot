@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Kerngebiet)
 **Rolle:** Apex-Pflanzenfresser
-**Rivale:** die Rudel des [Torvosaurus](torvosaurus.md) (Vorschlag)
+**Rivale:** die Rudel des [Torvosaurus](torvosaurus.md)
 **Lebt wie:** ein Wasserbüffel
 
 ## Werte: so soll er sich anfühlen
@@ -17,6 +17,7 @@
 - **Herde am und im Wasser.** Ihr zieht gemeinsam durch Moor und Ufer, schwimmt durch die Wasserarme und suhlt euch im Schlamm. Wie groß die Herde sein darf, ist noch offen.
 - **Die Herde wehrt sich.** Greift ein Jäger an, stellt ihr euch gemeinsam und jagt ihn davon.
 - **Alte Bullen gehen allein.** Ältere Männchen ziehen allein oder zu zweit umher.
+- **Deine Madenhacker (Vorschlag).** Auf deinem Rücken sitzen Rhamphorhynchus. Sie picken Parasiten und Schorf ab und zetern, wenn sich ein Jäger nähert. Ihre Küken reiten auf dir, bis sie fliegen können.
 - **Kein Wanderer.** Du bleibst im Delta: kein Vulkan, keine Wüste.
 
 ## Hintergrund

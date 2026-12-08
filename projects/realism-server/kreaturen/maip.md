@@ -1,6 +1,6 @@
 # Maip
 
-**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Vorschlag)
+**Ökosysteme:** [Delta](../oekosysteme/delta.md)
 **Rolle:** Jäger der Nacht
 **Erzfeind:** [Torvosaurus](torvosaurus.md)
 **Beute:** am liebsten große Herdentiere, die nachts ruhen: [Amargasaurus](amargasaurus.md) und [Barsboldia](barsboldia.md), die er ausbluten lässt. Dazu Kälber, [Lambeosaurus](lambeosaurus.md) und [Metriacanthosaurus](metriacanthosaurus.md)

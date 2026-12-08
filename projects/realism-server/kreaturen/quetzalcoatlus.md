@@ -3,7 +3,7 @@
 **Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet)
 **Rolle:** Flieger, der am Boden lebt
 **Beute:** am liebsten junge Sauropoden, die vom Vulkan herunterkommen, dazu Jungtiere und Aas
-**Lebt wie:** ein Marabu (Vorschlag)
+**Lebt wie:** ein Marabu
 
 ## Werte: so soll er sich anfühlen
 

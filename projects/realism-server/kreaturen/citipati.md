@@ -3,7 +3,7 @@
 **Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
 **Rolle:** Pflanzenfresser
 **Gefahr:** [Daspletosaurus](daspletosaurus.md)
-**Lebt wie:** ein Strauß (Vorschlag)
+**Lebt wie:** ein Strauß
 
 Ein echter Wüstendino: Citipati lebte zwischen den Sanddünen der Gobi.
 

@@ -28,8 +28,8 @@ Zwei große Wälder im Westen und Osten, verbunden durch die bewaldeten Hollow H
 | Apex-Pflanzenfresser | [Eotriceratops](../kreaturen/eotriceratops.md) | |
 | Weitere Jäger | [Achillobator](../kreaturen/achillobator.md), [Latenivenatrix](../kreaturen/latenivenatrix.md), [Yutyrannus](../kreaturen/yutyrannus.md) im Rudel | |
 | Weitere Pflanzenfresser | [Anodontosaurus](../kreaturen/anodontosaurus.md), hält in der Kältezeit Winterschlaf in Höhlen; [Tenontosaurus](../kreaturen/tenontosaurus.md) in Herden, der Hirsch des Waldes; [Pachyrhinosaurus](../kreaturen/pachyrhinosaurus.md) in Herden, die sich dem Rudel im Kreis stellen | Berge (Anodontosaurus, Tenontosaurus) |
-| Kleintiere & Aasfresser | offen | |
-| Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, der Beute packt | Berge |
+| Kleintiere & Aasfresser | [Microraptor](../kreaturen/microraptor.md), das Gleithörnchen in den Baumkronen und Späher der Großen (Vorschlag) | |
+| Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, der Beute packt und keinen anderen Flieger duldet | Berge, Savanne, Wüste (Vorschlag) |
 | Zu Hause in der Regenzeit | [Iguanodon](../kreaturen/iguanodon.md) | Berge |
 | Durchzug | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Iguanodon](../kreaturen/iguanodon.md), [Camptosaurus](../kreaturen/camptosaurus.md), [Struthiomimus](../kreaturen/struthiomimus.md) | alle außer Wüste |
 
