@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
 **Rolle:** kleiner Jäger
-**Beute:** [Psittacosaurus](psittacosaurus.md), [Dryosaurus](dryosaurus.md)
+**Beute:** am liebsten [Psittacosaurus](psittacosaurus.md) und [Dryosaurus](dryosaurus.md), dazu die Nester der [Citipati](citipati.md)
 **Gefahr:** [Daspletosaurus](daspletosaurus.md), [Megalania](megalania.md)
 **Lebt wie:** ein Karakal (Vorschlag), der Jäger der Klippschliefer
 

@@ -1,0 +1,80 @@
+{
+  "titel": "Wasser-Ökosysteme auf Riparia",
+  "untertitel": "Ozean, Küste, Brackwasser, Süßwasser · erste Idee",
+  "stand": "2026-12-07",
+  "quelle": "Vorgabe vom 2026-12-07, auf die nachgezeichneten POI-Umrisse (data/map/regions.json) und die Wasser-Ebene (data/map/layers/water.png) gelegt. Jeder POI gehört ganz zu einem Wasser-Ökosystem.",
+  "zonen": [
+    {
+      "id": "ozean",
+      "name": "Ozean",
+      "farbe": "#2f66d8",
+      "text": "Offenes, tiefes Meer im Norden und Osten.",
+      "teile": [
+        { "poi": "kelp-vale" },
+        { "poi": "abyssal-depths" },
+        { "poi": "stonebed-shoal" }
+      ],
+      "label": { "x": 893, "y": 175 }
+    },
+    {
+      "id": "kueste",
+      "name": "Küste",
+      "farbe": "#2ec4cc",
+      "text": "Salzwasser in den Kanälen zwischen den Inseln und im Überschwemmungswald.",
+      "teile": [
+        { "poi": "coastal-bluffs" },
+        { "poi": "volcano-islands" },
+        { "poi": "twisted-forest" },
+        { "poi": "palm-islands" }
+      ],
+      "label": { "x": 702, "y": 118 }
+    },
+    {
+      "id": "brack",
+      "name": "Brackwasser",
+      "farbe": "#cfa452",
+      "text": "Delta und Flussläufe, in denen sich Süß- und Salzwasser mischen.",
+      "teile": [
+        { "poi": "coastland-swamp" },
+        { "poi": "mudflats" },
+        { "poi": "stillwater-bog" },
+        { "poi": "big-tree-overlook" },
+        { "poi": "cedrus-forest" },
+        { "poi": "tallbrush-coasts" },
+        { "poi": "cliff-edge-falls" }
+      ],
+      "label": { "x": 600, "y": 470 }
+    },
+    {
+      "id": "suess",
+      "name": "Süßwasser",
+      "farbe": "#5fd68b",
+      "text": "Flüsse, Bäche und Seen im Binnenland.",
+      "teile": [
+        { "poi": "redwoods" },
+        { "poi": "hollow-hills" },
+        { "poi": "wollemi-forest" },
+        { "poi": "wind-tunnels" },
+        { "poi": "crag-bluffs" },
+        { "poi": "east-passage" },
+        { "poi": "black-fern-hills" }
+      ],
+      "label": { "x": 312, "y": 702 }
+    }
+  ],
+  "ausgenommen": {
+    "id": "oasen",
+    "name": "Oasen der Wüste",
+    "farbe": "#c3ccd6",
+    "teile": [
+      { "poi": "dry-fang-canyon" }
+    ],
+    "text": "Die Oasen der Wüste gehören zu keinem Wasser-Ökosystem."
+  },
+  "landzonen": "zonen-land.json",
+  "meer": [
+    "kelp-vale",
+    "abyssal-depths",
+    "stonebed-shoal"
+  ]
+}

@@ -4,7 +4,7 @@ Ein Felsgürtel quer durch die Mitte der Karte: Klippen, Canyons, ein Wasserfall
 
 **Gebiete:** Cliff Edge Falls · Wind Tunnels · Crag Bluffs · East Passage
 **Fläche:** 11 % der Landfläche
-**Nachbarn:** Wald im Süden, Wüste, Savanne und Delta im Norden
+**Nachbarn:** Wald im Süden, Savanne und Delta im Norden
 
 ## Landschaft
 

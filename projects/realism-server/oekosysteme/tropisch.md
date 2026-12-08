@@ -34,7 +34,7 @@ Dschungel und Inseln im Nordosten: ein Vulkan-Archipel, Seeklippen, eine Inselke
 | Weitere Jäger | [Suchomimus](../kreaturen/suchomimus.md); [Concavenator](../kreaturen/concavenator.md), Riesenotter in Familien | |
 | Weitere Pflanzenfresser | [Lurdusaurus](../kreaturen/lurdusaurus.md) | |
 | Kleintiere & Aasfresser | offen | |
-| Flieger | [Quetzalcoatlus](../kreaturen/quetzalcoatlus.md), lebt am Boden; Tropeognathus, Idee folgt | |
+| Flieger | [Quetzalcoatlus](../kreaturen/quetzalcoatlus.md), lebt am Boden; [Tropeognathus](../kreaturen/tropeognathus.md), lebt über dem Ozean und landet nur in Coastal Bluffs: Balz auf dem nördlichen, Nest auf dem östlichen Felsturm | Ozean (Tropeognathus) |
 | Zu Hause in der Regenzeit | [Barsboldia](../kreaturen/barsboldia.md), nur im Twisted Forest | Delta |
 | Durchzug | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Iguanodon](../kreaturen/iguanodon.md), [Camptosaurus](../kreaturen/camptosaurus.md), [Struthiomimus](../kreaturen/struthiomimus.md) | alle außer Wüste |
 | Zum Nisten | [Argentinosaurus](../kreaturen/argentinosaurus.md), [Apatosaurus](../kreaturen/apatosaurus.md), nur am Gipfel von Volcano Islands | Savanne, Wüste |

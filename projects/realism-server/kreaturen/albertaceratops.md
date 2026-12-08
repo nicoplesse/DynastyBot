@@ -14,7 +14,7 @@
 
 ## So funktionierst du am besten
 
-- **Die Wüste ist dein Zuhause.** Dry Fang Canyon und Black Fern Hills, und du bleibst dort. Draußen verlierst du deinen Vorteil.
+- **Die Wüste ist dein Zuhause.** Du lebst im Dry Fang Canyon und bleibst dort. Draußen verlierst du deinen Vorteil.
 - **Von Oase zu Oase.** Das Wasser ist knapp, und du kennst die Stellen.
 - **Dreh dich zum Jäger.** Halte dem Daspletosaurus die Hörner entgegen und lass ihn nicht in deinen Rücken.
 

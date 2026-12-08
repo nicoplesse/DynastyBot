@@ -3,6 +3,7 @@
 **Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet)
 **Rolle:** Jäger und Aasfresser
 **Konkurrent:** [Giganotosaurus](giganotosaurus.md), um Beute und Kadaver
+**Beute:** am liebsten [Parasaurolophus](parasaurolophus.md), dazu [Struthiomimus](struthiomimus.md) und [Camptosaurus](camptosaurus.md) auf dem Durchzug und die Kadaver der Gigas
 **Lebt wie:** eine Tüpfelhyäne
 
 ## Werte: so soll er sich anfühlen

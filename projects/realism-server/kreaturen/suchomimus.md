@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet, vor allem die Wasserarme von Twisted Forest)
 **Rolle:** Jäger
-**Beute:** [Lurdusaurus](lurdusaurus.md), Fisch
+**Beute:** am liebsten [Lurdusaurus](lurdusaurus.md), dazu Fisch und Kälber der [Barsboldia](barsboldia.md)
 **Gefahr:** [Tyrannotitan](tyrannotitan.md)
 **Lebt wie:** ein Jaguar
 

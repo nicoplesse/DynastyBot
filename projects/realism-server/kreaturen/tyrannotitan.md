@@ -3,6 +3,7 @@
 **Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet)
 **Rolle:** Apex-Jäger
 **Rivale:** [Stegosaurus](stegosaurus.md)
+**Beute:** am liebsten [Lurdusaurus](lurdusaurus.md), dazu junge Sauropoden, [Barsboldia](barsboldia.md) in der Regenzeit und Wanderer, die die Wasserarme queren
 **Lebt wie:** ein Eisbär
 
 ## Werte: so soll er sich anfühlen

@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
 **Rolle:** Jäger
-**Beute:** Tiere in Hirschgröße (offen), in der Trockenzeit die Wanderer
+**Beute:** am liebsten Tiere in deiner Größe, wie der Hirsch beim Puma. Die fehlen im Wald noch (Vorschlag: Tenontosaurus, siehe [Nahrungskette](../nahrungskette.md)). Bis dahin [Struthiomimus](struthiomimus.md) und [Camptosaurus](camptosaurus.md) auf dem Durchzug und junge [Iguanodon](iguanodon.md)
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md) und das Rudel des [Yutyrannus](yutyrannus.md), sie nehmen dir die Beute ab
 **Lebt wie:** ein Puma
 

@@ -19,6 +19,10 @@ Ideen und Vorlagen für einen eigenen Path-of-Titans-Realism-Server.
 
 Zuordnung in [karte/zonen-land.json](karte/zonen-land.json), neu bauen mit `python projects/realism-server/karte/build_map.py`.
 
+![Wasser-Ökosysteme auf Riparia](karte/oekosysteme-wasser.png)
+
+Zuordnung in [karte/zonen-wasser.json](karte/zonen-wasser.json), neu bauen mit `python projects/realism-server/karte/build_water_map.py`.
+
 ## Ökosysteme
 
 | Ökosystem | Apex-Jäger | Apex-Pflanzenfresser |
@@ -30,7 +34,22 @@ Zuordnung in [karte/zonen-land.json](karte/zonen-land.json), neu bauen mit `pyth
 | [Wüste](oekosysteme/wueste.md) | Daspletosaurus | Albertaceratops |
 | [Delta](oekosysteme/delta.md) | Torvosaurus (Vorschlag) | Amargasaurus |
 
-Wasser-Ökosysteme (eigene Karte, noch offen): Ozean, Küste, Brackwasser, Süßwasser.
+| Wasser-Ökosystem | Gebiete | Wasserfläche |
+|---|---|---|
+| Ozean | Kelp Vale, Abyssal Depths, Stonebed Shoal | 34 % |
+| Küste | Coastal Bluffs, Volcano Islands, Twisted Forest, Palm Islands | 31 % |
+| Brackwasser | Coastland Swamp, Mudflats, Stillwater Bog, Big Tree Overlook, Cedrus Forest, Tallbrush Coasts, Cliff Edge Falls | 25 % |
+| Süßwasser | alle übrigen Gewässer an Land: Redwoods, Hollow Hills, Wollemi Forest, Wind Tunnels, Crag Bluffs, East Passage, Black Fern Hills | 10 % |
+
+Jedes Gebiet gehört ganz zu einem Wasser-Ökosystem. Die Oasen der Wüste gehören zu keinem. Bewohner und Seiten der Wasser-Ökosysteme folgen.
+
+## Nahrungskette
+
+Wer frisst am liebsten wen, geschätzt aus Größe (CW), Jagdweise und Angebot, mit den Lücken im Wald, in der Savanne und in den Tropen: [nahrungskette.md](nahrungskette.md)
+
+## Server-Stats
+
+Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachstumsstufe, Admin-Befehle), was es nicht gibt (Temperatur, Werte pro Gebiet, Treffer-Ort) und wie daraus Kreaturen und Jahreszeiten werden: [server-stats.md](server-stats.md)
 
 ## Kreaturen
 
@@ -74,15 +93,32 @@ Wasser-Ökosysteme (eigene Karte, noch offen): Ozean, Küste, Brackwasser, Süß
 | [Camptosaurus](kreaturen/camptosaurus.md) | alle außer Wüste | Wanderer | offen |
 | [Struthiomimus](kreaturen/struthiomimus.md) | alle außer Wüste | Wanderer | offen |
 
+## Wasser-Kreaturen
+
+Erste Zuordnung, die meisten Seiten folgen.
+
+| Kreatur | Wasser-Ökosysteme | Rolle | Lebt wie |
+|---|---|---|---|
+| Tylosaurus | Küste, Ozean | Apex-Jäger im Meer | Seeleopard und Weißer Hai |
+| Kaiwhekea | Küste, Ozean | Jäger | Seelöwe |
+| Eurhinosaurus | Küste | Futterquelle der Tropen | offen, Vorschlag: Spinnerdelfin |
+| Leedsichthys | Ozean | Filtrierer | Walhai |
+| [Tropeognathus](kreaturen/tropeognathus.md) | über dem Ozean, landet nur in Coastal Bluffs zum Balzen und Nisten | Flieger, Fischjäger | Albatros |
+| Spinosaurus | Brackwasser | Jäger | offen, Vorschlag: Tiger der Sundarbans |
+| Deinosuchus | Brackwasser | Apex-Lauerer | Leistenkrokodil |
+| Deinocheirus | Brackwasser | Pflanzenfresser | Flusspferd |
+| Sarcosuchus | Süßwasser | Lauerer, wandert an Land von Tümpel zu Tümpel | Sumpfkrokodil (Vorschlag) |
+| Riesensalamander (Mod: Japanese Giant Salamander von Divine Beasts) | Süßwasser | ruhiger Lauerer | Japanischer Riesensalamander |
+
 ## Geparkt
 
 Noch nicht entschieden:
 
 - [Allosaurus](kreaturen/allosaurus.md) als Jaguar, wegen der Feindschaft mit dem Stegosaurus
-- Deinocheirus: kommt zu den Semi-Aquaten, der Plan folgt
 - Pycnonemosaurus: vielleicht der Gepard der Savanne
 - Bewusst ausgelassen: Dilophosaurus
-- Pflanzenfresser noch ohne Platz: Styracosaurus, Pachyrhinosaurus, Tenontosaurus, Kentrosaurus, Yunnanosaurus
+- Pflanzenfresser noch ohne Platz: Yunnanosaurus
+- Vorgeschlagen für die Lücken in der [Nahrungskette](nahrungskette.md): Tenontosaurus und Kentrosaurus im Wald, Pachyrhinosaurus und Styracosaurus in der Savanne
 
 ## Vorlagen
 

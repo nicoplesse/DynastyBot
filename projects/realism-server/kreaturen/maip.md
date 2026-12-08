@@ -3,7 +3,7 @@
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Vorschlag)
 **Rolle:** Jäger der Nacht
 **Erzfeind:** [Torvosaurus](torvosaurus.md)
-**Beute:** große Tiere, die er ausbluten lässt, Kälber, [Lambeosaurus](lambeosaurus.md), [Metriacanthosaurus](metriacanthosaurus.md)
+**Beute:** am liebsten große Herdentiere, die nachts ruhen: [Amargasaurus](amargasaurus.md) und [Barsboldia](barsboldia.md), die er ausbluten lässt. Dazu Kälber, [Lambeosaurus](lambeosaurus.md) und [Metriacanthosaurus](metriacanthosaurus.md)
 **Lebt wie:** eine Vampirfledermaus, unter Spielern „die Vampire“
 
 ## Werte: so soll er sich anfühlen

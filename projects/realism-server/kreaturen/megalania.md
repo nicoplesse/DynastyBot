@@ -3,6 +3,7 @@
 **Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
 **Rolle:** Jäger
 **Konkurrent:** [Daspletosaurus](daspletosaurus.md), vor allem an Kadavern
+**Beute:** am liebsten [Citipati](citipati.md) an den Oasen, dazu [Psittacosaurus](psittacosaurus.md), [Dryosaurus](dryosaurus.md) und Aas
 **Lebt wie:** ein Perentie, Australiens Riesenwaran der Wüste
 
 ## Werte: so soll er sich anfühlen
@@ -15,7 +16,7 @@
 ## So funktionierst du am besten
 
 - **Erst Sonne, dann Jagd.** Morgens wärmst du dich auf dem Fels auf, nachts ziehst du dich in Höhlen und Felsspalten zurück.
-- **Lauern an den Oasen und Felsen.** Psittacosaurus, junge Citipati und alles, was unvorsichtig ans Wasser kommt.
+- **Lauern an den Oasen und Felsen.** Citipati, Psittacosaurus und alles, was unvorsichtig ans Wasser kommt.
 - **Aas gehört dir auch.** Du findest jeden Kadaver in der Wüste, auch die Reste vom Daspletosaurus.
 - **Allein.** Du lebst und jagst für dich.
 

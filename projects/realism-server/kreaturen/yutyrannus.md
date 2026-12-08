@@ -2,7 +2,7 @@
 
 **Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
 **Rolle:** Jäger im Rudel
-**Beute:** [Iguanodon](iguanodon.md), Kälber und geschwächte [Eotriceratops](eotriceratops.md), die Wanderer auf dem Heimweg
+**Beute:** am liebsten [Iguanodon](iguanodon.md) und [Parasaurolophus](parasaurolophus.md) auf dem Heimweg, dazu Kälber und geschwächte [Eotriceratops](eotriceratops.md)
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md), er nimmt euch die Beute ab
 **Lebt wie:** ein Wolf, der Jäger der Kältezeit
 

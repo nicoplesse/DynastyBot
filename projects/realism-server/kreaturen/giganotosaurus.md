@@ -3,7 +3,7 @@
 **Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet)
 **Rolle:** Apex-Jäger
 **Rivale:** [Argentinosaurus](argentinosaurus.md)
-**Beute:** Sauropoden ([Argentinosaurus](argentinosaurus.md), [Apatosaurus](apatosaurus.md))
+**Beute:** allein am liebsten [Parasaurolophus](parasaurolophus.md), wenn die Herden in der Regenzeit in der Savanne brüten. Zu zweit oder dritt subadulte und geschwächte Sauropoden ([Argentinosaurus](argentinosaurus.md), [Apatosaurus](apatosaurus.md))
 **Lebt wie:** offen
 
 ## Werte: so soll er sich anfühlen
