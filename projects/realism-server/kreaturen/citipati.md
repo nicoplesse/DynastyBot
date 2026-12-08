@@ -1,6 +1,6 @@
 # Citipati
 
-**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
+**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Primary, verlässt sie kaum)
 **Rolle:** Pflanzenfresser
 **Gefahr:** [Daspletosaurus](daspletosaurus.md)
 **Lebt wie:** ein Strauß

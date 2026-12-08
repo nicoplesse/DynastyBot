@@ -1,6 +1,6 @@
 # Alioramus
 
-**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
+**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Primary)
 **Rolle:** kleiner Jäger, allein, als Paar oder im Rudel, frisst Aas der Großen
 **Beute:** am liebsten [Tenontosaurus](tenontosaurus.md) im Rudel, dazu [Camptosaurus](camptosaurus.md) und [Struthiomimus](struthiomimus.md) auf dem Durchzug und in der Regenzeit junge [Iguanodon](iguanodon.md). Allein Kleintiere, Eier und den [Microraptor](microraptor.md), wenn er von den Bäumen herunterkommt. Dazu Aas an den Rissen der Großen, siehe [Nahrungskette](../nahrungskette.md)
 **Gefahr:** das Rudel des [Yutyrannus](yutyrannus.md), der [Achillobator](achillobator.md) und der [Tyrannosaurus](tyrannosaurus.md), für Jungtiere auch der [Hatzegopteryx](hatzegopteryx.md)

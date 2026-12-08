@@ -1,6 +1,6 @@
 # Tyrannotitan
 
-**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet)
+**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Primary)
 **Rolle:** Apex-Jäger
 **Rivale:** [Stegosaurus](stegosaurus.md)
 **Beute:** am liebsten [Lurdusaurus](lurdusaurus.md), dazu [Nasutoceratops](nasutoceratops.md), junge Sauropoden, [Barsboldia](barsboldia.md) in der Regenzeit, Wanderer, die die Wasserarme queren, und Kälber des [Himalayasaurus](himalayasaurus.md) an den Stränden

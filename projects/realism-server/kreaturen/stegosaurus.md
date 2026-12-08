@@ -1,6 +1,6 @@
 # Stegosaurus
 
-**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet)
+**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Primary)
 **Rolle:** Apex-Pflanzenfresser
 **Rivale:** [Tyrannotitan](tyrannotitan.md)
 **Lebt wie:** offen, Vorschläge: Panzernashorn oder Gaur

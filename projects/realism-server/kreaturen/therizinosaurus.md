@@ -1,6 +1,6 @@
 # Therizinosaurus
 
-**Ökosysteme:** [Berge](../oekosysteme/berge.md) (Kerngebiet)
+**Ökosysteme:** [Berge](../oekosysteme/berge.md) (Primary)
 **Rolle:** Apex-Pflanzenfresser
 **Rivale:** [Tyrannosaurus](tyrannosaurus.md)
 **Lebt wie:** ein Berggorilla

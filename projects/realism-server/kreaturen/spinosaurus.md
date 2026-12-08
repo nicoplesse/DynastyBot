@@ -1,6 +1,6 @@
 # Spinosaurus
 
-**Ökosysteme:** Brackwasser (Kerngebiet: Coastland Swamp und Mudflats im Delta, dazu die Flussläufe von Stillwater Bog, Big Tree Overlook, Cedrus Forest, Tallbrush Coasts und Cliff Edge Falls)
+**Ökosysteme:** Brackwasser (Primary): vor allem Coastland Swamp und Mudflats im Delta, dazu die Flussläufe von Stillwater Bog, Big Tree Overlook, Cedrus Forest, Tallbrush Coasts und Cliff Edge Falls
 **Rolle:** Jäger im Flachwasser, Fischer
 **Rivale:** Deinosuchus, wie Tiger und Leistenkrokodil in den Sundarbans
 **Beute:** am liebsten Fisch, dazu junge [Lambeosaurus](lambeosaurus.md), junge [Parasaurolophus](parasaurolophus.md) und junge [Barsboldia](barsboldia.md), die in der Regenzeit ans Wasser kommen, und Aas

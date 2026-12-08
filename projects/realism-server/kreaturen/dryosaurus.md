@@ -1,6 +1,6 @@
 # Dryosaurus
 
-**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
+**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Primary, verlässt sie kaum)
 **Rolle:** Kleintier (Pflanzenfresser)
 **Gefahr:** [Deinonychus](deinonychus.md), [Megalania](megalania.md), von oben der [Hatzegopteryx](hatzegopteryx.md)
 **Lebt wie:** ein Erdmännchen

@@ -1,6 +1,6 @@
 # Nasutoceratops
 
-**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet): die sumpfigen Ränder und Lichtungen des Twisted Forest
+**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Primary): die sumpfigen Ränder und Lichtungen des Twisted Forest
 **Rolle:** Pflanzenfresser in kleinen Gruppen
 **Gefahr:** [Suchomimus](suchomimus.md), [Tyrannotitan](tyrannotitan.md)
 **Lebt wie:** ein Sumpfhirsch im Pantanal

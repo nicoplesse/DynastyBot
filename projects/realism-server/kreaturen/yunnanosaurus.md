@@ -1,6 +1,6 @@
 # Yunnanosaurus
 
-**Ökosysteme:** [Berge](../oekosysteme/berge.md) (Kerngebiet): Hänge, Bergwiesen und Täler
+**Ökosysteme:** [Berge](../oekosysteme/berge.md) (Primary): Hänge, Bergwiesen und Täler
 **Rolle:** Pflanzenfresser in Herden
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md), für Kälber auch [Utahraptor](utahraptor.md) und [Hatzegopteryx](hatzegopteryx.md)
 **Lebt wie:** ein Takin

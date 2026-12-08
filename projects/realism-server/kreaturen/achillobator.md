@@ -1,6 +1,6 @@
 # Achillobator
 
-**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
+**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Primary)
 **Rolle:** Jäger
 **Beute:** am liebsten [Tenontosaurus](tenontosaurus.md), wie der Hirsch beim Puma. Dazu [Struthiomimus](struthiomimus.md) und [Camptosaurus](camptosaurus.md) auf dem Durchzug und junge [Iguanodon](iguanodon.md), Kälber der [Pachyrhinosaurus](pachyrhinosaurus.md), siehe [Nahrungskette](../nahrungskette.md)
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md) und das Rudel des [Yutyrannus](yutyrannus.md), sie nehmen dir die Beute ab
@@ -13,8 +13,8 @@
 
 ## Dein Revier
 
-- **Kerngebiet:** Hier liegen dein Lager und deine besten Jagdgründe. Hier bist du die meiste Zeit, und hier ziehen Weibchen ihre Jungen auf.
-- **Streifgebiet:** Es ist groß und überschneidet sich mit denen deiner Nachbarn. Das Gebiet eines Männchens umfasst die Gebiete mehrerer Weibchen, aber kaum das eines anderen Männchens. Einen Rivalen duldest du nicht, Kämpfe zwischen Männchen können tödlich enden. Die Gebiete der Weibchen überschneiden sich oft, häufig sind es Verwandte.
+- **Core Territory:** Hier liegen dein Lager und deine besten Jagdgründe. Hier bist du die meiste Zeit, und hier ziehen Weibchen ihre Jungen auf.
+- **Outer Territory:** Es ist groß und überschneidet sich mit denen deiner Nachbarn. Das Gebiet eines Männchens umfasst die Gebiete mehrerer Weibchen, aber kaum das eines anderen Männchens. Einen Rivalen duldest du nicht, Kämpfe zwischen Männchen können tödlich enden. Die Gebiete der Weibchen überschneiden sich oft, häufig sind es Verwandte.
 - **Markierstellen statt Treffpunkte:** Begegnen wollt ihr euch nicht. Wo sich eure Wege kreuzen, an Pfaden und Pässen, meldest du dich. Echte Pumas scharren dort Laub zu Haufen und markieren sie. Im Spiel rufst du. So weiß dein Nachbar, dass gerade jemand da war, und weicht aus.
 - **Teilen am Riss:** Manchmal duldest du einen Nachbarn an deinem Riss. Wer bei dir mitfressen durfte, lässt dich später auch bei sich fressen.
 - **Jagen allein:** Gejagt wird allein. Nur Mütter ziehen eine Weile mit ihren fast erwachsenen Jungen umher.

@@ -1,6 +1,6 @@
 # Amargasaurus
 
-**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Kerngebiet)
+**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Primary)
 **Rolle:** Apex-Pflanzenfresser
 **Rivale:** die Rudel des [Torvosaurus](torvosaurus.md)
 **Lebt wie:** ein Wasserbüffel

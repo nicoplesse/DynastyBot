@@ -1,10 +1,10 @@
 # Metriacanthosaurus
 
-**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Kerngebiet)
+**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Primary)
 **Rolle:** Aasfresser und Jäger mit Giftbiss
 **Beute:** am liebsten Aas und [Lambeosaurus](lambeosaurus.md), dazu Eier und Nestlinge aus den Nestern von [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md) in der Regenzeit und Pilze. Mit Geduld auch einen [Amargasaurus](amargasaurus.md), den dein Gift geschwächt hat
 **Gefahr:** die Rudel des [Torvosaurus](torvosaurus.md). Sie töten dich, aber sie fressen dich nicht.
-**Tabu:** Fressen dürfen dich nur [Maip](maip.md), [Megalania](megalania.md) und Deinosuchus.
+**Tabu:** Fressen dürfen dich nur [Maip](maip.md), [Megalania](megalania.md), Deinosuchus und andere Metrias.
 **Lebt wie:** ein Beutelteufel, unter Spielern „die Teufel“
 
 ## Werte: so soll er sich anfühlen
@@ -15,7 +15,7 @@
 - **Deine Schreie:** Mit Draining Scream und Sundering Cry machst du Gegner in deiner Nähe eine Minute lang müder und verwundbarer.
 - **Kein Sprinter:** Du hetzt nicht. Du folgst der Spur, bis die Beute schwach wird.
 - **Wehrhaft:** In die Enge getrieben, bist du gefährlich.
-- **Dein Fleisch ist tabu.** Es ist voller Gift. Fressen dürfen dich nur die Vampire ([Maip](maip.md)), die Komodo-Drachen ([Megalania](megalania.md)) und der Deinosuchus. Alle anderen Jäger lassen einen toten Metria liegen.
+- **Dein Fleisch ist tabu.** Es ist voller Gift. Fressen dürfen dich nur die Vampire ([Maip](maip.md)), die Komodo-Drachen ([Megalania](megalania.md)), der Deinosuchus und deine eigene Art. Alle anderen Jäger lassen einen toten Metria liegen.
 
 ## So funktionierst du am besten
 

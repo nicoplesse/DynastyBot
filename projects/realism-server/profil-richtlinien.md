@@ -1,51 +1,53 @@
 # Profil-Richtlinien: Begriffe
 
-Die festen Begriffe für jedes Profil. Jede Kreatur bekommt eine Größenklasse, eine Ernährung, eine Rolle im Ökosystem und ein Primary.
+Die festen Begriffe für jedes Profil. Jede Kreatur bekommt eine Größenklasse, eine Ernährung und eine Gebietsart. Die Spitzen jedes Ökosystems sind dazu Apex. Diese vier Dinge hängen nicht voneinander ab.
 
 ## Größenklassen und Wachstum
 
-- **Sechs Größenklassen.** Die Klasse legt fest, wie lange eine Kreatur bis Subadult braucht. Bis Adult braucht sie danach noch einmal halb so lange.
-- **Wie bei Dynasty.** Die Dynasty-Profile teilen alle Playables in sechs Stufen mit genau diesen Minuten ein, von Tiny bis Giant. Die Klassen übernehmen diese Einteilung. Die Stufe „Apex“ heißt hier Gigafauna, damit sie nicht mit der Rolle Apex verwechselt wird.
+- **Sechs Größenklassen.** Die Klasse legt fest, wie lange eine Kreatur vom Hatchling über Juvenile und Adolescent bis Subadult braucht. Diese Zeit heißt hier A.
+- **Von Subadult bis Adult noch einmal A.** Bis Adult braucht eine Kreatur also doppelt so lange wie bis Subadult.
+- **Wie bei Dynasty.** Die Dynasty-Profile nennen für alle Playables genau diese Minuten. Die Einordnung unten ist daraus übernommen.
+- **Apex ist keine Größenklasse.** Der Daspletosaurus ist Megafauna und trotzdem Apex der Wüste.
 
-| Größenklasse | Dynasty-Stufe | Bis Subadult | Bis Adult |
+| Größenklasse | Bis Subadult (A) | Subadult bis Adult | Bis Adult |
 |---|---|---|---|
-| Mikrofauna | Tiny | 60 min | 90 min |
-| Mesofauna | Small | 90 min | 135 min |
-| Makrofauna | Medium | 120 min | 180 min |
-| Megafauna | Large | 180 min | 270 min |
-| Gigafauna | Apex | 240 min | 360 min |
-| Terafauna | Giant | 360 min | 540 min |
+| Mikrofauna | 60 min | 60 min | 120 min |
+| Mesofauna | 90 min | 90 min | 180 min |
+| Makrofauna | 120 min | 120 min | 240 min |
+| Megafauna | 180 min | 180 min | 360 min |
+| Gigafauna | 240 min | 240 min | 480 min |
+| Terafauna | 360 min | 360 min | 720 min |
 
 ### Die Wachstumsstufen
 
-Path of Titans hat fünf Stufen: Hatchling, Juvenile, Adolescent, Subadult und Adult. Die Zeit bis Subadult teilt sich 1 : 2 : 3 auf. Der Hatchling wächst schnell, jede Stufe danach dauert länger. Als Subadult bleibt man so lange wie als Adolescent, dann ist man Adult.
+Path of Titans hat fünf Stufen: Hatchling, Juvenile, Adolescent, Subadult und Adult. A teilt sich 1 : 2 : 3 auf Hatchling, Juvenile und Adolescent auf. Der Hatchling wächst schnell, jede Stufe danach dauert länger. Als Subadult bleibt man so lange wie in allen Stufen davor zusammen, dann ist man Adult.
 
 | Größenklasse | Hatchling | Juvenile | Adolescent | Subadult | Bis Adult |
 |---|---|---|---|---|---|
-| Mikrofauna | 10 min | 20 min | 30 min | 30 min | 90 min |
-| Mesofauna | 15 min | 30 min | 45 min | 45 min | 135 min |
-| Makrofauna | 20 min | 40 min | 60 min | 60 min | 180 min |
-| Megafauna | 30 min | 60 min | 90 min | 90 min | 270 min |
-| Gigafauna | 40 min | 80 min | 120 min | 120 min | 360 min |
-| Terafauna | 60 min | 120 min | 180 min | 180 min | 540 min |
+| Mikrofauna | 10 min | 20 min | 30 min | 60 min | 120 min |
+| Mesofauna | 15 min | 30 min | 45 min | 90 min | 180 min |
+| Makrofauna | 20 min | 40 min | 60 min | 120 min | 240 min |
+| Megafauna | 30 min | 60 min | 90 min | 180 min | 360 min |
+| Gigafauna | 40 min | 80 min | 120 min | 240 min | 480 min |
+| Terafauna | 60 min | 120 min | 180 min | 360 min | 720 min |
 
-### Herbivoren und Piscivoren wachsen schneller
+### Herbivoren, Piscivoren und Filterfeeder wachsen schneller
 
-Frisst eine Kreatur ausschließlich Pflanzen oder ausschließlich Critter, sinkt ihre Wachstumszeit um 20 %. Das gilt für jede Stufe.
+Ist eine Kreatur ausschließlich Herbivore, Piscivore oder Filterfeeder, sinkt ihre Wachstumszeit um 20 %. Das gilt für jede Stufe.
 
-| Größenklasse | Bis Subadult | Subadult bis Adult | Bis Adult |
-|---|---|---|---|
-| Mikrofauna | 48 min | 24 min | 72 min |
-| Mesofauna | 72 min | 36 min | 108 min |
-| Makrofauna | 96 min | 48 min | 144 min |
-| Megafauna | 144 min | 72 min | 216 min |
-| Gigafauna | 192 min | 96 min | 288 min |
-| Terafauna | 288 min | 144 min | 432 min |
+| Größenklasse | Hatchling | Juvenile | Adolescent | Subadult | Bis Adult |
+|---|---|---|---|---|---|
+| Mikrofauna | 8 min | 16 min | 24 min | 48 min | 96 min |
+| Mesofauna | 12 min | 24 min | 36 min | 72 min | 144 min |
+| Makrofauna | 16 min | 32 min | 48 min | 96 min | 192 min |
+| Megafauna | 24 min | 48 min | 72 min | 144 min | 288 min |
+| Gigafauna | 32 min | 64 min | 96 min | 192 min | 384 min |
+| Terafauna | 48 min | 96 min | 144 min | 288 min | 576 min |
 
 ### Umsetzung im Spiel (Vorschlag)
 
-- **Ein Wert je Stufe.** Das Tempo steuert die CurveOverride `<Art>.Core.GrowthPerSecond` (siehe [Server-Stats](server-stats.md)). Umfasst jede Stufe gleich viel Wachstum, verhalten sich die Werte für Hatchling, Juvenile, Adolescent und Subadult wie 3 : 1,5 : 1 : 1. Den Grundwert bestimmt die Größenklasse.
-- **Herbivoren und Piscivoren:** den 1,25-fachen Wert. Dann sinkt die Zeit um genau 20 %.
+- **Ein Wert je Stufe.** Das Tempo steuert die CurveOverride `<Art>.Core.GrowthPerSecond` (siehe [Server-Stats](server-stats.md)). Umfasst jede Stufe gleich viel Wachstum, verhalten sich die Werte für Hatchling, Juvenile, Adolescent und Subadult wie 6 : 3 : 2 : 1. Den Grundwert bestimmt die Größenklasse.
+- **Herbivoren, Piscivoren und Filterfeeder:** den 1,25-fachen Wert. Dann sinkt die Zeit um genau 20 %.
 - **Im Spiel prüfen:** wo die Grenzen der Stufen liegen und wie `GrowthPerSecond` mit `GlobalPassiveGrowthPerMinute` zusammenspielt.
 
 ### Wer in welcher Klasse ist
@@ -70,66 +72,67 @@ Frisst eine Kreatur ausschließlich Pflanzen oder ausschließlich Critter, sinkt
 |---|---|
 | **Carnivore** | Fleisch: Beute, Aas, Eier |
 | **Herbivore** | nur Pflanzen |
-| **Piscivore** | nur Critter, meistens Fisch. Critter sind die kleinen KI-Tiere wie Fische und Kleintiere, keine Playables |
+| **Piscivore** | Critter, meistens Fisch, und Aas. Critter sind die kleinen KI-Tiere wie Fische und Kleintiere. Ein Piscivore jagt keine anderen Spieler |
 | **Filterfeeder** | filtert Plankton und kleine Fische aus dem Wasser, heute nur der Leedsichthys |
 
-- **Schneller wachsen:** Herbivoren und Piscivoren wachsen 20 % schneller, siehe oben.
-- **Piscivoren heute:** Ausschließlich Fisch fressen nur [Tropeognathus](kreaturen/tropeognathus.md) und [Himalayasaurus](kreaturen/himalayasaurus.md). [Rhamphorhynchus](kreaturen/rhamphorhynchus.md) und [Austroraptor](kreaturen/austroraptor.md) fressen dazu Aas und sind damit Carnivoren. Der [Thalassodromeus](kreaturen/thalassodromeus.md) jagt außerdem den Rhamphorhynchus.
+- **Schneller wachsen:** Herbivoren, Piscivoren und Filterfeeder wachsen 20 % schneller, siehe oben.
+- **Piscivoren heute:** [Tropeognathus](kreaturen/tropeognathus.md), [Himalayasaurus](kreaturen/himalayasaurus.md), [Rhamphorhynchus](kreaturen/rhamphorhynchus.md) und [Austroraptor](kreaturen/austroraptor.md).
+- **Fischer, die auch Spieler jagen, sind Carnivoren:** Der [Thalassodromeus](kreaturen/thalassodromeus.md) jagt den Rhamphorhynchus, der [Concavenator](kreaturen/concavenator.md) junge Lurdusaurus und Kentrosaurus. Ebenso [Suchomimus](kreaturen/suchomimus.md) und [Spinosaurus](kreaturen/spinosaurus.md).
 
-## Rollen im Ökosystem
+## Ecosystem-Rolle: Apex
 
-Jede Kreatur hat eine dieser drei Rollen: Territorial, Sedentary oder Nomadic. Apex kommt bei den Spitzen eines Ökosystems dazu (Vorschlag).
-
-### Apex
-
+- **Unabhängig von Größe und Gebietsart.** Apex sind die Spitzen eines Ökosystems, egal wie groß sie sind. Ein Apex kann territorial, sedentary oder nomadic sein.
 - **Eintragen im Discord.** Wer einen Apex spielt, trägt sich dort ein.
 - **Alter und Tod.** Nach 72 Stunden Spielzeit des Charakters kommt der Dino ins Alter. Nach einer weiteren Stunde Spielzeit stirbt er.
-- **Wer Apex ist:** die Apex-Jäger und Apex-Pflanzenfresser jedes Ökosystems (siehe [README](README.md#ökosysteme)), im Wasser Tylosaurus und Deinosuchus.
+- **Wer Apex ist:** die Apex-Jäger und die Apex-Pflanzenfresser jedes Ökosystems (siehe [README](README.md#ökosysteme)), im Wasser Tylosaurus und Deinosuchus.
+
+## Gebietsarten
+
+Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der Jahreszeit ab, das steht dann im Profil.
 
 ### Territorial
 
-- **Zwei Gebiete.** Ein territorialer Dino hat ein Core Territory und ein Outer Territory, jedes Small, Medium oder Large.
+- **Zwei Gebiete.** Ein territorialer Dino hat ein Core Territory und ein Outer Territory, jedes Small, Medium oder Large. Die Größen stehen im Profil.
 - **Core Territory:** Hier liegen Lager und Nest, hier bist du die meiste Zeit.
 - **Outer Territory:** Darin jagst und streifst du. Es überschneidet sich mit den Gebieten deiner Nachbarn.
 - **Was geduldet wird, steht im Profil.** Jedes Profil sagt, wen du im Core Territory duldest und wen im Outer Territory.
-- **Auf der Karte:** Ein Core Territory der Größe Large ist auf der Karte klar eingezeichnet. Wie Small und Medium markiert werden, ist noch offen.
-- **Größen (Vorschlag):** Small ist ein POI mit seiner Umgebung, Medium ein Teil eines Ökosystems mit zwei bis drei POIs, Large ein ganzes Gebiet wie der Cedrus Forest.
-- **Heute territorial:** [Achillobator](kreaturen/achillobator.md), [Utahraptor](kreaturen/utahraptor.md) und [Allosaurus](kreaturen/allosaurus.md). Ihr Kerngebiet wird das Core Territory, ihr Streifgebiet das Outer Territory. Vorschlag für die Größen: Allosaurus Core Large (der Cedrus Forest), Achillobator Core Medium, Utahraptor Core Small (sein Felshang), alle drei Outer Large.
+- **Nur im Primary** beanspruchst du ein Territory.
+- **Wo, ist frei.** Ein Core Territory der Größe Large ist auf der Karte klar eingezeichnet. Small und Medium suchst du dir selbst aus.
+- **Größen ohne Ortsvorgabe (Vorschlag):** Gemessen wird, wie lange du im eigenen Trab quer durch dein Gebiet brauchst. Small etwa eine Minute, Medium etwa drei Minuten. Wer schneller ist, hat ein größeres Gebiet. Die Zeiten im Spiel ausprobieren.
+- **Small und Medium zeigen (Vorschlag):** Du kreist dein Gebiet auf einem Kartenausschnitt ein und stellst es in den Discord. Im Spiel rufst du, wenn du die Grenze überquerst, so wie der Achillobator an seinen Markierstellen.
+- **Heute territorial:** [Achillobator](kreaturen/achillobator.md), [Utahraptor](kreaturen/utahraptor.md) und [Allosaurus](kreaturen/allosaurus.md). Ihre Profile beschreiben Core und Outer Territory, die Größen fehlen noch.
 
-### Sedentary (Vorschlag)
+### Sedentary
 
-- **Sesshaft ohne Revier.** Ein sesshafter Dino bleibt das ganze Jahr in seinem Primary, beansprucht aber kein Gebiet. Er teilt den Platz mit Artgenossen und zieht innerhalb seines Ökosystems umher, ohne einer Route zu folgen.
+- **Sesshaft ohne Territory.** Ein sesshafter Dino hat ein Primary und eventuell ein Secondary. Er darf das Primary verlassen. Nisten und balzen darf er nur dort.
 
 ### Nomadic
 
 - **Feste Routen.** Ein Nomade hat immer klare Migrationsrouten. Sie müssen eingehalten werden, bis auf einzelne Roamings.
-- **Heute nomadisch:** die fünf Wanderer (Parasaurolophus, Barsboldia, Iguanodon, Camptosaurus, Struthiomimus), Apatosaurus und Argentinosaurus auf dem Weg zum Nisten und der Megalodon, der in der Kältezeit ins Brackwasser zieht.
+- **Kein Primary, kein Secondary.** Wo ein Nomade lebt, hängt von der Jahreszeit ab. Wo er nistet und balzt, steht in seinem Profil.
+- **Heute nomadisch:** die fünf Wanderer (Parasaurolophus, Barsboldia, Iguanodon, Camptosaurus, Struthiomimus). In der Regenzeit sind sie in ihrem Zuhause und brüten dort. Dazu der [Megalodon](kreaturen/megalodon.md), der in der Kältezeit ins Brackwasser zieht.
 
 ## Ökosysteme: Primary und Secondary
 
-- **Ein Primary, manchmal ein Secondary.** Jede Kreatur hat genau ein Primary. Manche haben dazu ein Secondary.
+- **Ein Primary, manchmal ein Secondary.** Territoriale und sesshafte Kreaturen haben genau ein Primary. Manche haben dazu ein Secondary. Nomaden haben keins von beiden.
 - **Nur im Primary:** nisten, balzen und ein Territory beanspruchen.
-- **Im Secondary:** leben, jagen, fressen und ruhen.
+- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Tropeognathus lebt über dem Ozean und balzt und nistet in den Coastal Bluffs.
 - **Varianten:** Jede Variante hat ihr eigenes Primary, so wie die drei des [Megalania](kreaturen/megalania.md).
-- **Ein Wort für jede Sache (Vorschlag):** Die Profile schreiben heute „(Kerngebiet)“ hinter ihr Primary. Daraus wird „(Primary)“, damit Kerngebiet nur noch das Core Territory meint.
+- **Im Profil:** „(Primary)“ und „(Secondary)“ stehen hinter dem Ökosystem. Das Wort Kerngebiet gibt es dafür nicht mehr.
 
 ## Im Profil (Vorschlag)
 
-Der Kopf jedes Profils bekommt drei neue Zeilen:
+Der Kopf jedes Profils bekommt neue Zeilen:
 
 - **Größenklasse:** z. B. Makrofauna
 - **Ernährung:** z. B. Carnivore
-- **Rolle im Ökosystem:** z. B. Territorial, Core Territory Medium, Outer Territory Large
+- **Gebietsart:** z. B. Territorial, Core Territory Medium, Outer Territory Large
+- **Apex:** nur bei den Apex eines Ökosystems, mit dem Ökosystem
 
-Die Zeile Ökosysteme nennt Primary und Secondary. Territoriale Dinos sagen unter „Dein Revier“, was sie in welchem Gebiet dulden. Nomaden beschreiben ihre Route.
+Die Zeile Ökosysteme nennt Primary und Secondary, bei Nomaden die Route. Territoriale Dinos sagen unter „Dein Revier“, wen sie in welchem Gebiet dulden.
 
 ## Noch zu klären
 
-- **Apex:** Zählen die Apex-Pflanzenfresser auch? Zählen die 72 Stunden ab dem Schlüpfen oder ab Adult? Ist Apex eine Rolle für sich oder kommt sie zu Territorial, Sedentary oder Nomadic dazu?
-- **Piscivore:** Darf ein Piscivore auch Aas fressen? Dann wären Rhamphorhynchus und Austroraptor Piscivoren.
-- **Filterfeeder:** Wächst der Leedsichthys auch 20 % schneller?
-- **Allesfresser** fehlen in der Liste. Metriacanthosaurus (Aas und Pilze) und Microraptor (Aas, Insekten, Eier) stehen bei den Carnivoren.
-- **Nisten außerhalb des Primary:** Apatosaurus und Argentinosaurus leben in Savanne und Wüste, nisten aber auf Volcano Islands in den Tropen. Der Tropeognathus lebt über dem Ozean und nistet in den Coastal Bluffs. Entweder wird der Nistplatz ihr Primary, oder sie bekommen eine Ausnahme.
-- **Wanderer mit zwei Zuhause:** In der Regenzeit brütet der Parasaurolophus heute in Savanne und Delta, die Barsboldia in Tropen und Delta, der Iguanodon in Wald und Bergen. Jeder braucht ein Primary.
-- **Roamings:** Wie oft und wie weit darf ein Nomade von seiner Route abweichen?
-- **Small und Medium:** Wie werden sie auf der Karte markiert?
+- **Apex:** Zählen die 72 Stunden ab dem Schlüpfen oder ab Adult?
+- **Allesfresser:** Metriacanthosaurus (Aas und Pilze) und Microraptor (Aas, Insekten, Eier) stehen bei den Carnivoren.
+- **Territory-Größen:** Passen die Trabzeiten, oder soll die Größe anders bestimmt werden?

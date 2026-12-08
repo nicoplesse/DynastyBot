@@ -1,6 +1,6 @@
 # Eotriceratops
 
-**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
+**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Primary)
 **Rolle:** Apex-Pflanzenfresser
 **Rivale:** [Tyrannosaurus](tyrannosaurus.md)
 **Lebt wie:** ein Bison

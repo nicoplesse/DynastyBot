@@ -1,6 +1,6 @@
 # Miragaia
 
-**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet)
+**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Primary)
 **Rolle:** Pflanzenfresser, die Beute, die keiner will
 **Rivale:** [Allosaurus](allosaurus.md)
 **Gefahr:** die Clans des [Ceratosaurus](ceratosaurus.md) und hungrige [Giganotosaurus](giganotosaurus.md), aber nur, wenn sie an deinen Kopf kommen

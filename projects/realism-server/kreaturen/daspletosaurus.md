@@ -1,6 +1,6 @@
 # Daspletosaurus
 
-**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
+**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Primary, verlässt sie kaum)
 **Rolle:** Apex-Jäger
 **Rivale:** [Albertaceratops](albertaceratops.md)
 **Beute:** am liebsten [Albertaceratops](albertaceratops.md), am besten zu zweit. Allein [Citipati](citipati.md) und junge Albertaceratops

@@ -1,6 +1,6 @@
 # Utahraptor
 
-**Ökosysteme:** [Berge](../oekosysteme/berge.md) (Kerngebiet)
+**Ökosysteme:** [Berge](../oekosysteme/berge.md) (Primary)
 **Rolle:** Jäger
 **Beute:** am liebsten [Pachycephalosaurus](pachycephalosaurus.md), dazu [Tenontosaurus](tenontosaurus.md) auf den Bergwiesen, Kälber der [Yunnanosaurus](yunnanosaurus.md), [Camptosaurus](camptosaurus.md) und [Struthiomimus](struthiomimus.md) auf dem Durchzug
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md)
@@ -14,8 +14,8 @@
 
 ## Dein Revier
 
-- **Kerngebiet:** Steile Felshänge mit weitem Blick und ein Lager unter einem Felsüberhang. Hier bist du die meiste Zeit, und hier ziehen Weibchen ihre Jungen auf.
-- **Streifgebiet:** Es ist riesig und zieht sich an Graten, Felswänden und Talgründen entlang. Es überschneidet sich mit denen deiner Nachbarn, das Gebiet eines Männchens mit denen mehrerer Weibchen. Gemeinsame Wege nutzt ihr zu unterschiedlichen Zeiten, wie die Hauskatzen nach ihrem Fahrplan.
+- **Core Territory:** Steile Felshänge mit weitem Blick und ein Lager unter einem Felsüberhang. Hier bist du die meiste Zeit, und hier ziehen Weibchen ihre Jungen auf.
+- **Outer Territory:** Es ist riesig und zieht sich an Graten, Felswänden und Talgründen entlang. Es überschneidet sich mit denen deiner Nachbarn, das Gebiet eines Männchens mit denen mehrerer Weibchen. Gemeinsame Wege nutzt ihr zu unterschiedlichen Zeiten, wie die Hauskatzen nach ihrem Fahrplan.
 - **Markierstellen statt Treffpunkte:** Begegnen wollt ihr euch nicht. Auf Graten, an Pässen und am Fuß von Felswänden meldest du dich. Echte Schneeleoparden markieren dort Felsen und scharren Kratzstellen, oft an denselben Stellen wie ihre Nachbarn. Im Spiel rufst du. Wer dich hört, weicht aus.
 - **Am Riss bleiben:** Eine große Beute reicht dir für Tage. Du ruhst in der Nähe und frisst immer wieder, so wie ein Schneeleopard drei, vier Tage bei seinem Riss bleibt.
 - **Jagen allein:** Gejagt wird allein. Nur Mütter ziehen fast zwei Jahre mit ihren Jungen umher.

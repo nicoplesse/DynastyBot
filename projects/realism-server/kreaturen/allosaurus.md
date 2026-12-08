@@ -15,8 +15,8 @@
 
 ## Dein Revier
 
-- **Kerngebiet:** Der Cedrus Forest mit deinem Lager, deinen Lauerplätzen am Waldrand und an den Wasserläufen und den Stellen, an die du deine Beute bringst. Hier ziehen Weibchen ihre Jungen auf.
-- **Streifgebiet:** Es reicht vom Wald hinaus in die Savanne, so weit du jagst. Das Gebiet eines Männchens überschneidet sich mit denen mehrerer Weibchen. Andere Männchen duldest du nicht, und Weibchen halten Abstand zu anderen Weibchen, außer zu ihren Töchtern.
+- **Core Territory:** Der Cedrus Forest mit deinem Lager, deinen Lauerplätzen am Waldrand und an den Wasserläufen und den Stellen, an die du deine Beute bringst. Hier ziehen Weibchen ihre Jungen auf.
+- **Outer Territory:** Es reicht vom Wald hinaus in die Savanne, so weit du jagst. Das Gebiet eines Männchens überschneidet sich mit denen mehrerer Weibchen. Andere Männchen duldest du nicht, und Weibchen halten Abstand zu anderen Weibchen, außer zu ihren Töchtern.
 - **Rufe statt Treffpunkte:** Begegnen wollt ihr euch nicht. Du zeigst, dass das Revier besetzt ist. Leoparden setzen Duftmarken, kratzen an Bäumen und „sägen“: Ihr rauer, rhythmischer Ruf sagt den Nachbarn, wer hier lebt. Im Spiel rufst du an den Rändern deines Reviers. Wer dich hört, weicht aus.
 - **Jagen allein:** Gejagt wird allein. Nur Mütter ziehen ein bis anderthalb Jahre mit ihren Jungen umher.
 

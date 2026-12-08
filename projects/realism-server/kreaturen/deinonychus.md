@@ -1,6 +1,6 @@
 # Deinonychus
 
-**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
+**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Primary, verlässt sie kaum)
 **Rolle:** kleiner Jäger
 **Beute:** am liebsten [Psittacosaurus](psittacosaurus.md) und [Dryosaurus](dryosaurus.md), dazu die Nester der [Citipati](citipati.md) und Aas, das der Wüstenlöwe übrig lässt
 **Gefahr:** [Daspletosaurus](daspletosaurus.md), [Megalania](megalania.md)

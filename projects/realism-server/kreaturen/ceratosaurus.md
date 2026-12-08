@@ -1,6 +1,6 @@
 # Ceratosaurus
 
-**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet)
+**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Primary)
 **Rolle:** Jäger und Aasfresser
 **Konkurrent:** [Giganotosaurus](giganotosaurus.md), um Beute und Kadaver
 **Beute:** am liebsten [Parasaurolophus](parasaurolophus.md) und das ganze Jahr [Styracosaurus](styracosaurus.md), dazu [Struthiomimus](struthiomimus.md) und [Camptosaurus](camptosaurus.md) auf dem Durchzug, junge [Miragaia](miragaia.md) und die Kadaver der Gigas

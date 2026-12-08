@@ -1,6 +1,6 @@
 # Giganotosaurus
 
-**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet)
+**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Primary)
 **Rolle:** Apex-Jäger
 **Rivale:** [Argentinosaurus](argentinosaurus.md)
 **Beute:** allein am liebsten [Parasaurolophus](parasaurolophus.md), wenn die Herden in der Regenzeit in der Savanne brüten, und das ganze Jahr [Styracosaurus](styracosaurus.md). Zu zweit oder dritt subadulte und geschwächte Sauropoden ([Argentinosaurus](argentinosaurus.md), [Apatosaurus](apatosaurus.md)). [Miragaia](miragaia.md) nur, wenn der Hunger groß ist

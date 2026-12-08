@@ -1,6 +1,6 @@
 # Yutyrannus
 
-**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
+**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Primary)
 **Rolle:** Jäger im Rudel
 **Beute:** am liebsten [Tenontosaurus](tenontosaurus.md) und [Pachyrhinosaurus](pachyrhinosaurus.md), wie Wapiti und Moschusochse beim Wolf, dazu [Iguanodon](iguanodon.md) und [Parasaurolophus](parasaurolophus.md) auf dem Heimweg in der Kältezeit, Kälber und geschwächte [Eotriceratops](eotriceratops.md)
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md), er nimmt euch die Beute ab

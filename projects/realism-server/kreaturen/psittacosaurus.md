@@ -1,6 +1,6 @@
 # Psittacosaurus
 
-**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Kerngebiet, verlässt sie kaum)
+**Ökosysteme:** [Wüste](../oekosysteme/wueste.md) (Primary, verlässt sie kaum)
 **Rolle:** Kleintier (Pflanzenfresser)
 **Gefahr:** fast alle Jäger der Wüste, von oben der [Hatzegopteryx](hatzegopteryx.md)
 **Lebt wie:** ein Klippschliefer

@@ -1,6 +1,6 @@
 # Lambeosaurus
 
-**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Kerngebiet)
+**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Primary)
 **Rolle:** Pflanzenfresser
 **Gefahr:** [Torvosaurus](torvosaurus.md) und [Maip](maip.md)
 **Lebt wie:** offen

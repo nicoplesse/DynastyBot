@@ -1,6 +1,6 @@
 # <Kreatur>
 
-**Ökosysteme:** <Kerngebiet und weitere Ökosysteme>
+**Ökosysteme:** <Primary und eventuell Secondary, Nomaden: ihre Route>
 **Rolle:** <Apex-Jäger, Jäger, Apex-Pflanzenfresser, Pflanzenfresser, Kleintier …>
 **Rivale:** <falls es einen gibt>
 **Beute:** <bei Jägern: am liebsten …, dazu …, siehe [Nahrungskette](../nahrungskette.md)>

@@ -1,6 +1,6 @@
 # Suchomimus
 
-**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet, vor allem die Wasserarme von Twisted Forest)
+**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Primary, vor allem die Wasserarme von Twisted Forest)
 **Rolle:** Jäger
 **Beute:** am liebsten [Lurdusaurus](lurdusaurus.md) und [Kentrosaurus](kentrosaurus.md), wie Wasserschwein und Pekari beim Jaguar, dazu [Nasutoceratops](nasutoceratops.md) an den Sumpfrändern wie der Sumpfhirsch, Fisch und Kälber der [Barsboldia](barsboldia.md)
 **Gefahr:** [Tyrannotitan](tyrannotitan.md)

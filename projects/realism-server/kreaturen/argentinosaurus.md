@@ -1,6 +1,6 @@
 # Argentinosaurus
 
-**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet), zieht durch die [Wüste](../oekosysteme/wueste.md), Kinderstube in den [Tropen](../oekosysteme/tropisch.md)
+**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Primary), zieht durch die [Wüste](../oekosysteme/wueste.md), Kinderstube in den [Tropen](../oekosysteme/tropisch.md): Als Ausnahme nistest du dort
 **Rolle:** Apex-Pflanzenfresser und Wanderer
 **Rivale:** [Giganotosaurus](giganotosaurus.md)
 **Lebt wie:** ein Afrikanischer Elefant

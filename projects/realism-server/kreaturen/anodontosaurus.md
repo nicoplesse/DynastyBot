@@ -1,6 +1,6 @@
 # Anodontosaurus
 
-**Ökosysteme:** [Wald](../oekosysteme/wald.md) und [Berge](../oekosysteme/berge.md) (Kerngebiet)
+**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Primary) und [Berge](../oekosysteme/berge.md) (Secondary)
 **Rolle:** Pflanzenfresser
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md)
 **Lebt wie:** offen

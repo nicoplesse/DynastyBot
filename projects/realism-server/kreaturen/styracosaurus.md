@@ -1,6 +1,6 @@
 # Styracosaurus
 
-**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet)
+**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Primary)
 **Rolle:** Pflanzenfresser in Herden, die Beute der Savanne für das ganze Jahr
 **Gefahr:** [Giganotosaurus](giganotosaurus.md), die Clans des [Ceratosaurus](ceratosaurus.md), für Junge auch der [Pycnonemosaurus](pycnonemosaurus.md)
 **Lebt wie:** eine Rappenantilope

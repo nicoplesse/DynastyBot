@@ -1,6 +1,6 @@
 # Pycnonemosaurus
 
-**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Kerngebiet)
+**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Primary)
 **Rolle:** Jäger, der schnellste Sprinter der Savanne
 **Konkurrent:** [Ceratosaurus](ceratosaurus.md), sein Clan nimmt dir die Beute ab
 **Beute:** am liebsten [Struthiomimus](struthiomimus.md) und [Camptosaurus](camptosaurus.md) auf dem Durchzug, dazu Kälber des [Parasaurolophus](parasaurolophus.md) in der Regenzeit und junge [Styracosaurus](styracosaurus.md), siehe [Nahrungskette](../nahrungskette.md)
