@@ -5,12 +5,23 @@
 **Beute:** am liebsten [Tenontosaurus](tenontosaurus.md) im Rudel, dazu [Camptosaurus](camptosaurus.md) und [Struthiomimus](struthiomimus.md) auf dem Durchzug und in der Regenzeit junge [Iguanodon](iguanodon.md). Allein Kleintiere, Eier und den [Microraptor](microraptor.md), wenn er von den Bäumen herunterkommt. Dazu Aas an den Rissen der Großen, siehe [Nahrungskette](../nahrungskette.md)
 **Gefahr:** das Rudel des [Yutyrannus](yutyrannus.md), der [Achillobator](achillobator.md) und der [Tyrannosaurus](tyrannosaurus.md), für Jungtiere auch der [Hatzegopteryx](hatzegopteryx.md)
 **Lebt wie:** ein Kojote
+**Größenklasse:** Makrofauna
+**Ernährung:** Carnivore
+**Gebietsart:** Territorial (Core Territory Small, Outer Territory Medium), ein Einzelgänger ohne Revier ist Sedentary
+**Hunting:** Persistence Hunting, Tandem Hunting (als Paar), Mobbing (im Rudel), Scrounging
+**Prey:** Flighty
+**Schedule:** Diurnal, Crepuscular
 
 ## Werte: so soll er sich anfühlen
 
 - **Schwächer als Puma und Schneeleopard:** Kampfgewicht 1800 statt 2400, in den fünf Stufen `Alioramus.Core.CombatWeight` 300, 750, 1200, 1500, 1800 statt 300, 975, 1600, 2000, 2400. So bist du in keiner Stufe schwerer als ein Utahraptor. Jeder Biss des Utahraptor (2100) zählt gegen dich dann 1,17-fach, deiner gegen ihn 0,86-fach. Gegen den Achillobator (2800) steht es 1,56 zu 0,64. Mit den 2400 aus dem Spiel wärst du stärker als der Utahraptor. Das Leben bleibt bei 525, weniger als beim Utahraptor (550) und beim Achillobator (600).
 - **Der schnellste Läufer im Wald:** Sprint 1150, schneller als Achillobator (1050) und Utahraptor (1075). Weglaufen und Hetzen sind deine Stärke, nicht der Kampf.
 - **Ausdauer:** Du hetzt deine Beute müde, statt aus dem Hinterhalt zu springen.
+
+## Dein Revier
+
+- **Core Territory (Small):** Hier liegen euer Bau und eure Jungen. Hier duldet ihr nur das eigene Paar und Rudel.
+- **Outer Territory (Medium):** Darin jagt ihr. Fremde Paare duldet ihr nicht, Einzelgänger nur auf der Durchreise.
 
 ## Dein Rudel
 

@@ -4,6 +4,11 @@
 **Rolle:** Pflanzenfresser
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md)
 **Lebt wie:** offen
+**Größenklasse:** Makrofauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary
+**Prey:** Aggressive Defense
+**Schedule:** Diurnal, in der Kältezeit keiner
 
 ## Werte: so soll er sich anfühlen
 
@@ -12,7 +17,7 @@
 
 ## So funktionierst du am besten
 
-- **Kältezeit: Winterschlaf in der Höhle.** Du ziehst dich in eine Höhle zurück und schläfst, bis die Kälte vorbei ist. Wie das im Spiel funktioniert, ist noch offen.
+- **Kältezeit: Winterschlaf in der Höhle.** Du ziehst dich in eine Höhle zurück und schläfst, bis die Kälte vorbei ist. Du kommst nur kurz heraus, um zu fressen und zu trinken.
 - **Du bleibst.** Du bist kein Wanderer, Wald und Berge sind dein Zuhause.
 
 ## Hintergrund

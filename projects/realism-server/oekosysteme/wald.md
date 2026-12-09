@@ -35,6 +35,6 @@ Zwei große Wälder im Westen und Osten, verbunden durch die bewaldeten Hollow H
 
 **Rivalität:** Tyrannosaurus und Eotriceratops. Packt der Rex das Eo von hinten, hat das Eo ein Problem. Bekommt der Rex frontal die Hörner, kassiert er schweren Schaden.
 
-**Kältezeit:** die Zeit des Yutyrannus. Die Beute ist geschwächt, die Wanderer ziehen auf dem Heimweg durch, die Tenontosaurus-Herden stehen unten im Wald, nur die kältefesten Pachyrhinosaurus bleiben bei Kräften, und das Rudel jagt jetzt am erfolgreichsten.
+**Kältezeit:** die Zeit des Yutyrannus. Der Rex hält Winterruhe und jagt nicht. Die Beute ist geschwächt, die Wanderer ziehen auf dem Heimweg durch, die Tenontosaurus-Herden stehen unten im Wald, nur die kältefesten Pachyrhinosaurus bleiben bei Kräften, und das Rudel jagt jetzt am erfolgreichsten.
 
 **Wie im Yellowstone:** Der Rex ist der Grizzly, der Yutyrannus der Wolf, der Achillobator der Puma und der Alioramus der Kojote. Alle jagen den Tenontosaurus, den Hirsch des Waldes. Der Alioramus braucht dafür das Rudel, frisst die Reste der anderen und muss sich vor ihnen allen in Acht nehmen.

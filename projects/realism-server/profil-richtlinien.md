@@ -89,7 +89,7 @@ Ist eine Kreatur ausschließlich Herbivore, Piscivore oder Filterfeeder, sinkt i
 
 ## Gebietsarten
 
-Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der Jahreszeit ab, das steht dann im Profil.
+Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der Jahreszeit oder vom Geschlecht ab, das steht dann im Profil. Beim Tyrannosaurus sind die Männchen territorial, die Weibchen sesshaft.
 
 ### Territorial
 
@@ -101,7 +101,7 @@ Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der J
 - **Wo, ist frei.** Ein Core Territory der Größe Large ist auf der Karte klar eingezeichnet. Small und Medium suchst du dir selbst aus.
 - **Größen ohne Ortsvorgabe (vorläufig):** Gemessen wird, wie lange du im eigenen Trab quer durch dein Gebiet brauchst. Small etwa eine Minute, Medium etwa drei Minuten. Wer schneller ist, hat ein größeres Gebiet. Die Zeiten im Spiel ausprobieren.
 - **Small und Medium zeigen (Vorschlag):** Du kreist dein Gebiet auf einem Kartenausschnitt ein und stellst es in den Discord. Im Spiel rufst du, wenn du die Grenze überquerst, so wie der Achillobator an seinen Markierstellen.
-- **Heute territorial:** [Achillobator](kreaturen/achillobator.md), [Utahraptor](kreaturen/utahraptor.md) und [Allosaurus](kreaturen/allosaurus.md). Ihre Profile beschreiben Core und Outer Territory, die Größen fehlen noch.
+- **Wer territorial ist,** steht im Profil, zusammen mit den Größen von Core und Outer Territory.
 
 ### Sedentary
 
@@ -117,7 +117,7 @@ Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der J
 
 - **Ein Primary, manchmal ein Secondary.** Territoriale und sesshafte Kreaturen haben genau ein Primary. Manche haben dazu ein Secondary. Nomaden haben keins von beiden.
 - **Nur im Primary:** nisten, balzen und ein Territory beanspruchen.
-- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Tropeognathus lebt über dem Ozean und balzt und nistet in den Coastal Bluffs.
+- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Tropeognathus lebt über dem Ozean und balzt und nistet in den Coastal Bluffs. Der Hatzegopteryx hat sein Primary überall, wo er jagt.
 - **Varianten:** Jede Variante hat ihr eigenes Primary, so wie die drei des [Megalania](kreaturen/megalania.md).
 - **Im Profil:** „(Primary)“ und „(Secondary)“ stehen hinter dem Ökosystem. Das Wort Kerngebiet gibt es dafür nicht mehr.
 
@@ -175,16 +175,16 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 
 ## Vorschlag: Tags je Kreatur
 
-Abgeleitet aus Vorbild und Profil. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Die Schedules kommen aus den Dynasty-Profilen. *Kursiv* heißt: Der Schedule weicht von Dynasty ab, weil unser Profil oder das Vorbild es so sagt, oder Dynasty hat kein Profil. Deinosuchus und Sarcosuchus haben noch keine eigene Seite.
+Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Tabelle wird mitgezogen. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Die Schedules kommen aus den Dynasty-Profilen. *Kursiv* heißt: Der Schedule weicht von Dynasty ab, weil unser Profil oder das Vorbild es so sagt, oder Dynasty hat kein Profil. Deinosuchus und Sarcosuchus haben noch keine eigene Seite.
 
 | Kreatur | Hunting | Prey | Schedule |
 |---|---|---|---|
 | Achillobator | Ambush | Flighty | *Crepuscular, Nocturnal* |
 | Albertaceratops | | Aggressive Defense | Cathemeral |
-| Alioramus | Tandem Hunting (als Paar), Mobbing (im Rudel), Scrounging | Flighty | *Diurnal, Crepuscular* |
+| Alioramus | Persistence, Tandem Hunting (als Paar), Mobbing (im Rudel), Scrounging | Flighty | *Diurnal, Crepuscular* |
 | Allosaurus | Ambush | Flighty | *Crepuscular* |
 | Amargasaurus | | Cooperative Defense, Aggressive Defense (alte Bullen allein) | Diurnal |
-| Anodontosaurus | | Aggressive Defense | Diurnal |
+| Anodontosaurus | | Aggressive Defense | Diurnal, in der Kältezeit keiner |
 | Apatosaurus | | Aggressive Defense | Diurnal |
 | Argentinosaurus | | Aggressive Defense | Cathemeral |
 | Austroraptor | | Flighty | Cathemeral |
@@ -199,7 +199,7 @@ Abgeleitet aus Vorbild und Profil. Kurz steht Ambush für Ambush Predation und P
 | Dryosaurus | | Flighty | Cathemeral |
 | Eotriceratops | | Aggressive Defense, Cooperative Defense (Kühe mit Kälbern) | Diurnal |
 | Giganotosaurus | Ambush, Tandem Hunting und Mobbing (nur gegen Sauropoden) | Aggressive Defense | *Crepuscular, Nocturnal* |
-| Hatzegopteryx | Ambush | Aggressive Defense | Diurnal |
+| Hatzegopteryx | Ambush | Flighty | Diurnal |
 | Himalayasaurus | | Flighty | Cathemeral (Vorschlag) |
 | Iguanodon | | Cooperative Defense | Diurnal |
 | Kentrosaurus | | Cooperative Defense, Flighty (allein) | Cathemeral |
@@ -225,12 +225,12 @@ Abgeleitet aus Vorbild und Profil. Kurz steht Ambush für Ambush Predation und P
 | Struthiomimus | | Flighty | Cathemeral |
 | Styracosaurus | | Cooperative Defense, Flighty (vor dem Clan) | Cathemeral |
 | Suchomimus | Ambush | Aggressive Defense | Cathemeral |
-| Tenontosaurus | | Flighty | Cathemeral |
+| Tenontosaurus | | Flighty, Aggressive Defense (Kühe mit Kälbern) | Cathemeral |
 | Thalassodromeus | Mobbing (im Schwarm), Scrounging | Flighty | Diurnal |
 | Therizinosaurus | | Aggressive Defense | Nocturnal |
 | Torvosaurus | Mobbing, Persistence | Flighty | *Diurnal, Crepuscular* |
 | Tropeognathus | | Flighty | Cathemeral |
-| Tyrannosaurus | Ambush, Scrounging | Aggressive Defense | Cathemeral |
+| Tyrannosaurus | Ambush | Aggressive Defense | Cathemeral, in der Kältezeit keiner |
 | Tyrannotitan | Ambush | Aggressive Defense | Nocturnal |
 | Utahraptor | Ambush | Flighty | Cathemeral |
 | Yunnanosaurus | | Flighty, Cooperative Defense (für die Kälber) | Cathemeral |

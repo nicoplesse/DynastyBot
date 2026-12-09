@@ -4,6 +4,11 @@
 **Rolle:** großer Pflanzenfresser in Herden
 **Gefahr:** das Rudel des [Yutyrannus](yutyrannus.md), der [Tyrannosaurus](tyrannosaurus.md), für Kälber auch der [Achillobator](achillobator.md)
 **Lebt wie:** ein Moschusochse
+**Größenklasse:** Megafauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary
+**Prey:** Cooperative Defense, Aggressive Defense
+**Schedule:** Diurnal
 
 ## Werte: so soll er sich anfühlen
 
