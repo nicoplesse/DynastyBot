@@ -30,7 +30,8 @@
 ## Dein Revier
 
 - **Nur Männchen haben ein Revier.** Weibchen sind sesshaft und ziehen durch Wald und Berge.
-- **Core und Outer sind dasselbe Gebiet.** Es ist groß und wird auf der Karte eingezeichnet. Darin duldest du kein anderes Männchen, Weibchen schon.
+- **Core und Outer sind dasselbe Gebiet.** Es ist groß und steht auf einer eigenen Karte für die Rex-Reviere. Diese Karte ist noch offen.
+- **Nur Weibchen.** Von anderen Rex duldest du in deinem Revier nur Weibchen.
 
 ## Jahreszeiten
 

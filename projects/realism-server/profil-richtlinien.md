@@ -2,6 +2,8 @@
 
 Die festen Begriffe für jedes Profil. Jede Kreatur bekommt eine Größenklasse, eine Ernährung und eine Gebietsart. Die Spitzen jedes Ökosystems sind dazu Apex. Diese vier Dinge hängen nicht voneinander ab. Dazu kommen Tags für Jagd und Verteidigung, ein Schedule und das Verhalten in den Seasons.
 
+**Dynasty ist nur eine grobe Referenz.** Wir übernehmen nichts einfach aus den Dynasty-Profilen und -Karten. Entscheidend sind die Vorbilder und Profile auf unserem Server.
+
 ## Größenklassen und Wachstum
 
 - **Sechs Größenklassen.** Die Klasse legt fest, wie lange eine Kreatur vom Hatchling über Juvenile und Adolescent bis Subadult braucht. Diese Zeit heißt hier A.
@@ -109,15 +111,16 @@ Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der J
 ### Nomadic
 
 - **Feste Routen.** Ein Nomade hat immer klare Migrationsrouten. Sie müssen eingehalten werden, bis auf einzelne Roamings.
+- **Die Migrationskarte** mit allen Routen ist noch offen. Bis dahin steht in den Profilen keine Route.
 - **Kein Primary, kein Secondary.** Solange ein Tier nomadisch ist, hat es weder Primary noch Secondary. Wo es nistet und balzt, steht in seinem Profil.
-- **Nomaden auf Zeit.** Die Gebietsart kann mit der Season wechseln. Die Wege auf der Karte sind kurz: Der Iguanodon zieht nur in der Trockenzeit seine Route und ist in der Regen- und Kältezeit sesshaft zu Hause, mit Wald und Bergen als Primary.
+- **Nomaden auf Zeit.** Die Gebietsart kann mit der Season wechseln. Der Iguanodon ist in der Regenzeit sesshaft und brütet zu Hause, in der Trocken- und Kältezeit zieht er als Nomade.
 - **Heute nomadisch:** die fünf Wanderer (Parasaurolophus, Barsboldia, Iguanodon, Camptosaurus, Struthiomimus). In der Regenzeit sind sie in ihrem Zuhause und brüten dort. Dazu der [Megalodon](kreaturen/megalodon.md), der in der Kältezeit ins Brackwasser zieht.
 
 ## Ökosysteme: Primary und Secondary
 
 - **Ein Primary, manchmal ein Secondary.** Territoriale und sesshafte Kreaturen haben genau ein Primary. Manche haben dazu ein Secondary. Nomaden haben keins von beiden.
 - **Nur im Primary:** nisten, balzen und ein Territory beanspruchen.
-- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Tropeognathus lebt über dem Ozean und balzt und nistet in den Coastal Bluffs. Der Hatzegopteryx hat sein Primary überall, wo er jagt, der Iguanodon in Wald und Bergen.
+- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Tropeognathus lebt über dem Ozean und balzt und nistet in den Coastal Bluffs. Der Hatzegopteryx hat sein Primary überall, wo er jagt.
 - **Varianten:** Jede Variante hat ihr eigenes Primary, so wie die drei des [Megalania](kreaturen/megalania.md).
 - **Im Profil:** „(Primary)“ und „(Secondary)“ stehen hinter dem Ökosystem. Das Wort Kerngebiet gibt es dafür nicht mehr.
 
@@ -160,7 +163,7 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 - **Außerhalb des Schedules** fährt jedes Tier seine Aktivitäten auf ein Minimum herunter.
 - **Gejagt wird nur im aktiven Schedule.**
 - **Zwei Schedules sind erwünscht.** Wer in der Dämmerung und nachts unterwegs ist, bekommt Crepuscular und Nocturnal, so wie Deinosuchus und Sarcosuchus.
-- **Grundlage:** Der Schedule richtet sich nach Vorbild und Profil.
+- **Grundlage:** Der Schedule richtet sich nach dem Vorbild auf unserem Server. Was Dynasty sagt, zählt dafür nicht.
 
 ## Seasons
 
@@ -168,14 +171,14 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 |---|---|
 | **Rainy Season** (Regenzeit) | Jeder Wanderer ist in seinem eigenen Ökosystem zu Hause und brütet dort. |
 | **Dry Season** (Trockenzeit) | Das Futter wird knapp. Die Wanderer ziehen auf Futtersuche über die Karte, nur nicht in die Wüste. Das Wasser wird knapp, an den Wasserstellen wird es gefährlich. |
-| **Cold Season** (Kältezeit) | Die Wanderer kehren nach Hause zurück. Die Wege auf der Karte sind kurz, der Iguanodon ist zur Kältezeit schon wieder daheim. |
+| **Cold Season** (Kältezeit) | Die Wanderer ziehen zurück nach Hause und suchen unterwegs Schutz vor der Kälte. |
 
 - **Jedes Biom ist anders.** Wie ein Tier auf eine Season reagiert, hängt von seinem Biom ab und steht in seinem Profil.
 - **Andere Tags je Season.** Ein Profil kann für eine Season andere Tags oder einen anderen Schedule nennen. Heute schon: Der Anodontosaurus hält in der Kältezeit Winterschlaf, der Giganotosaurus lauert in der Trockenzeit an den Wasserstellen.
 
 ## Vorschlag: Tags je Kreatur
 
-Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Tabelle wird mitgezogen. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Deinosuchus und Sarcosuchus haben noch keine eigene Seite.
+Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Tabelle wird mitgezogen. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Deinosuchus und Sarcosuchus haben noch keine eigene Seite. Ein Teil der Schedules kam anfangs aus den Dynasty-Profilen. In jeder Ökosystem-Runde wird er nach dem Vorbild neu geprüft.
 
 | Kreatur | Hunting | Prey | Schedule |
 |---|---|---|---|
@@ -227,7 +230,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Suchomimus | Ambush | Aggressive Defense | Cathemeral |
 | Tenontosaurus | | Flighty, Aggressive Defense (Kühe mit Kälbern) | Cathemeral |
 | Thalassodromeus | Mobbing (im Schwarm), Scrounging | Flighty | Diurnal |
-| Therizinosaurus | | Aggressive Defense | Nocturnal |
+| Therizinosaurus | | Aggressive Defense | Diurnal |
 | Torvosaurus | Mobbing, Persistence | Flighty | Diurnal, Crepuscular |
 | Tropeognathus | | Flighty | Cathemeral |
 | Tyrannosaurus | Ambush | Aggressive Defense | Cathemeral, in der Kältezeit keiner |

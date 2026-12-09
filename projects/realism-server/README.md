@@ -5,6 +5,7 @@ Ideen und Vorlagen für einen eigenen Path-of-Titans-Realism-Server.
 ## Grundidee
 
 - **Werte statt Text.** Die Werte jeder Kreatur (Schaden, Tempo, Schwimmen …) werden so angepasst, dass sie sich von selbst richtig anfühlt. Das Profil muss dann wenig erklären.
+- **Dynasty nur als grobe Referenz.** Wir übernehmen nichts einfach aus den Dynasty-Profilen und -Karten. Entscheidend sind die Vorbilder und Profile auf unserem Server.
 - **Kurze Profile als Leitfaden.** Die richtige Lebensweise erkennst du daran, dass sie so am besten funktioniert.
 - **Feste Begriffe.** Größenklassen, Wachstum, Ernährung, Apex, Gebietsarten, Primary und Secondary, Hunting- und Prey-Tags, Schedules und Seasons stehen in den [Profil-Richtlinien](profil-richtlinien.md).
 - **Ökosysteme statt POI-Listen.** Die Karte (Riparia) ist in Ökosysteme aufgeteilt. Jede Kreatur bekommt ihre Ökosysteme und weiß damit sofort: Dort gehöre ich hin, dort bleibe ich.

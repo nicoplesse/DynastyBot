@@ -9,7 +9,7 @@
 **Apex:** in den Bergen
 **Gebietsart:** Sedentary
 **Prey:** Aggressive Defense
-**Schedule:** Nocturnal
+**Schedule:** Diurnal
 
 ## Werte: so soll er sich anfühlen
 
