@@ -1,6 +1,6 @@
 # Sarcosuchus
 
-**Ökosysteme:** Süßwasser (Primary): die Flüsse und Seen im Wald (Redwoods, Hollow Hills, Wollemi Forest) und in der Savanne (Black Fern Hills)
+**Ökosysteme:** Süßwasser (Primary): überall, am liebsten dort, wo man dich nicht sieht
 **Rolle:** Lauerer, wandert an Land von Tümpel zu Tümpel
 **Beute:** am liebsten Fisch, dazu alles, was zum Trinken ans Wasser kommt: Jungtiere, in der Trockenzeit auch die Wanderer an den letzten Tümpeln. Dazu Aas
 **Lebt wie:** ein Sumpfkrokodil
@@ -19,7 +19,7 @@
 
 ## So funktionierst du am besten
 
-- **Lauern am Ufer.** Du liegst im flachen Wasser der Flüsse und Seen und packst, was zum Trinken kommt.
+- **Lauern, wo dich keiner sieht.** Du kannst überall im Süßwasser leben. Am liebsten liegst du dort, wo man dich nicht sieht: an zugewachsenen Ufern und in trübem, schattigem Wasser. Von dort packst du, was zum Trinken kommt.
 - **In der Dämmerung und nachts.** Dann jagst du. Am Tag wärmst du dich am Ufer auf.
 - **In der Trockenzeit über Land.** Trocknet dein Tümpel aus, wanderst du über Land zum nächsten Wasser. Das ist gefährlich, denn an Land bist du Beute.
 - **Allein, aber an den letzten Tümpeln zusammen.** Ihr lebt jeder für sich. In der Trockenzeit drängen sich viele von euch am letzten Wasser.
