@@ -5,6 +5,9 @@
 **Konkurrent:** in der Wüste der [Daspletosaurus](daspletosaurus.md), im Delta die Teufel ([Metriacanthosaurus](metriacanthosaurus.md)), in der Savanne die Clans der [Ceratosaurus](ceratosaurus.md), vor allem an Kadavern
 **Beute:** je nach Variante, Aas frisst jede
 **Lebt wie:** ein Perentie in der Wüste, ein Komodowaran in Delta und Savanne, ein Papuawaran in den Tropen
+**Größenklasse:** Makrofauna
+**Ernährung:** Carnivore
+**Tags:** je nach Variante, siehe die Abschnitte der Varianten
 
 Eine Art, drei Varianten. Jede hat ihr eigenes Revier und lebt wie ein anderer Waran.
 
@@ -57,6 +60,12 @@ Welche Unterart zu welcher Variante passt, ist ebenfalls ein Vorschlag.
 - **Am Kadaver die Größten zuerst.** Hat einer von euch große Beute gemacht, kommen bald andere dazu. Die Größten fressen zuerst. Die Kleinen warten oder holen sich Stücke vom Rand.
 
 ## Baumdrache: die Tropen
+
+- **Primary:** Tropisch
+- **Gebietsart:** Sedentary
+- **Hunting:** Ambush Predation, Scrounging
+- **Prey:** Flighty
+- **Schedule:** Diurnal
 
 - **Dein Revier ist der Twisted Forest.** Die Stämme über den Wasserarmen, Roots Pond und die Sumpfränder.
 - **Oben warten, unten zuschlagen.** Du hängst reglos am Stamm über dem Wasser oder einem Wildwechsel. Kommt etwas unter dir vorbei, bist du schnell unten: Kälber der Barsboldia, junge Kentrosaurus und Nasutoceratops, Struthiomimus und Camptosaurus, die die Wasserarme queren, und junge Sauropoden, die vom Vulkan herunterkommen.

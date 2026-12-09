@@ -5,6 +5,11 @@
 **Gefahr:** [Suchomimus](suchomimus.md), [Tyrannotitan](tyrannotitan.md)
 **Lebt wie:** ein Sumpfhirsch im Pantanal
 **Mod:** Nasutoceratops (Werte mit `EANasuto.`)
+**Größenklasse:** Makrofauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary
+**Prey:** Aggressive Defense
+**Schedule:** Crepuscular
 
 ## Werte: so soll er sich anfühlen
 

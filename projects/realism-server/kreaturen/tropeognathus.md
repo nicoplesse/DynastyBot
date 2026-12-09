@@ -1,10 +1,15 @@
 # Tropeognathus
 
-**Ökosysteme:** der Himmel über dem Ozean (Kelp Vale, Abyssal Depths, Stonebed Shoal). Er landet nur in Coastal Bluffs ([Tropisch](../oekosysteme/tropisch.md)), um zu balzen und zu nisten
+**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Primary, nur Coastal Bluffs: Dort balzt und nistet er) und der Himmel über dem Ozean (Secondary: Kelp Vale, Abyssal Depths, Stonebed Shoal)
 **Rolle:** Flieger über dem Meer, Fischjäger
 **Beute:** Fisch an der Meeresoberfläche
 **Gefahr:** [Tylosaurus](../README.md#wasser-kreaturen) an der Wasseroberfläche, vor allem für die Jungen (Vorschlag)
 **Lebt wie:** ein Albatros
+**Größenklasse:** Mesofauna
+**Ernährung:** Piscivore
+**Gebietsart:** Sedentary
+**Prey:** Flighty
+**Schedule:** Cathemeral
 
 ## Werte: so soll er sich anfühlen
 

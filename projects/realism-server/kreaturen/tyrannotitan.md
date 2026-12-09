@@ -6,6 +6,13 @@
 **Beute:** am liebsten [Lurdusaurus](lurdusaurus.md), dazu [Nasutoceratops](nasutoceratops.md), junge Sauropoden, [Barsboldia](barsboldia.md) in der Regenzeit, Wanderer, die die Wasserarme queren, und Kälber des [Himalayasaurus](himalayasaurus.md) an den Stränden
 **Gefahr:** im Wasser zwischen den Inseln der [Tylosaurus](../README.md#wasser-kreaturen)
 **Lebt wie:** ein Eisbär
+**Größenklasse:** Gigafauna
+**Ernährung:** Carnivore
+**Apex:** in den Tropen
+**Gebietsart:** Sedentary
+**Hunting:** Ambush Predation
+**Prey:** Aggressive Defense
+**Schedule:** Cathemeral
 
 ## Werte: so soll er sich anfühlen
 
@@ -14,7 +21,7 @@
 
 ## So funktionierst du am besten
 
-- **Die Inseln sind dein Revier.** Zwischen Volcano Islands, Palm Islands, Coastal Bluffs und Twisted Forest schwimmst du, statt außen herumzulaufen.
+- **Die Inseln sind dein Zuhause.** Zwischen Volcano Islands, Palm Islands, Coastal Bluffs und Twisted Forest schwimmst du, statt außen herumzulaufen.
 - **Du jagst am Wasser.** Wie der Eisbär an der Eiskante lauerst du am Ufer und packst, was ans Wasser kommt oder aus ihm steigt.
 - **Wenn die Paras durchziehen, ist deine große Zeit.** Die Herde muss durch Twisted Forest und ans Wasser.
 - **Junge Sauropoden sind deine Beute.** Wenn sie vom Vulkan herunterkommen, bleiben sie bis Subadult in den Tropen. An den Gipfel selbst kommst du nicht.

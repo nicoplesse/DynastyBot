@@ -74,7 +74,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Hatzegopteryx](kreaturen/hatzegopteryx.md) | Wald, Berge, Savanne, Wüste | Flieger, Greifvogel, duldet keinen anderen Flieger | Steinadler |
 | [Microraptor](kreaturen/microraptor.md) | Wald, in den Baumkronen | Gleiter, Kleintier und Aasfresser, Späher der Großen | Gleithörnchen |
 | [Tyrannotitan](kreaturen/tyrannotitan.md) | Tropisch | Apex-Jäger | Eisbär |
-| [Stegosaurus](kreaturen/stegosaurus.md) | Tropisch | Apex-Pflanzenfresser | offen |
+| [Stegosaurus](kreaturen/stegosaurus.md) | Tropisch | Apex-Pflanzenfresser | Panzernashorn |
 | [Suchomimus](kreaturen/suchomimus.md) | Tropisch | Jäger | Jaguar |
 | [Lurdusaurus](kreaturen/lurdusaurus.md) | Tropisch | Pflanzenfresser | Wasserschwein (Capybara) |
 | [Kentrosaurus](kreaturen/kentrosaurus.md) | Tropisch | Pflanzenfresser in großen Herden | Weißbartpekari |

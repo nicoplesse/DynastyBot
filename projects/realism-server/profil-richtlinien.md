@@ -120,7 +120,7 @@ Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der J
 
 - **Ein Primary, manchmal ein Secondary.** Territoriale und sesshafte Kreaturen haben genau ein Primary. Manche haben dazu ein Secondary. Nomaden haben keins von beiden.
 - **Nur im Primary:** nisten, balzen und ein Territory beanspruchen.
-- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Tropeognathus lebt über dem Ozean und balzt und nistet in den Coastal Bluffs. Der Hatzegopteryx hat sein Primary überall, wo er jagt.
+- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Hatzegopteryx hat sein Primary überall, wo er jagt.
 - **Varianten:** Jede Variante hat ihr eigenes Primary, so wie die drei des [Megalania](kreaturen/megalania.md).
 - **Im Profil:** „(Primary)“ und „(Secondary)“ stehen hinter dem Ökosystem. Das Wort Kerngebiet gibt es dafür nicht mehr.
 
@@ -191,11 +191,11 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Apatosaurus | | Aggressive Defense | Diurnal |
 | Argentinosaurus | | Aggressive Defense | Cathemeral |
 | Austroraptor | | Flighty | Cathemeral |
-| Barsboldia | | Cooperative Defense, Aggressive Defense | Diurnal |
+| Barsboldia | | Cooperative Defense, Aggressive Defense | Crepuscular, Nocturnal |
 | Camptosaurus | | Flighty | Nocturnal |
 | Ceratosaurus | Mobbing, Persistence, Scrounging | Flighty | Crepuscular, Nocturnal |
 | Citipati | | Flighty | Diurnal |
-| Concavenator | Mobbing | Flighty | Cathemeral |
+| Concavenator | Tandem Hunting (als Paar), Mobbing (als Familie) | Flighty | Diurnal |
 | Daspletosaurus | Ambush, Tandem Hunting | Aggressive Defense | Crepuscular, Nocturnal |
 | Deinonychus | Tandem Hunting, Mobbing (als Familie) | Flighty | Crepuscular, Nocturnal |
 | Deinosuchus | Ambush | Aggressive Defense | Crepuscular, Nocturnal |
@@ -205,11 +205,11 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Hatzegopteryx | Ambush | Flighty | Diurnal |
 | Himalayasaurus | | Flighty | Cathemeral (Vorschlag) |
 | Iguanodon | | Cooperative Defense | Cathemeral |
-| Kentrosaurus | | Cooperative Defense, Flighty (allein) | Cathemeral |
+| Kentrosaurus | | Cooperative Defense, Flighty (allein) | Diurnal |
 | Lambeosaurus | | Flighty | Diurnal |
-| Lurdusaurus | | Flighty | Cathemeral |
+| Lurdusaurus | | Flighty | Crepuscular |
 | Maip | Persistence, Tandem Hunting, Mobbing (zu dritt) | Flighty | Nocturnal |
-| Megalania | Ambush, der Komodo-Drache dazu Persistence und Scrounging | Flighty | Diurnal |
+| Megalania | Baumdrache: Ambush, Scrounging. Komodo-Drache: Ambush, Persistence, Scrounging. Wüstendrache: Ambush | Flighty | Diurnal |
 | Megalodon | Ambush | Aggressive Defense | Cathemeral (Vorschlag) |
 | Metriacanthosaurus | Persistence, Scrounging | Flighty | Nocturnal |
 | Microraptor | Scrounging | Flighty | Crepuscular, Nocturnal |
@@ -220,27 +220,27 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Parasaurolophus | | Flighty | Diurnal |
 | Psittacosaurus | | Flighty | Diurnal |
 | Pycnonemosaurus | Ambush, Tandem Hunting und Mobbing (Männchen) | Flighty | Diurnal |
-| Quetzalcoatlus | Scrounging | Flighty | Cathemeral |
+| Quetzalcoatlus | Ambush, Scrounging | Flighty | Diurnal |
 | Rhamphorhynchus | | Flighty | Cathemeral |
 | Sarcosuchus | Ambush | Flighty (an Land) | Crepuscular, Nocturnal |
 | Spinosaurus | Ambush | Aggressive Defense | Cathemeral |
-| Stegosaurus | | Aggressive Defense | Cathemeral |
+| Stegosaurus | | Aggressive Defense | Crepuscular, Nocturnal |
 | Struthiomimus | | Flighty | Cathemeral |
 | Styracosaurus | | Cooperative Defense, Flighty (vor dem Clan) | Cathemeral |
-| Suchomimus | Ambush | Aggressive Defense | Cathemeral |
+| Suchomimus | Ambush | Flighty | Crepuscular, Nocturnal |
 | Tenontosaurus | | Flighty, Aggressive Defense (Kühe mit Kälbern) | Crepuscular |
 | Thalassodromeus | Mobbing (im Schwarm), Scrounging | Flighty | Diurnal |
 | Therizinosaurus | | Aggressive Defense | Diurnal |
 | Torvosaurus | Mobbing, Persistence | Flighty | Diurnal, Crepuscular |
 | Tropeognathus | | Flighty | Cathemeral |
 | Tyrannosaurus | Ambush | Aggressive Defense | Cathemeral, in der Kältezeit keiner |
-| Tyrannotitan | Ambush | Aggressive Defense | Nocturnal |
+| Tyrannotitan | Ambush | Aggressive Defense | Cathemeral |
 | Utahraptor | Ambush | Flighty | Crepuscular |
 | Yunnanosaurus | | Flighty, Cooperative Defense (für die Kälber) | Crepuscular |
 | Yutyrannus | Mobbing, Persistence | Flighty | Crepuscular, Nocturnal |
 
 - **Hyper-aggressive Defense** hat noch kein Profil. Am nächsten liegt der Deinocheirus, das Flusspferd im Brackwasser.
-- **Barsboldia:** Diurnal, denn der Maip jagt Herdentiere, „die nachts ruhen“.
+- **Barsboldia:** Crepuscular und Nocturnal wie der Kaffernbüffel. Das Profil des Maip, der Herden jagt, „die nachts ruhen“, wird in der Delta-Runde angepasst.
 
 ## Im Profil (Vorschlag)
 

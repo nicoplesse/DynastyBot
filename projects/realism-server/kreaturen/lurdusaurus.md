@@ -4,6 +4,11 @@
 **Rolle:** Pflanzenfresser
 **Gefahr:** [Suchomimus](suchomimus.md), [Tyrannotitan](tyrannotitan.md)
 **Lebt wie:** ein Wasserschwein (Capybara)
+**Größenklasse:** Makrofauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary
+**Prey:** Flighty
+**Schedule:** Crepuscular
 
 ## Werte: so soll er sich anfühlen
 
