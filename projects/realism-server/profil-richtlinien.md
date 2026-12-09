@@ -77,6 +77,7 @@ Ist eine Kreatur ausschließlich Herbivore, Piscivore oder Filterfeeder, sinkt i
 
 - **Schneller wachsen:** Herbivoren, Piscivoren und Filterfeeder wachsen 20 % schneller, siehe oben.
 - **Piscivoren heute:** [Tropeognathus](kreaturen/tropeognathus.md), [Himalayasaurus](kreaturen/himalayasaurus.md), [Rhamphorhynchus](kreaturen/rhamphorhynchus.md) und [Austroraptor](kreaturen/austroraptor.md).
+- **Keine Allesfresser.** Wer neben Fleisch auch Pilze oder Insekten frisst, ist Carnivore, so wie Metriacanthosaurus und Microraptor.
 - **Fischer, die auch Spieler jagen, sind Carnivoren:** Der [Thalassodromeus](kreaturen/thalassodromeus.md) jagt den Rhamphorhynchus, der [Concavenator](kreaturen/concavenator.md) junge Lurdusaurus und Kentrosaurus. Ebenso [Suchomimus](kreaturen/suchomimus.md) und [Spinosaurus](kreaturen/spinosaurus.md).
 
 ## Ecosystem-Rolle: Apex
@@ -98,7 +99,7 @@ Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der J
 - **Was geduldet wird, steht im Profil.** Jedes Profil sagt, wen du im Core Territory duldest und wen im Outer Territory.
 - **Nur im Primary** beanspruchst du ein Territory.
 - **Wo, ist frei.** Ein Core Territory der Größe Large ist auf der Karte klar eingezeichnet. Small und Medium suchst du dir selbst aus.
-- **Größen ohne Ortsvorgabe (Vorschlag):** Gemessen wird, wie lange du im eigenen Trab quer durch dein Gebiet brauchst. Small etwa eine Minute, Medium etwa drei Minuten. Wer schneller ist, hat ein größeres Gebiet. Die Zeiten im Spiel ausprobieren.
+- **Größen ohne Ortsvorgabe (vorläufig):** Gemessen wird, wie lange du im eigenen Trab quer durch dein Gebiet brauchst. Small etwa eine Minute, Medium etwa drei Minuten. Wer schneller ist, hat ein größeres Gebiet. Die Zeiten im Spiel ausprobieren.
 - **Small und Medium zeigen (Vorschlag):** Du kreist dein Gebiet auf einem Kartenausschnitt ein und stellst es in den Discord. Im Spiel rufst du, wenn du die Grenze überquerst, so wie der Achillobator an seinen Markierstellen.
 - **Heute territorial:** [Achillobator](kreaturen/achillobator.md), [Utahraptor](kreaturen/utahraptor.md) und [Allosaurus](kreaturen/allosaurus.md). Ihre Profile beschreiben Core und Outer Territory, die Größen fehlen noch.
 
@@ -128,9 +129,11 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 |---|---|---|
 | **Persistence Hunting** | Jäger, die ihre Beute meist ausbluten lassen oder bis zur Erschöpfung hetzen | |
 | **Ambush Predation** | Jäger, die warten oder leise umherziehen und mit einem tödlichen Angriff töten | |
-| **Mobbing** | Jäger, die in größeren Gruppen jagen | Nur sie dürfen mit ihrer Gruppe jagen. Alle anderen jagen allein. |
+| **Tandem Hunting** | Jäger, die zu zweit jagen, als Paar oder mit einem festen Partner | Sie dürfen zu zweit jagen und sich zu zweit verteidigen. |
+| **Mobbing** | Jäger, die in größeren Gruppen ab drei Tieren jagen | Nur sie dürfen mit ihrer Gruppe jagen. Mit ihrer Gruppe dürfen sie sich auch verteidigen. |
 | **Scrounging** | Tiere, die anderen die Beute stehlen | Sie dürfen Beute stehlen, ohne zu challengen. |
 
+- **Ohne Tandem Hunting oder Mobbing** jagt ein Tier allein.
 - **Piscivoren** jagen keine Spieler und haben darum keinen Hunting-Tag.
 
 ## Prey-Tags
@@ -142,7 +145,8 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 | **Aggressive Defense** | Tiere, die sich angriffslustig verteidigen und selten fliehen | Sie verteidigen sich aktiv und stark und fliehen nicht. |
 | **Hyper-aggressive Defense** | extrem aggressive Tiere wie das Flusspferd | Sie dürfen das Aufgeben eines Jägers ignorieren und weiter angreifen. |
 
-- **Auch Jäger haben Prey-Tags (Vorschlag).** Wer kleiner ist, flieht vor den Großen, ein Rudel verteidigt sich gemeinsam.
+- **Auch Jäger haben Prey-Tags (Vorschlag).** Wer kleiner ist, flieht vor den Großen.
+- **Jäger in Gruppen:** Wer Tandem Hunting oder Mobbing hat, verteidigt sich mit seiner Gruppe und braucht dafür keine Cooperative Defense. Sein Prey-Tag gilt, wenn er allein ist.
 
 ## Schedules
 
@@ -155,7 +159,7 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 
 - **Außerhalb des Schedules** fährt jedes Tier seine Aktivitäten auf ein Minimum herunter.
 - **Gejagt wird nur im aktiven Schedule.**
-- **Zwei Schedules (Vorschlag):** Wer in der Dämmerung und nachts unterwegs ist, bekommt Crepuscular und Nocturnal.
+- **Zwei Schedules sind erwünscht.** Wer in der Dämmerung und nachts unterwegs ist, bekommt Crepuscular und Nocturnal, so wie Deinosuchus und Sarcosuchus.
 - **Grundlage:** Die Dynasty-Profile nennen für jedes Playable Diurnal, Nocturnal oder Cathemeral. Sagt unser Profil etwas anderes, gilt unser Profil.
 
 ## Seasons
@@ -171,13 +175,13 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 
 ## Vorschlag: Tags je Kreatur
 
-Abgeleitet aus Vorbild und Profil. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Die Schedules kommen aus den Dynasty-Profilen. *Kursiv* heißt: Der Schedule kommt aus unserem Profil, weil es etwas anderes sagt oder weil Dynasty kein Profil hat.
+Abgeleitet aus Vorbild und Profil. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Die Schedules kommen aus den Dynasty-Profilen. *Kursiv* heißt: Der Schedule weicht von Dynasty ab, weil unser Profil oder das Vorbild es so sagt, oder Dynasty hat kein Profil. Deinosuchus und Sarcosuchus haben noch keine eigene Seite.
 
 | Kreatur | Hunting | Prey | Schedule |
 |---|---|---|---|
-| Achillobator | Ambush | Flighty | Nocturnal |
+| Achillobator | Ambush | Flighty | *Crepuscular, Nocturnal* |
 | Albertaceratops | | Aggressive Defense | Cathemeral |
-| Alioramus | Mobbing (im Rudel), Scrounging | Flighty | Diurnal |
+| Alioramus | Tandem Hunting (als Paar), Mobbing (im Rudel), Scrounging | Flighty | *Diurnal, Crepuscular* |
 | Allosaurus | Ambush | Flighty | *Crepuscular* |
 | Amargasaurus | | Cooperative Defense, Aggressive Defense (alte Bullen allein) | Diurnal |
 | Anodontosaurus | | Aggressive Defense | Diurnal |
@@ -186,21 +190,22 @@ Abgeleitet aus Vorbild und Profil. Kurz steht Ambush für Ambush Predation und P
 | Austroraptor | | Flighty | Cathemeral |
 | Barsboldia | | Cooperative Defense, Aggressive Defense | *Diurnal* |
 | Camptosaurus | | Flighty | Nocturnal |
-| Ceratosaurus | Mobbing, Persistence, Scrounging | Cooperative Defense | Nocturnal |
+| Ceratosaurus | Mobbing, Persistence, Scrounging | Flighty | *Crepuscular, Nocturnal* |
 | Citipati | | Flighty | Diurnal |
-| Concavenator | Mobbing | Cooperative Defense | Cathemeral |
-| Daspletosaurus | Ambush, Mobbing (zu zweit) | Aggressive Defense | *Crepuscular, Nocturnal* |
-| Deinonychus | Mobbing (zu zweit oder als Familie) | Flighty | *Crepuscular, Nocturnal* |
+| Concavenator | Mobbing | Flighty | Cathemeral |
+| Daspletosaurus | Ambush, Tandem Hunting | Aggressive Defense | *Crepuscular, Nocturnal* |
+| Deinonychus | Tandem Hunting, Mobbing (als Familie) | Flighty | *Crepuscular, Nocturnal* |
+| Deinosuchus | Ambush | Aggressive Defense | *Crepuscular, Nocturnal* |
 | Dryosaurus | | Flighty | Cathemeral |
 | Eotriceratops | | Aggressive Defense, Cooperative Defense (Kühe mit Kälbern) | Diurnal |
-| Giganotosaurus | Ambush, Mobbing (nur gegen Sauropoden) | Aggressive Defense | *Crepuscular, Nocturnal* |
+| Giganotosaurus | Ambush, Tandem Hunting und Mobbing (nur gegen Sauropoden) | Aggressive Defense | *Crepuscular, Nocturnal* |
 | Hatzegopteryx | Ambush | Aggressive Defense | Diurnal |
 | Himalayasaurus | | Flighty | Cathemeral (Vorschlag) |
 | Iguanodon | | Cooperative Defense | Diurnal |
 | Kentrosaurus | | Cooperative Defense, Flighty (allein) | Cathemeral |
 | Lambeosaurus | | Flighty | Diurnal |
 | Lurdusaurus | | Flighty | Cathemeral |
-| Maip | Persistence, Mobbing (zu zweit oder dritt) | Cooperative Defense | Nocturnal |
+| Maip | Persistence, Tandem Hunting, Mobbing (zu dritt) | Flighty | Nocturnal |
 | Megalania | Ambush, der Komodo-Drache dazu Persistence und Scrounging | Flighty | *Diurnal* |
 | Megalodon | Ambush | Aggressive Defense | Cathemeral (Vorschlag) |
 | Metriacanthosaurus | Persistence, Scrounging | Flighty | Nocturnal |
@@ -211,24 +216,25 @@ Abgeleitet aus Vorbild und Profil. Kurz steht Ambush für Ambush Predation und P
 | Pachyrhinosaurus | | Cooperative Defense, Aggressive Defense | Diurnal |
 | Parasaurolophus | | Flighty | Diurnal |
 | Psittacosaurus | | Flighty | *Diurnal* |
-| Pycnonemosaurus | Ambush, Mobbing (Männchen zu zweit oder dritt) | Flighty | *Diurnal* |
+| Pycnonemosaurus | Ambush, Tandem Hunting und Mobbing (Männchen) | Flighty | *Diurnal* |
 | Quetzalcoatlus | Scrounging | Flighty | Cathemeral |
 | Rhamphorhynchus | | Flighty | Cathemeral |
+| Sarcosuchus | Ambush | Flighty (an Land) | *Crepuscular, Nocturnal* |
 | Spinosaurus | Ambush | Aggressive Defense | Cathemeral |
 | Stegosaurus | | Aggressive Defense | Cathemeral |
 | Struthiomimus | | Flighty | Cathemeral |
 | Styracosaurus | | Cooperative Defense, Flighty (vor dem Clan) | Cathemeral |
 | Suchomimus | Ambush | Aggressive Defense | Cathemeral |
 | Tenontosaurus | | Flighty | Cathemeral |
-| Thalassodromeus | Mobbing (im Schwarm), Scrounging | Cooperative Defense | Diurnal |
+| Thalassodromeus | Mobbing (im Schwarm), Scrounging | Flighty | Diurnal |
 | Therizinosaurus | | Aggressive Defense | Nocturnal |
-| Torvosaurus | Mobbing, Persistence | Cooperative Defense | *Diurnal, Crepuscular* |
+| Torvosaurus | Mobbing, Persistence | Flighty | *Diurnal, Crepuscular* |
 | Tropeognathus | | Flighty | Cathemeral |
 | Tyrannosaurus | Ambush, Scrounging | Aggressive Defense | Cathemeral |
 | Tyrannotitan | Ambush | Aggressive Defense | Nocturnal |
 | Utahraptor | Ambush | Flighty | Cathemeral |
 | Yunnanosaurus | | Flighty, Cooperative Defense (für die Kälber) | Cathemeral |
-| Yutyrannus | Mobbing, Persistence | Cooperative Defense | Cathemeral |
+| Yutyrannus | Mobbing, Persistence | Flighty | Cathemeral |
 
 - **Hyper-aggressive Defense** hat noch kein Profil. Am nächsten liegt der Deinocheirus, das Flusspferd im Brackwasser.
 - **Barsboldia:** Bei Dynasty ist sie Cathemeral. Der Maip jagt aber Herdentiere, „die nachts ruhen“, darum hier Diurnal.
@@ -241,17 +247,12 @@ Der Kopf jedes Profils bekommt neue Zeilen:
 - **Ernährung:** z. B. Carnivore
 - **Gebietsart:** z. B. Territorial, Core Territory Medium, Outer Territory Large
 - **Apex:** nur bei den Apex eines Ökosystems, mit dem Ökosystem
-- **Hunting:** z. B. Ambush Predation, Mobbing (nur gegen Sauropoden)
+- **Hunting:** z. B. Ambush Predation, Tandem Hunting und Mobbing (nur gegen Sauropoden)
 - **Prey:** z. B. Flighty
-- **Schedule:** z. B. Nocturnal
+- **Schedule:** z. B. Crepuscular, Nocturnal
 
 Die Zeile Ökosysteme nennt Primary und Secondary, bei Nomaden die Route. Territoriale Dinos sagen unter „Dein Revier“, wen sie in welchem Gebiet dulden. Was sich je Season ändert, steht unter „Jahreszeiten“.
 
 ## Noch zu klären
 
 - **Apex:** Zählen die 72 Stunden ab dem Schlüpfen oder ab Adult?
-- **Allesfresser:** Metriacanthosaurus (Aas und Pilze) und Microraptor (Aas, Insekten, Eier) stehen bei den Carnivoren.
-- **Territory-Größen:** Passen die Trabzeiten, oder soll die Größe anders bestimmt werden?
-- **Mobbing ab zwei?** Zählt ein Paar schon als Gruppe? Dann brauchen Daspletosaurus, Deinonychus, Maip und die Männchen des Pycnonemosaurus Mobbing, um zu zweit zu jagen.
-- **Rudel in der Verteidigung:** Dürfen sich Jäger mit Mobbing auch als Gruppe verteidigen, oder brauchen sie dafür Cooperative Defense? Im Vorschlag haben die Rudel beides.
-- **Zwei Schedules:** Darf eine Kreatur zwei Schedules haben, etwa Crepuscular und Nocturnal?
