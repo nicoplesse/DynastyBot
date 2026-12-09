@@ -6,7 +6,7 @@ Die festen Begriffe für jedes Profil. Jede Kreatur bekommt eine Größenklasse,
 
 - **Sechs Größenklassen.** Die Klasse legt fest, wie lange eine Kreatur vom Hatchling über Juvenile und Adolescent bis Subadult braucht. Diese Zeit heißt hier A.
 - **Von Subadult bis Adult noch einmal A.** Bis Adult braucht eine Kreatur also doppelt so lange wie bis Subadult.
-- **Wie bei Dynasty.** Die Dynasty-Profile nennen für alle Playables genau diese Minuten. Die Einordnung unten ist daraus übernommen.
+- **Eigener Server, eigene Werte.** Welche Kreatur in welcher Klasse ist, steht unten und in ihrem Profil.
 - **Apex ist keine Größenklasse.** Der Daspletosaurus ist Megafauna und trotzdem Apex der Wüste.
 
 | Größenklasse | Bis Subadult (A) | Subadult bis Adult | Bis Adult |
@@ -52,7 +52,7 @@ Ist eine Kreatur ausschließlich Herbivore, Piscivore oder Filterfeeder, sinkt i
 
 ### Wer in welcher Klasse ist
 
-Übernommen aus den Dynasty-Profilen. Kreaturen ohne Dynasty-Profil sind als Vorschlag eingeordnet.
+Wer noch ohne feste Klasse ist, steht als Vorschlag drin.
 
 | Größenklasse | Land und Luft | Wasser |
 |---|---|---|
@@ -63,8 +63,7 @@ Ist eine Kreatur ausschließlich Herbivore, Piscivore oder Filterfeeder, sinkt i
 | Gigafauna | [Tyrannosaurus](kreaturen/tyrannosaurus.md), [Giganotosaurus](kreaturen/giganotosaurus.md), [Tyrannotitan](kreaturen/tyrannotitan.md), [Eotriceratops](kreaturen/eotriceratops.md), [Therizinosaurus](kreaturen/therizinosaurus.md), [Parasaurolophus](kreaturen/parasaurolophus.md), [Barsboldia](kreaturen/barsboldia.md), [Apatosaurus](kreaturen/apatosaurus.md) | [Spinosaurus](kreaturen/spinosaurus.md), Deinosuchus, Deinocheirus, Tylosaurus, Leedsichthys, [Megalodon](kreaturen/megalodon.md) (Vorschlag), [Himalayasaurus](kreaturen/himalayasaurus.md) (Vorschlag) |
 | Terafauna | [Argentinosaurus](kreaturen/argentinosaurus.md) | |
 
-- **Microraptor:** Bei Dynasty ist er Tiny, wächst aber 90 statt 60 Minuten. Hier steht er in der Mikrofauna.
-- **Ohne Dynasty-Profil:** Nasutoceratops (Kampfgewicht 3200) und Miragaia passen zu Makrofauna, Megalodon (6000) und Himalayasaurus zu Gigafauna. Der Riesensalamander ist noch offen.
+- **Noch ohne feste Klasse:** Nasutoceratops (Kampfgewicht 3200) und Miragaia passen zu Makrofauna, Megalodon (6000) und Himalayasaurus zu Gigafauna. Der Riesensalamander ist noch offen.
 
 ## Ernährung
 
@@ -110,14 +109,15 @@ Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der J
 ### Nomadic
 
 - **Feste Routen.** Ein Nomade hat immer klare Migrationsrouten. Sie müssen eingehalten werden, bis auf einzelne Roamings.
-- **Kein Primary, kein Secondary.** Wo ein Nomade lebt, hängt von der Jahreszeit ab. Wo er nistet und balzt, steht in seinem Profil.
+- **Kein Primary, kein Secondary.** Solange ein Tier nomadisch ist, hat es weder Primary noch Secondary. Wo es nistet und balzt, steht in seinem Profil.
+- **Nomaden auf Zeit.** Die Gebietsart kann mit der Season wechseln. Die Wege auf der Karte sind kurz: Der Iguanodon zieht nur in der Trockenzeit seine Route und ist in der Regen- und Kältezeit sesshaft zu Hause, mit Wald und Bergen als Primary.
 - **Heute nomadisch:** die fünf Wanderer (Parasaurolophus, Barsboldia, Iguanodon, Camptosaurus, Struthiomimus). In der Regenzeit sind sie in ihrem Zuhause und brüten dort. Dazu der [Megalodon](kreaturen/megalodon.md), der in der Kältezeit ins Brackwasser zieht.
 
 ## Ökosysteme: Primary und Secondary
 
 - **Ein Primary, manchmal ein Secondary.** Territoriale und sesshafte Kreaturen haben genau ein Primary. Manche haben dazu ein Secondary. Nomaden haben keins von beiden.
 - **Nur im Primary:** nisten, balzen und ein Territory beanspruchen.
-- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Tropeognathus lebt über dem Ozean und balzt und nistet in den Coastal Bluffs. Der Hatzegopteryx hat sein Primary überall, wo er jagt.
+- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Tropeognathus lebt über dem Ozean und balzt und nistet in den Coastal Bluffs. Der Hatzegopteryx hat sein Primary überall, wo er jagt, der Iguanodon in Wald und Bergen.
 - **Varianten:** Jede Variante hat ihr eigenes Primary, so wie die drei des [Megalania](kreaturen/megalania.md).
 - **Im Profil:** „(Primary)“ und „(Secondary)“ stehen hinter dem Ökosystem. Das Wort Kerngebiet gibt es dafür nicht mehr.
 
@@ -160,7 +160,7 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 - **Außerhalb des Schedules** fährt jedes Tier seine Aktivitäten auf ein Minimum herunter.
 - **Gejagt wird nur im aktiven Schedule.**
 - **Zwei Schedules sind erwünscht.** Wer in der Dämmerung und nachts unterwegs ist, bekommt Crepuscular und Nocturnal, so wie Deinosuchus und Sarcosuchus.
-- **Grundlage:** Die Dynasty-Profile nennen für jedes Playable Diurnal, Nocturnal oder Cathemeral. Sagt unser Profil etwas anderes, gilt unser Profil.
+- **Grundlage:** Der Schedule richtet sich nach Vorbild und Profil.
 
 ## Seasons
 
@@ -168,37 +168,37 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 |---|---|
 | **Rainy Season** (Regenzeit) | Jeder Wanderer ist in seinem eigenen Ökosystem zu Hause und brütet dort. |
 | **Dry Season** (Trockenzeit) | Das Futter wird knapp. Die Wanderer ziehen auf Futtersuche über die Karte, nur nicht in die Wüste. Das Wasser wird knapp, an den Wasserstellen wird es gefährlich. |
-| **Cold Season** (Kältezeit) | Die Wanderer ziehen zurück nach Hause und suchen unterwegs Schutz vor der Kälte. |
+| **Cold Season** (Kältezeit) | Die Wanderer kehren nach Hause zurück. Die Wege auf der Karte sind kurz, der Iguanodon ist zur Kältezeit schon wieder daheim. |
 
 - **Jedes Biom ist anders.** Wie ein Tier auf eine Season reagiert, hängt von seinem Biom ab und steht in seinem Profil.
 - **Andere Tags je Season.** Ein Profil kann für eine Season andere Tags oder einen anderen Schedule nennen. Heute schon: Der Anodontosaurus hält in der Kältezeit Winterschlaf, der Giganotosaurus lauert in der Trockenzeit an den Wasserstellen.
 
 ## Vorschlag: Tags je Kreatur
 
-Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Tabelle wird mitgezogen. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Die Schedules kommen aus den Dynasty-Profilen. *Kursiv* heißt: Der Schedule weicht von Dynasty ab, weil unser Profil oder das Vorbild es so sagt, oder Dynasty hat kein Profil. Deinosuchus und Sarcosuchus haben noch keine eigene Seite.
+Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Tabelle wird mitgezogen. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Deinosuchus und Sarcosuchus haben noch keine eigene Seite.
 
 | Kreatur | Hunting | Prey | Schedule |
 |---|---|---|---|
-| Achillobator | Ambush | Flighty | *Crepuscular, Nocturnal* |
+| Achillobator | Ambush | Flighty | Crepuscular, Nocturnal |
 | Albertaceratops | | Aggressive Defense | Cathemeral |
-| Alioramus | Persistence, Tandem Hunting (als Paar), Mobbing (im Rudel), Scrounging | Flighty | *Diurnal, Crepuscular* |
-| Allosaurus | Ambush | Flighty | *Crepuscular* |
+| Alioramus | Persistence, Tandem Hunting (als Paar), Mobbing (im Rudel), Scrounging | Flighty | Diurnal, Crepuscular |
+| Allosaurus | Ambush | Flighty | Crepuscular |
 | Amargasaurus | | Cooperative Defense, Aggressive Defense (alte Bullen allein) | Diurnal |
 | Anodontosaurus | | Aggressive Defense | Diurnal, in der Kältezeit keiner |
 | Apatosaurus | | Aggressive Defense | Diurnal |
 | Argentinosaurus | | Aggressive Defense | Cathemeral |
 | Austroraptor | | Flighty | Cathemeral |
-| Barsboldia | | Cooperative Defense, Aggressive Defense | *Diurnal* |
+| Barsboldia | | Cooperative Defense, Aggressive Defense | Diurnal |
 | Camptosaurus | | Flighty | Nocturnal |
-| Ceratosaurus | Mobbing, Persistence, Scrounging | Flighty | *Crepuscular, Nocturnal* |
+| Ceratosaurus | Mobbing, Persistence, Scrounging | Flighty | Crepuscular, Nocturnal |
 | Citipati | | Flighty | Diurnal |
 | Concavenator | Mobbing | Flighty | Cathemeral |
-| Daspletosaurus | Ambush, Tandem Hunting | Aggressive Defense | *Crepuscular, Nocturnal* |
-| Deinonychus | Tandem Hunting, Mobbing (als Familie) | Flighty | *Crepuscular, Nocturnal* |
-| Deinosuchus | Ambush | Aggressive Defense | *Crepuscular, Nocturnal* |
+| Daspletosaurus | Ambush, Tandem Hunting | Aggressive Defense | Crepuscular, Nocturnal |
+| Deinonychus | Tandem Hunting, Mobbing (als Familie) | Flighty | Crepuscular, Nocturnal |
+| Deinosuchus | Ambush | Aggressive Defense | Crepuscular, Nocturnal |
 | Dryosaurus | | Flighty | Cathemeral |
 | Eotriceratops | | Aggressive Defense, Cooperative Defense (Kühe mit Kälbern) | Diurnal |
-| Giganotosaurus | Ambush, Tandem Hunting und Mobbing (nur gegen Sauropoden) | Aggressive Defense | *Crepuscular, Nocturnal* |
+| Giganotosaurus | Ambush, Tandem Hunting und Mobbing (nur gegen Sauropoden) | Aggressive Defense | Crepuscular, Nocturnal |
 | Hatzegopteryx | Ambush | Flighty | Diurnal |
 | Himalayasaurus | | Flighty | Cathemeral (Vorschlag) |
 | Iguanodon | | Cooperative Defense | Diurnal |
@@ -206,20 +206,20 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Lambeosaurus | | Flighty | Diurnal |
 | Lurdusaurus | | Flighty | Cathemeral |
 | Maip | Persistence, Tandem Hunting, Mobbing (zu dritt) | Flighty | Nocturnal |
-| Megalania | Ambush, der Komodo-Drache dazu Persistence und Scrounging | Flighty | *Diurnal* |
+| Megalania | Ambush, der Komodo-Drache dazu Persistence und Scrounging | Flighty | Diurnal |
 | Megalodon | Ambush | Aggressive Defense | Cathemeral (Vorschlag) |
 | Metriacanthosaurus | Persistence, Scrounging | Flighty | Nocturnal |
-| Microraptor | Scrounging | Flighty | *Crepuscular, Nocturnal* |
-| Miragaia | | Aggressive Defense | *Nocturnal* |
-| Nasutoceratops | | Aggressive Defense | *Crepuscular* |
+| Microraptor | Scrounging | Flighty | Crepuscular, Nocturnal |
+| Miragaia | | Aggressive Defense | Nocturnal |
+| Nasutoceratops | | Aggressive Defense | Crepuscular |
 | Pachycephalosaurus | | Flighty | Diurnal |
 | Pachyrhinosaurus | | Cooperative Defense, Aggressive Defense | Diurnal |
 | Parasaurolophus | | Flighty | Diurnal |
-| Psittacosaurus | | Flighty | *Diurnal* |
-| Pycnonemosaurus | Ambush, Tandem Hunting und Mobbing (Männchen) | Flighty | *Diurnal* |
+| Psittacosaurus | | Flighty | Diurnal |
+| Pycnonemosaurus | Ambush, Tandem Hunting und Mobbing (Männchen) | Flighty | Diurnal |
 | Quetzalcoatlus | Scrounging | Flighty | Cathemeral |
 | Rhamphorhynchus | | Flighty | Cathemeral |
-| Sarcosuchus | Ambush | Flighty (an Land) | *Crepuscular, Nocturnal* |
+| Sarcosuchus | Ambush | Flighty (an Land) | Crepuscular, Nocturnal |
 | Spinosaurus | Ambush | Aggressive Defense | Cathemeral |
 | Stegosaurus | | Aggressive Defense | Cathemeral |
 | Struthiomimus | | Flighty | Cathemeral |
@@ -228,16 +228,16 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Tenontosaurus | | Flighty, Aggressive Defense (Kühe mit Kälbern) | Cathemeral |
 | Thalassodromeus | Mobbing (im Schwarm), Scrounging | Flighty | Diurnal |
 | Therizinosaurus | | Aggressive Defense | Nocturnal |
-| Torvosaurus | Mobbing, Persistence | Flighty | *Diurnal, Crepuscular* |
+| Torvosaurus | Mobbing, Persistence | Flighty | Diurnal, Crepuscular |
 | Tropeognathus | | Flighty | Cathemeral |
 | Tyrannosaurus | Ambush | Aggressive Defense | Cathemeral, in der Kältezeit keiner |
 | Tyrannotitan | Ambush | Aggressive Defense | Nocturnal |
-| Utahraptor | Ambush | Flighty | Cathemeral |
+| Utahraptor | Ambush | Flighty | Crepuscular |
 | Yunnanosaurus | | Flighty, Cooperative Defense (für die Kälber) | Cathemeral |
 | Yutyrannus | Mobbing, Persistence | Flighty | Cathemeral |
 
 - **Hyper-aggressive Defense** hat noch kein Profil. Am nächsten liegt der Deinocheirus, das Flusspferd im Brackwasser.
-- **Barsboldia:** Bei Dynasty ist sie Cathemeral. Der Maip jagt aber Herdentiere, „die nachts ruhen“, darum hier Diurnal.
+- **Barsboldia:** Diurnal, denn der Maip jagt Herdentiere, „die nachts ruhen“.
 
 ## Im Profil (Vorschlag)
 

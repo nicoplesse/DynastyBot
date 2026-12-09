@@ -8,7 +8,7 @@
 **Größenklasse:** Gigafauna
 **Ernährung:** Carnivore
 **Apex:** im Wald und in den Bergen
-**Gebietsart:** Männchen Territorial (Core Territory Large, Outer Territory Large), Weibchen Sedentary
+**Gebietsart:** Männchen Territorial (Core und Outer Territory Large, beide dasselbe Gebiet), Weibchen Sedentary
 **Hunting:** Ambush Predation
 **Prey:** Aggressive Defense
 **Schedule:** Cathemeral, in der Kältezeit keiner
@@ -26,6 +26,11 @@
 - **Du nimmst dir, was du willst.** Wie ein Grizzly forderst du kleinere Jäger an ihrer Beute heraus und vertreibst sie. Aas frisst du auch.
 - **Pack das Eo und den Theri von hinten.** Frontal läufst du in Hörner oder Klauen.
 - **Dein Späher.** Ein Microraptor kann sich dir anschließen. Rastest du, wacht er über dir im Baum, warnt dich vor fremden Rex und Rudeln und frisst dafür an deinem Riss mit.
+
+## Dein Revier
+
+- **Nur Männchen haben ein Revier.** Weibchen sind sesshaft und ziehen durch Wald und Berge.
+- **Core und Outer sind dasselbe Gebiet.** Es ist groß und wird auf der Karte eingezeichnet. Darin duldest du kein anderes Männchen, Weibchen schon.
 
 ## Jahreszeiten
 

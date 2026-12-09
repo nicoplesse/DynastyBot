@@ -4,12 +4,18 @@
 **Rolle:** Apex-Pflanzenfresser
 **Rivale:** [Tyrannosaurus](tyrannosaurus.md)
 **Lebt wie:** ein Berggorilla
+**Größenklasse:** Gigafauna
+**Ernährung:** Herbivore
+**Apex:** in den Bergen
+**Gebietsart:** Sedentary
+**Prey:** Aggressive Defense
+**Schedule:** Nocturnal
 
 ## Werte: so soll er sich anfühlen
 
 - **Klauen als Waffe:** Frontal richtet ein Hieb mit den Klauen auch bei einem Rex schweren Schaden an.
 - **Verwundbar von hinten:** Wer dich von hinten packt, ist klar im Vorteil.
-- **Kein Flüchter (Vorschlag):** Einem Rex läufst du nicht davon. Dein Schutz ist, dich zu stellen.
+- **Kein Flüchter:** Einem Rex läufst du nicht davon. Dein Schutz ist, dich zu stellen.
 
 ## So funktionierst du am besten
 
