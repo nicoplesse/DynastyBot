@@ -3,7 +3,7 @@
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Primary), im Brackwasser von Coastland Swamp und Mudflats
 **Rolle:** Jäger am Wasser, Fischer im Watt
 **Beute:** am liebsten Fisch, dazu Kleintiere am Ufer und Aas
-**Gefahr:** im Wasser der [Spinosaurus](spinosaurus.md) und der Deinosuchus, an Land die Rudel des [Torvosaurus](torvosaurus.md)
+**Gefahr:** im Wasser der [Spinosaurus](spinosaurus.md) und der [Deinosuchus](deinosuchus.md), an Land die Rudel des [Torvosaurus](torvosaurus.md)
 **Lebt wie:** eine Fischkatze
 **Größenklasse:** Makrofauna
 **Ernährung:** Piscivore

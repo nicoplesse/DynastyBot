@@ -3,7 +3,7 @@
 **Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Primary, nur Coastal Bluffs: Dort balzt und nistet er) und der Himmel über dem Ozean (Secondary: Kelp Vale, Abyssal Depths, Stonebed Shoal)
 **Rolle:** Flieger über dem Meer, Fischjäger
 **Beute:** Fisch an der Meeresoberfläche
-**Gefahr:** [Tylosaurus](../README.md#wasser-kreaturen) an der Wasseroberfläche, vor allem für die Jungen (Vorschlag)
+**Gefahr:** [Tylosaurus](tylosaurus.md) an der Wasseroberfläche, vor allem für die Jungen (Vorschlag)
 **Lebt wie:** ein Albatros
 **Größenklasse:** Mesofauna
 **Ernährung:** Piscivore

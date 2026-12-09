@@ -4,7 +4,7 @@
 **Rolle:** Apex-Jäger
 **Rivale:** [Stegosaurus](stegosaurus.md)
 **Beute:** am liebsten [Lurdusaurus](lurdusaurus.md), dazu [Nasutoceratops](nasutoceratops.md), junge Sauropoden, [Barsboldia](barsboldia.md) in der Regenzeit, Wanderer, die die Wasserarme queren, und Kälber des [Himalayasaurus](himalayasaurus.md) an den Stränden
-**Gefahr:** im Wasser zwischen den Inseln der [Tylosaurus](../README.md#wasser-kreaturen)
+**Gefahr:** im Wasser zwischen den Inseln der [Tylosaurus](tylosaurus.md)
 **Lebt wie:** ein Eisbär
 **Größenklasse:** Gigafauna
 **Ernährung:** Carnivore

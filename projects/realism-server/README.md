@@ -111,23 +111,23 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 
 ## Wasser-Kreaturen
 
-Erste Zuordnung, die meisten Seiten folgen.
+Jede Wasser-Kreatur hat eine eigene Seite.
 
 | Kreatur | Wasser-Ökosysteme | Rolle | Lebt wie |
 |---|---|---|---|
-| Tylosaurus | Küste, Ozean | Apex-Jäger im Meer | Seeleopard |
-| Kaiwhekea | Küste, Ozean | Jäger | Seelöwe |
+| [Tylosaurus](kreaturen/tylosaurus.md) | Küste, Ozean | Apex-Jäger im Meer | Seeleopard |
+| [Kaiwhekea](kreaturen/kaiwhekea.md) | Küste, Ozean | Fischjäger in der Gruppe | Seelöwe |
 | [Megalodon](kreaturen/megalodon.md) (Mod: Megalodon) | Ozean, in der Kältezeit Brackwasser im Süden | Jäger der Riesen, der größte Hai | Weißer Hai |
-| Eurhinosaurus | Küste | Futterquelle der Tropen | offen, Vorschlag: Spinnerdelfin |
-| Leedsichthys | Ozean | Filtrierer | Walhai |
+| [Eurhinosaurus](kreaturen/eurhinosaurus.md) | Küste, Ozean | Futterquelle der Tropen | Spinnerdelfin |
+| [Leedsichthys](kreaturen/leedsichthys.md) | Ozean | Filtrierer | Walhai |
 | [Himalayasaurus](kreaturen/himalayasaurus.md) (Mod: Himalayasaurus von Arazoa) | Ozean, Küste, ruht an den Stränden der Tropen | Fischfresser, Riese mit Speckpanzer | Seeelefant, gepanzert wie ein Walross |
 | [Tropeognathus](kreaturen/tropeognathus.md) | über dem Ozean, landet nur in Coastal Bluffs zum Balzen und Nisten | Flieger, Fischjäger | Albatros |
 | [Spinosaurus](kreaturen/spinosaurus.md) | Brackwasser | Jäger im Flachwasser, Fischer | Tiger der Sundarbans, fischt wie ein Reiher |
 | [Austroraptor](kreaturen/austroraptor.md) | Brackwasser: Coastland Swamp und Mudflats im Delta, bis in die Stonebed Shallows | Jäger am Wasser, Fischer im Watt | Fischkatze |
-| Deinosuchus | Brackwasser | Apex-Lauerer | Leistenkrokodil |
-| Deinocheirus | Brackwasser | Pflanzenfresser | Flusspferd |
-| Sarcosuchus | Süßwasser | Lauerer, wandert an Land von Tümpel zu Tümpel | Sumpfkrokodil |
-| Riesensalamander (Mod: Japanese Giant Salamander von Divine Beasts) | Süßwasser | ruhiger Lauerer | Japanischer Riesensalamander |
+| [Deinosuchus](kreaturen/deinosuchus.md) | Brackwasser | Apex-Lauerer | Leistenkrokodil |
+| [Deinocheirus](kreaturen/deinocheirus.md) | Brackwasser | Pflanzenfresser | Flusspferd |
+| [Sarcosuchus](kreaturen/sarcosuchus.md) | Süßwasser | Lauerer, wandert an Land von Tümpel zu Tümpel | Sumpfkrokodil |
+| [Riesensalamander](kreaturen/riesensalamander.md) (Mod: Japanese Giant Salamander von Divine Beasts) | Süßwasser | ruhiger Lauerer | Japanischer Riesensalamander |
 
 ## Flieger
 

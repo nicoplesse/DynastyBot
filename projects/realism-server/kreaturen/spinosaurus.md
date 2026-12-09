@@ -2,9 +2,15 @@
 
 **Ökosysteme:** Brackwasser (Primary): vor allem Coastland Swamp und Mudflats im Delta, dazu die Flussläufe von Stillwater Bog, Big Tree Overlook, Cedrus Forest, Tallbrush Coasts und Cliff Edge Falls
 **Rolle:** Jäger im Flachwasser, Fischer
-**Rivale:** Deinosuchus, wie Tiger und Leistenkrokodil in den Sundarbans
+**Rivale:** [Deinosuchus](deinosuchus.md), wie Tiger und Leistenkrokodil in den Sundarbans
 **Beute:** am liebsten Fisch, dazu junge [Lambeosaurus](lambeosaurus.md), junge [Parasaurolophus](parasaurolophus.md) und junge [Barsboldia](barsboldia.md), die in der Regenzeit ans Wasser kommen, und Aas
 **Lebt wie:** ein Tiger der Sundarbans, der fischt wie ein Reiher
+**Größenklasse:** Gigafauna
+**Ernährung:** Carnivore
+**Gebietsart:** Territorial (Core Territory Medium, Outer Territory Large)
+**Hunting:** Ambush Predation
+**Prey:** Aggressive Defense
+**Schedule:** Diurnal, Crepuscular
 
 ## Werte: so soll er sich anfühlen
 
@@ -20,6 +26,12 @@
 - **Am Ufer nimmst du, was kommt.** Jungtiere, die zum Trinken kommen, Kälber in der Regenzeit und angeschwemmtes Aas.
 - **Große Tiere sind nichts für dich.** Einen erwachsenen Amargasaurus oder eine Barsboldia schafft dein Fischmaul nicht.
 - **Das tiefe Wasser gehört dem Deinosuchus.** Dort lauert er. Du bleibst im Flachen, wo du ihn kommen siehst.
+- **Am Tag und in der Dämmerung.** Wie der Reiher jagst du bei Licht. Nachts gehört das Wasser dem Deinosuchus, in der Dämmerung trefft ihr aufeinander.
+
+## Dein Revier
+
+- **Core Territory (Medium):** dein Ruheplatz am Ufer. Hier duldest du nur dich selbst, zur Brutzeit auch deinen Partner.
+- **Outer Territory (Large):** die Wasserarme, in denen du fischst. Spinosaurier deines eigenen Geschlechts duldest du hier nicht. Das Revier eines Männchens überschneidet sich mit denen mehrerer Weibchen, wie beim Tiger.
 
 ## Dein Rivale: Deinosuchus
 

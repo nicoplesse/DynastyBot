@@ -4,7 +4,7 @@
 **Rolle:** Aasfresser und Jäger mit Giftbiss
 **Beute:** am liebsten Aas und [Lambeosaurus](lambeosaurus.md), dazu in der Regenzeit Eier und Nestlinge aus den Nestern von [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md), auch die Eier des [Struthiomimus](struthiomimus.md), und Pilze. Mit Geduld auch einen [Amargasaurus](amargasaurus.md), den dein Gift geschwächt hat
 **Gefahr:** die Rudel des [Torvosaurus](torvosaurus.md). Sie töten dich, aber sie fressen dich nicht.
-**Tabu:** Fressen dürfen dich nur [Maip](maip.md), [Megalania](megalania.md), Deinosuchus und andere Metrias.
+**Tabu:** Fressen dürfen dich nur [Maip](maip.md), [Megalania](megalania.md), [Deinosuchus](deinosuchus.md) und andere Metrias.
 **Lebt wie:** ein Beutelteufel, unter Spielern „die Teufel“
 **Größenklasse:** Makrofauna
 **Ernährung:** Carnivore

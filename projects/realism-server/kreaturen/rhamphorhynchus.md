@@ -3,7 +3,7 @@
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Primary), immer bei den Herden der [Amargasaurus](amargasaurus.md)
 **Rolle:** Flieger, Putzer und Fischer
 **Beute:** am liebsten Fisch, dazu Parasiten und Schorf von seinem Wirt und Aas
-**Gefahr:** der Schwarm des [Thalassodromeus](thalassodromeus.md), beim Fischen der Deinosuchus
+**Gefahr:** der Schwarm des [Thalassodromeus](thalassodromeus.md), beim Fischen der [Deinosuchus](deinosuchus.md)
 **Lebt wie:** ein Madenhacker
 **Größenklasse:** Mikrofauna
 **Ernährung:** Piscivore

@@ -3,7 +3,7 @@
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Primary): der Fluss von Big Tree Overlook bis zu den Mudflats und das Moor von Stillwater Bog
 **Rolle:** Flieger, Fischer und Aasfresser im Schwarm
 **Beute:** am liebsten Fisch, dazu Aas an den Rissen der Werwölfe und [Rhamphorhynchus](rhamphorhynchus.md), wenn er sich erwischen lässt
-**Gefahr:** außerhalb des Deltas der [Hatzegopteryx](hatzegopteryx.md), am Wasser der Deinosuchus
+**Gefahr:** außerhalb des Deltas der [Hatzegopteryx](hatzegopteryx.md), am Wasser der [Deinosuchus](deinosuchus.md)
 **Lebt wie:** ein Kolkrabe, der fischt wie eine Möwe
 **Größenklasse:** Mesofauna
 **Ernährung:** Carnivore

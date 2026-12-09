@@ -1,11 +1,16 @@
 # Himalayasaurus
 
-**Ökosysteme:** Ozean zum Fischen, Küste der Tropen zum Ruhen. Du liegst an flachen Stränden, etwa auf den Palm Islands (im Spiel prüfen, wo es solche Strände gibt)
+**Ökosysteme:** Küste (Primary): die flachen Strände der Tropen zum Ruhen und als Kinderstube, etwa auf den Palm Islands (im Spiel prüfen, wo es solche Strände gibt). Ozean (Secondary) zum Fischen
 **Rolle:** Fischfresser, Riese mit Speckpanzer, ruht an Land
 **Nahrung:** nur Fisch
-**Gefahr:** Kälber an Land: der [Tyrannotitan](tyrannotitan.md), Kälber vor dem Strand: der [Tylosaurus](../README.md#wasser-kreaturen), draußen im Ozean: der [Megalodon](megalodon.md). Erwachsene schützt der Speck
+**Gefahr:** Kälber an Land: der [Tyrannotitan](tyrannotitan.md), Kälber vor dem Strand: der [Tylosaurus](tylosaurus.md), draußen im Ozean: der [Megalodon](megalodon.md). Erwachsene schützt der Speck
 **Lebt wie:** ein Seeelefant, gepanzert wie ein Walross
 **Mod:** Himalayasaurus von Arazoa
+**Größenklasse:** Gigafauna
+**Ernährung:** Piscivore
+**Gebietsart:** Sedentary
+**Prey:** Flighty, Cooperative Defense (für die Kälber)
+**Schedule:** Cathemeral
 
 ## Werte: so soll er sich anfühlen
 
@@ -18,6 +23,7 @@
 ## So funktionierst du am besten
 
 - **Fischen im offenen Meer, ruhen an der Küste.** Wie ein Seeelefant ziehst du zum Fressen weit hinaus und kommst dann zurück an den Strand, um zu ruhen und zu verdauen.
+- **Geboren wird am Strand.** Nisten und balzen darfst du nur an der Küste, deinem Primary. Im Ozean, deinem Secondary, fischst du.
 - **Ihr liegt in der Gruppe.** Am Strand liegt ihr dicht an dicht, wie Walrosse auf ihrem Liegeplatz. Viele Augen sehen den Tyrannotitan früher.
 - **Die Kälber wachsen im flachen Wasser vor dem Strand auf.** Draußen im Ozean wären sie Beute des Megalodon. Vor dem Strand patrouilliert aber der Tylosaurus, wie der Seeleopard vor den Kolonien der Robben.
 - **Kommt der Tyrannotitan, geht es ins Wasser.** Er will, dass ihr in Panik flieht, denn im Gedränge bleiben Kälber zurück. Die Erwachsenen bleiben zwischen ihm und den Kälbern, bis alle im Wasser sind.

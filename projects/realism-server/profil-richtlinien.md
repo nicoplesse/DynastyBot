@@ -60,12 +60,12 @@ Wer noch ohne feste Klasse ist, steht als Vorschlag drin.
 |---|---|---|
 | Mikrofauna | [Rhamphorhynchus](kreaturen/rhamphorhynchus.md), [Microraptor](kreaturen/microraptor.md) | |
 | Mesofauna | [Deinonychus](kreaturen/deinonychus.md), [Latenivenatrix](kreaturen/latenivenatrix.md), [Psittacosaurus](kreaturen/psittacosaurus.md), [Dryosaurus](kreaturen/dryosaurus.md), [Camptosaurus](kreaturen/camptosaurus.md), [Struthiomimus](kreaturen/struthiomimus.md), [Pachycephalosaurus](kreaturen/pachycephalosaurus.md), [Thalassodromeus](kreaturen/thalassodromeus.md), [Tropeognathus](kreaturen/tropeognathus.md) | |
-| Makrofauna | [Achillobator](kreaturen/achillobator.md), [Utahraptor](kreaturen/utahraptor.md), [Alioramus](kreaturen/alioramus.md), [Ceratosaurus](kreaturen/ceratosaurus.md), [Concavenator](kreaturen/concavenator.md), [Metriacanthosaurus](kreaturen/metriacanthosaurus.md), [Megalania](kreaturen/megalania.md), [Citipati](kreaturen/citipati.md), [Tenontosaurus](kreaturen/tenontosaurus.md), [Kentrosaurus](kreaturen/kentrosaurus.md), [Lurdusaurus](kreaturen/lurdusaurus.md), [Styracosaurus](kreaturen/styracosaurus.md), [Albertaceratops](kreaturen/albertaceratops.md), [Lambeosaurus](kreaturen/lambeosaurus.md), [Anodontosaurus](kreaturen/anodontosaurus.md), [Nasutoceratops](kreaturen/nasutoceratops.md) (Vorschlag), [Miragaia](kreaturen/miragaia.md) (Vorschlag) | [Austroraptor](kreaturen/austroraptor.md), Kaiwhekea, Eurhinosaurus |
-| Megafauna | [Yutyrannus](kreaturen/yutyrannus.md), [Daspletosaurus](kreaturen/daspletosaurus.md), [Pycnonemosaurus](kreaturen/pycnonemosaurus.md), [Allosaurus](kreaturen/allosaurus.md), [Maip](kreaturen/maip.md), [Torvosaurus](kreaturen/torvosaurus.md), [Suchomimus](kreaturen/suchomimus.md), [Iguanodon](kreaturen/iguanodon.md), [Pachyrhinosaurus](kreaturen/pachyrhinosaurus.md), [Yunnanosaurus](kreaturen/yunnanosaurus.md), [Amargasaurus](kreaturen/amargasaurus.md), [Stegosaurus](kreaturen/stegosaurus.md), [Hatzegopteryx](kreaturen/hatzegopteryx.md), [Quetzalcoatlus](kreaturen/quetzalcoatlus.md) | Sarcosuchus |
-| Gigafauna | [Tyrannosaurus](kreaturen/tyrannosaurus.md), [Giganotosaurus](kreaturen/giganotosaurus.md), [Tyrannotitan](kreaturen/tyrannotitan.md), [Eotriceratops](kreaturen/eotriceratops.md), [Therizinosaurus](kreaturen/therizinosaurus.md), [Parasaurolophus](kreaturen/parasaurolophus.md), [Barsboldia](kreaturen/barsboldia.md), [Apatosaurus](kreaturen/apatosaurus.md) | [Spinosaurus](kreaturen/spinosaurus.md), Deinosuchus, Deinocheirus, Tylosaurus, Leedsichthys, [Megalodon](kreaturen/megalodon.md) (Vorschlag), [Himalayasaurus](kreaturen/himalayasaurus.md) (Vorschlag) |
+| Makrofauna | [Achillobator](kreaturen/achillobator.md), [Utahraptor](kreaturen/utahraptor.md), [Alioramus](kreaturen/alioramus.md), [Ceratosaurus](kreaturen/ceratosaurus.md), [Concavenator](kreaturen/concavenator.md), [Metriacanthosaurus](kreaturen/metriacanthosaurus.md), [Megalania](kreaturen/megalania.md), [Citipati](kreaturen/citipati.md), [Tenontosaurus](kreaturen/tenontosaurus.md), [Kentrosaurus](kreaturen/kentrosaurus.md), [Lurdusaurus](kreaturen/lurdusaurus.md), [Styracosaurus](kreaturen/styracosaurus.md), [Albertaceratops](kreaturen/albertaceratops.md), [Lambeosaurus](kreaturen/lambeosaurus.md), [Anodontosaurus](kreaturen/anodontosaurus.md), [Nasutoceratops](kreaturen/nasutoceratops.md) (Vorschlag), [Miragaia](kreaturen/miragaia.md) (Vorschlag) | [Austroraptor](kreaturen/austroraptor.md), [Kaiwhekea](kreaturen/kaiwhekea.md), [Eurhinosaurus](kreaturen/eurhinosaurus.md) |
+| Megafauna | [Yutyrannus](kreaturen/yutyrannus.md), [Daspletosaurus](kreaturen/daspletosaurus.md), [Pycnonemosaurus](kreaturen/pycnonemosaurus.md), [Allosaurus](kreaturen/allosaurus.md), [Maip](kreaturen/maip.md), [Torvosaurus](kreaturen/torvosaurus.md), [Suchomimus](kreaturen/suchomimus.md), [Iguanodon](kreaturen/iguanodon.md), [Pachyrhinosaurus](kreaturen/pachyrhinosaurus.md), [Yunnanosaurus](kreaturen/yunnanosaurus.md), [Amargasaurus](kreaturen/amargasaurus.md), [Stegosaurus](kreaturen/stegosaurus.md), [Hatzegopteryx](kreaturen/hatzegopteryx.md), [Quetzalcoatlus](kreaturen/quetzalcoatlus.md) | [Sarcosuchus](kreaturen/sarcosuchus.md) |
+| Gigafauna | [Tyrannosaurus](kreaturen/tyrannosaurus.md), [Giganotosaurus](kreaturen/giganotosaurus.md), [Tyrannotitan](kreaturen/tyrannotitan.md), [Eotriceratops](kreaturen/eotriceratops.md), [Therizinosaurus](kreaturen/therizinosaurus.md), [Parasaurolophus](kreaturen/parasaurolophus.md), [Barsboldia](kreaturen/barsboldia.md), [Apatosaurus](kreaturen/apatosaurus.md) | [Spinosaurus](kreaturen/spinosaurus.md), [Deinosuchus](kreaturen/deinosuchus.md), [Deinocheirus](kreaturen/deinocheirus.md), [Tylosaurus](kreaturen/tylosaurus.md), [Leedsichthys](kreaturen/leedsichthys.md), [Megalodon](kreaturen/megalodon.md), [Himalayasaurus](kreaturen/himalayasaurus.md) |
 | Terafauna | [Argentinosaurus](kreaturen/argentinosaurus.md) | |
 
-- **Noch ohne feste Klasse:** Nasutoceratops (Kampfgewicht 3200) und Miragaia passen zu Makrofauna, Megalodon (6000) und Himalayasaurus zu Gigafauna. Der Riesensalamander ist noch offen.
+- **Noch ohne feste Klasse:** Nasutoceratops (Kampfgewicht 3200) und Miragaia passen zu Makrofauna. Der [Riesensalamander](kreaturen/riesensalamander.md) ist noch offen.
 
 ## Ernährung
 
@@ -74,10 +74,10 @@ Wer noch ohne feste Klasse ist, steht als Vorschlag drin.
 | **Carnivore** | Fleisch: Beute, Aas, Eier |
 | **Herbivore** | nur Pflanzen |
 | **Piscivore** | Critter, meistens Fisch, und Aas. Critter sind die kleinen KI-Tiere wie Fische und Kleintiere. Ein Piscivore jagt keine anderen Spieler |
-| **Filterfeeder** | filtert Plankton und kleine Fische aus dem Wasser, heute nur der Leedsichthys |
+| **Filterfeeder** | filtert Plankton und kleine Fische aus dem Wasser, heute nur der [Leedsichthys](kreaturen/leedsichthys.md) |
 
 - **Schneller wachsen:** Herbivoren, Piscivoren und Filterfeeder wachsen 20 % schneller, siehe oben.
-- **Piscivoren heute:** [Tropeognathus](kreaturen/tropeognathus.md), [Himalayasaurus](kreaturen/himalayasaurus.md), [Rhamphorhynchus](kreaturen/rhamphorhynchus.md) und [Austroraptor](kreaturen/austroraptor.md).
+- **Piscivoren heute:** [Tropeognathus](kreaturen/tropeognathus.md), [Himalayasaurus](kreaturen/himalayasaurus.md), [Rhamphorhynchus](kreaturen/rhamphorhynchus.md), [Austroraptor](kreaturen/austroraptor.md), [Kaiwhekea](kreaturen/kaiwhekea.md), [Eurhinosaurus](kreaturen/eurhinosaurus.md) und der [Riesensalamander](kreaturen/riesensalamander.md).
 - **Keine Allesfresser.** Wer neben Fleisch auch Pilze oder Insekten frisst, ist Carnivore, so wie Metriacanthosaurus und Microraptor.
 - **Fischer, die auch Spieler jagen, sind Carnivoren:** Der [Thalassodromeus](kreaturen/thalassodromeus.md) jagt den Rhamphorhynchus, der [Concavenator](kreaturen/concavenator.md) junge Lurdusaurus und Kentrosaurus. Ebenso [Suchomimus](kreaturen/suchomimus.md) und [Spinosaurus](kreaturen/spinosaurus.md).
 
@@ -120,7 +120,7 @@ Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der J
 
 - **Ein Primary, manchmal ein Secondary.** Territoriale und sesshafte Kreaturen haben genau ein Primary. Manche haben dazu ein Secondary. Nomaden haben keins von beiden.
 - **Nur im Primary:** nisten, balzen und ein Territory beanspruchen.
-- **Ausnahmen stehen im Profil.** Der Hatzegopteryx und der Komodo-Drache haben ihr Primary überall, wo sie jagen.
+- **Ausnahmen stehen im Profil.** Der Hatzegopteryx und der Komodo-Drache haben ihr Primary überall, wo sie jagen. Der Megalodon ist in der Kältezeit Nomade und hat dann kein Primary, aber das Brackwasser als Secondary.
 - **Varianten:** Jede Variante hat ihr eigenes Primary, so wie die drei des [Megalania](kreaturen/megalania.md).
 - **Im Profil:** „(Primary)“ und „(Secondary)“ stehen hinter dem Ökosystem. Das Wort Kerngebiet gibt es dafür nicht mehr.
 
@@ -185,7 +185,7 @@ Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann 
 
 ## Vorschlag: Tags je Kreatur
 
-Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Tabelle wird mitgezogen. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Deinosuchus und Sarcosuchus haben noch keine eigene Seite. Ein Teil der Schedules kam anfangs aus den Dynasty-Profilen. In jeder Ökosystem-Runde wird er nach dem Vorbild neu geprüft.
+Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Tabelle wird mitgezogen. Kurz steht Ambush für Ambush Predation und Persistence für Persistence Hunting. Ein Teil der Schedules kam anfangs aus den Dynasty-Profilen. In jeder Ökosystem-Runde wird er nach dem Vorbild neu geprüft.
 
 | Kreatur | Hunting | Prey | Schedule |
 |---|---|---|---|
@@ -204,20 +204,24 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Citipati | | Flighty | Diurnal |
 | Concavenator | Tandem Hunting (als Paar), Mobbing (als Familie) | Flighty | Diurnal |
 | Daspletosaurus | Ambush, Tandem Hunting, Mobbing (als kleine Familie) | Aggressive Defense | Crepuscular, Nocturnal |
+| Deinocheirus | | Hyper-aggressive Defense | Crepuscular, Nocturnal |
 | Deinonychus | Ambush, Tandem Hunting, Mobbing (als Familie), Scrounging | Flighty | Crepuscular, Nocturnal |
 | Deinosuchus | Ambush | Aggressive Defense | Crepuscular, Nocturnal |
 | Dryosaurus | | Flighty | Diurnal |
 | Eotriceratops | | Aggressive Defense, Cooperative Defense (Kühe mit Kälbern) | Diurnal |
+| Eurhinosaurus | | Flighty | Nocturnal |
 | Giganotosaurus | Ambush, Mobbing (das Rudel), Tandem Hunting (zwei Männchen) | Aggressive Defense | Crepuscular, Nocturnal |
 | Hatzegopteryx | Ambush | Flighty | Diurnal |
-| Himalayasaurus | | Flighty | Cathemeral (Vorschlag) |
+| Himalayasaurus | | Flighty, Cooperative Defense (für die Kälber) | Cathemeral |
 | Iguanodon | | Cooperative Defense | Cathemeral |
+| Kaiwhekea | | Flighty | Cathemeral |
 | Kentrosaurus | | Cooperative Defense, Flighty (allein) | Diurnal |
 | Lambeosaurus | | Flighty | Diurnal |
+| Leedsichthys | | Flighty | Cathemeral |
 | Lurdusaurus | | Flighty | Crepuscular |
 | Maip | Persistence, Tandem Hunting, Mobbing (zu dritt) | Flighty | Nocturnal |
 | Megalania | Baumdrache: Ambush, Scrounging. Komodo-Drache: Ambush, Persistence, Scrounging. Wüstendrache: Ambush, Scrounging | Flighty | Diurnal |
-| Megalodon | Ambush | Aggressive Defense | Cathemeral (Vorschlag) |
+| Megalodon | Ambush | Aggressive Defense | Crepuscular, Diurnal |
 | Metriacanthosaurus | Persistence, Scrounging | Flighty | Nocturnal |
 | Microraptor | Scrounging | Flighty | Crepuscular, Nocturnal |
 | Miragaia | | Aggressive Defense | Nocturnal |
@@ -229,8 +233,9 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Pycnonemosaurus | Ambush, Tandem Hunting und Mobbing (Männchen) | Flighty | Diurnal |
 | Quetzalcoatlus | Ambush, Scrounging | Flighty | Diurnal |
 | Rhamphorhynchus | | Flighty | Diurnal |
+| Riesensalamander | | Flighty | Nocturnal |
 | Sarcosuchus | Ambush | Flighty (an Land) | Crepuscular, Nocturnal |
-| Spinosaurus | Ambush | Aggressive Defense | Cathemeral |
+| Spinosaurus | Ambush | Aggressive Defense | Diurnal, Crepuscular |
 | Stegosaurus | | Aggressive Defense | Crepuscular, Nocturnal |
 | Struthiomimus | | Flighty | Diurnal |
 | Styracosaurus | | Cooperative Defense, Flighty (vor dem Clan) | Diurnal |
@@ -240,13 +245,14 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Therizinosaurus | | Aggressive Defense | Diurnal |
 | Torvosaurus | Persistence, Mobbing (im Rudel), Tandem Hunting (das Elternpaar) | Flighty | Diurnal, Crepuscular |
 | Tropeognathus | | Flighty | Cathemeral |
+| Tylosaurus | Ambush | Aggressive Defense | Cathemeral |
 | Tyrannosaurus | Ambush | Aggressive Defense | Cathemeral, in der Kältezeit keiner |
 | Tyrannotitan | Ambush | Aggressive Defense | Cathemeral |
 | Utahraptor | Ambush | Flighty | Crepuscular |
 | Yunnanosaurus | | Flighty, Cooperative Defense (für die Kälber) | Crepuscular |
 | Yutyrannus | Mobbing, Persistence | Flighty | Crepuscular, Nocturnal |
 
-- **Hyper-aggressive Defense** hat noch kein Profil. Am nächsten liegt der Deinocheirus, das Flusspferd im Brackwasser.
+- **Hyper-aggressive Defense** hat heute nur der Deinocheirus, das Flusspferd im Brackwasser.
 - **Barsboldia:** Crepuscular und Nocturnal wie der Kaffernbüffel. Der Maip jagt sie nachts in der Herde. Leichter kommt er an den Amargasaurus heran, der nachts ruht.
 
 ## Im Profil (Vorschlag)

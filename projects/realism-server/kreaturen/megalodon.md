@@ -1,13 +1,19 @@
 # Megalodon
 
-**Ökosysteme:** Ozean (Kelp Vale, Abyssal Depths, Stonebed Shoal), in der Kältezeit zieht er ins Brackwasser im Süden (Mudflats, Coastland Swamp, Stillwater Bog). Die Küste meidet er
+**Ökosysteme:** Ozean (Primary): Kelp Vale, Abyssal Depths, Stonebed Shoal. In der Kältezeit hat er kein Primary, nur das Brackwasser im Süden als Secondary: Mudflats, Coastland Swamp, Stillwater Bog. Die Küste meidet er
 **Rolle:** Jäger der Riesen, der größte Hai
-**Rivale:** Tylosaurus: Ihr teilt euch den Ozean. Er jagt das Mittelgroße, du die Riesen. Die Küste gehört ihm
-**Konkurrent:** Deinosuchus: In der Kältezeit lauert ihr beide an den Mündungen auf die Wanderer
-**Beute:** am liebsten junge Leedsichthys. Dazu schwache und junge [Himalayasaurus](himalayasaurus.md) draußen beim Fischen und Aas, in der Kältezeit im Brackwasser die Wanderer, die heimwärts über die Flüsse ziehen, und Fisch
-**Gefahr:** Junge im Ozean: der Tylosaurus, Junge im Brackwasser: der Deinosuchus
+**Rivale:** [Tylosaurus](tylosaurus.md): Ihr teilt euch den Ozean. Er jagt das Mittelgroße, du die Riesen. Die Küste gehört ihm
+**Konkurrent:** [Deinosuchus](deinosuchus.md): In der Kältezeit lauert ihr beide an den Mündungen auf die Wanderer
+**Beute:** am liebsten junge [Leedsichthys](leedsichthys.md). Dazu schwache und junge [Himalayasaurus](himalayasaurus.md) draußen beim Fischen und Aas, in der Kältezeit im Brackwasser die Wanderer, die heimwärts über die Flüsse ziehen, und Fisch
+**Gefahr:** Junge im Ozean: der [Tylosaurus](tylosaurus.md), Junge im Brackwasser: der [Deinosuchus](deinosuchus.md)
 **Lebt wie:** ein Weißer Hai
 **Mod:** Megalodon (Werte mit `Megalodon.`)
+**Größenklasse:** Gigafauna
+**Ernährung:** Carnivore
+**Gebietsart:** Sedentary in der Regen- und Trockenzeit, Nomadic in der Kältezeit
+**Hunting:** Ambush Predation
+**Prey:** Aggressive Defense
+**Schedule:** Crepuscular, Diurnal
 
 ## Werte: so soll er sich anfühlen
 
@@ -26,13 +32,14 @@
 - **Von unten und von hinten.** Du schwimmst unter der Beute an und beißt in Schwanz und Flossen. Was nicht mehr schwimmen kann, entkommt dir nicht. Misslingt der erste Angriff, verfolgst du sie nicht lange, dafür reicht deine Ausdauer nicht.
 - **Die Jungen und Schwachen der Riesen.** Ein erwachsener Leedsichthys gewinnt gegen dich: Du brauchst für ihn 50 Sekunden, er für dich 38, weil sein Panzer doppelt so dick ist wie deiner. Seine Jungen packst du bis Subadult.
 - **Der Speck des Himalayasaurus.** Für einen gesunden Erwachsenen bräuchtest du 52 Sekunden. Du holst dir die Jungen und die Schwachen, die allein draußen fischen.
+- **Am liebsten im ersten Licht.** Wie die Weißen Haie vor Seal Island in Südafrika jagst du vor allem früh am Morgen. Im Halbdunkel sieht dich die Beute von oben schlecht.
 - **Aas ist ein Festmahl.** Ein toter Riese ernährt dich lange. Wie die Weißen Haie an einem Walkadaver dürfen sich dort mehrere Megalodons treffen.
 
 ## So funktionierst du am besten
 
 - **Allein.** Weiße Haie sind Einzelgänger und treffen sich nur, wo es viel Futter gibt. Eine Gruppe seid ihr nicht.
 - **Der Ozean ist dein Zuhause.** Kelp Vale, Abyssal Depths und Stonebed Shoal, dort, wo die Leedsichthys fressen und die Himalayas fischen.
-- **In der Kältezeit ziehst du nach Süden.** Wird dir das Meer im Norden zu kalt, ziehst du über Stonebed Shoal ins wärmere Brackwasser im Süden: in die Mudflats, den Coastland Swamp und weiter bis Stillwater Bog. Dort warten die Wanderer, die in der Kältezeit heimwärts über die Flüsse ziehen. Mit der Regenzeit kehrst du in den Ozean zurück.
+- **In der Kältezeit ziehst du nach Süden.** Wird dir das Meer im Norden zu kalt, ziehst du über Stonebed Shoal ins wärmere Brackwasser im Süden: in die Mudflats, den Coastland Swamp und weiter bis Stillwater Bog. Dort warten die Wanderer, die in der Kältezeit heimwärts über die Flüsse ziehen. Mit der Regenzeit kehrst du in den Ozean zurück. Solange du unterwegs bist, hast du kein Primary. Das Brackwasser ist dann dein Secondary. Die genaue Route kommt mit der Migrationskarte, die noch offen ist.
 - **Nicht in die engen Oberläufe und nicht in den Norden (Vorschlag).** In Cedrus Forest und Cliff Edge Falls ist das Wasser zu schmal für dich. Tallbrush Coasts liegt im kalten Norden, dort hättest du nichts gewonnen.
 - **Nicht an die Küste.** Die Wasserarme zwischen den Inseln gehören dem Tylosaurus. Dort ist er der Wendigere, und du kämpfst zu seinen Bedingungen.
 
