@@ -3,12 +3,12 @@
 **Ökosysteme:** [Wald](../oekosysteme/wald.md) (Primary) und [Berge](../oekosysteme/berge.md) (Secondary)
 **Rolle:** Pflanzenfresser
 **Gefahr:** [Tyrannosaurus](tyrannosaurus.md)
-**Lebt wie:** offen
+**Lebt wie:** ein Dachs mit Winterruhe in der Höhle, gepanzert wie ein Gürteltier
 **Größenklasse:** Makrofauna
 **Ernährung:** Herbivore
 **Gebietsart:** Sedentary
 **Prey:** Aggressive Defense
-**Schedule:** Diurnal, in der Kältezeit keiner
+**Schedule:** Crepuscular, Nocturnal, in der Kältezeit keiner
 
 ## Werte: so soll er sich anfühlen
 

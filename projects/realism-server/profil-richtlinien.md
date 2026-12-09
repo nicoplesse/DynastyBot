@@ -187,7 +187,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Alioramus | Persistence, Tandem Hunting (als Paar), Mobbing (im Rudel), Scrounging | Flighty | Diurnal, Crepuscular |
 | Allosaurus | Ambush | Flighty | Crepuscular |
 | Amargasaurus | | Cooperative Defense, Aggressive Defense (alte Bullen allein) | Diurnal |
-| Anodontosaurus | | Aggressive Defense | Diurnal, in der Kältezeit keiner |
+| Anodontosaurus | | Aggressive Defense | Crepuscular, Nocturnal, in der Kältezeit keiner |
 | Apatosaurus | | Aggressive Defense | Diurnal |
 | Argentinosaurus | | Aggressive Defense | Cathemeral |
 | Austroraptor | | Flighty | Cathemeral |
@@ -204,7 +204,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Giganotosaurus | Ambush, Tandem Hunting und Mobbing (nur gegen Sauropoden) | Aggressive Defense | Crepuscular, Nocturnal |
 | Hatzegopteryx | Ambush | Flighty | Diurnal |
 | Himalayasaurus | | Flighty | Cathemeral (Vorschlag) |
-| Iguanodon | | Cooperative Defense | Diurnal |
+| Iguanodon | | Cooperative Defense | Cathemeral |
 | Kentrosaurus | | Cooperative Defense, Flighty (allein) | Cathemeral |
 | Lambeosaurus | | Flighty | Diurnal |
 | Lurdusaurus | | Flighty | Cathemeral |
@@ -216,7 +216,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Miragaia | | Aggressive Defense | Nocturnal |
 | Nasutoceratops | | Aggressive Defense | Crepuscular |
 | Pachycephalosaurus | | Flighty | Diurnal |
-| Pachyrhinosaurus | | Cooperative Defense, Aggressive Defense | Diurnal |
+| Pachyrhinosaurus | | Cooperative Defense, Aggressive Defense | Cathemeral |
 | Parasaurolophus | | Flighty | Diurnal |
 | Psittacosaurus | | Flighty | Diurnal |
 | Pycnonemosaurus | Ambush, Tandem Hunting und Mobbing (Männchen) | Flighty | Diurnal |
@@ -228,7 +228,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Struthiomimus | | Flighty | Cathemeral |
 | Styracosaurus | | Cooperative Defense, Flighty (vor dem Clan) | Cathemeral |
 | Suchomimus | Ambush | Aggressive Defense | Cathemeral |
-| Tenontosaurus | | Flighty, Aggressive Defense (Kühe mit Kälbern) | Cathemeral |
+| Tenontosaurus | | Flighty, Aggressive Defense (Kühe mit Kälbern) | Crepuscular |
 | Thalassodromeus | Mobbing (im Schwarm), Scrounging | Flighty | Diurnal |
 | Therizinosaurus | | Aggressive Defense | Diurnal |
 | Torvosaurus | Mobbing, Persistence | Flighty | Diurnal, Crepuscular |
@@ -236,8 +236,8 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Tyrannosaurus | Ambush | Aggressive Defense | Cathemeral, in der Kältezeit keiner |
 | Tyrannotitan | Ambush | Aggressive Defense | Nocturnal |
 | Utahraptor | Ambush | Flighty | Crepuscular |
-| Yunnanosaurus | | Flighty, Cooperative Defense (für die Kälber) | Cathemeral |
-| Yutyrannus | Mobbing, Persistence | Flighty | Cathemeral |
+| Yunnanosaurus | | Flighty, Cooperative Defense (für die Kälber) | Crepuscular |
+| Yutyrannus | Mobbing, Persistence | Flighty | Crepuscular, Nocturnal |
 
 - **Hyper-aggressive Defense** hat noch kein Profil. Am nächsten liegt der Deinocheirus, das Flusspferd im Brackwasser.
 - **Barsboldia:** Diurnal, denn der Maip jagt Herdentiere, „die nachts ruhen“.

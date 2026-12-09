@@ -10,7 +10,7 @@
 **Gebietsart:** Territorial (Core Territory Medium, Outer Territory Large)
 **Hunting:** Mobbing, Persistence Hunting
 **Prey:** Flighty, wenn du allein bist
-**Schedule:** Cathemeral
+**Schedule:** Crepuscular, Nocturnal
 
 ## Werte: so soll er sich anfühlen
 

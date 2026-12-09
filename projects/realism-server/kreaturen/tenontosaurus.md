@@ -8,7 +8,7 @@
 **Ernährung:** Herbivore
 **Gebietsart:** Sedentary
 **Prey:** Flighty, Aggressive Defense (Kühe mit Kälbern)
-**Schedule:** Cathemeral
+**Schedule:** Crepuscular
 
 ## Werte: so soll er sich anfühlen
 

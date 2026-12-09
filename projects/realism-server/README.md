@@ -11,7 +11,7 @@ Ideen und Vorlagen für einen eigenen Path-of-Titans-Realism-Server.
 - **Ökosysteme statt POI-Listen.** Die Karte (Riparia) ist in Ökosysteme aufgeteilt. Jede Kreatur bekommt ihre Ökosysteme und weiß damit sofort: Dort gehöre ich hin, dort bleibe ich.
 - **Jedes Ökosystem hat seine Apex-Jäger und Apex-Pflanzenfresser.**
 - **Jedes Ökosystem hat seinen Flieger, und jeder Flieger hat eine Nische, die zu seinen Fähigkeiten passt.** Der Hatzegopteryx beherrscht den Himmel über Wald, Bergen, Savanne und Wüste und duldet dort keinen anderen Flieger. Die anderen leben, wo er nicht ist: der Quetzalcoatlus in den Tropen, Thalassodromeus und Rhamphorhynchus im Delta, der Tropeognathus über dem Ozean. Siehe [Flieger](#flieger).
-- **Die Ausnahme sind die Wanderer.** Fünf Arten ziehen durch alle Ökosysteme außer der Wüste: Parasaurolophus (wie das Gnu, ein Läufer), Barsboldia (wie der Kaffernbüffel, ein Kämpfer), Iguanodon, Camptosaurus und Struthiomimus. In der Regenzeit brüten Parasaurolophus in Delta und Savanne, Barsboldia in den Tropen und im Delta, Iguanodon in Wald und Bergen. Die Sauropoden (Apatosaurus, Argentinosaurus) leben in der Savanne, ziehen durch die Wüste und nisten am Vulkan der Tropen. Ihre Jungen bleiben dort, bis sie Subadult sind.
+- **Die Ausnahme sind die Wanderer.** Fünf Arten ziehen durch alle Ökosysteme außer der Wüste: Parasaurolophus (wie das Gnu, ein Läufer), Barsboldia (wie der Kaffernbüffel, ein Kämpfer), Iguanodon (wie das Karibu), Camptosaurus und Struthiomimus. In der Regenzeit brüten Parasaurolophus in Delta und Savanne, Barsboldia in den Tropen und im Delta, Iguanodon in Wald und Bergen. Die Sauropoden (Apatosaurus, Argentinosaurus) leben in der Savanne, ziehen durch die Wüste und nisten am Vulkan der Tropen. Ihre Jungen bleiben dort, bis sie Subadult sind.
 - **Die Wüste ist anders.** Brutal heiß: Nur angepasste, eher kleinere Tiere leben dort, alle anderen können sie nicht betreten, und die Wüstenbewohner bleiben drin. Nur Apatosaurus und Argentinosaurus ziehen ab Subadult durch, bleiben dürfen sie nicht. Am Himmel ist der Hatzegopteryx die Ausnahme: Er jagt auch über der Wüste.
 - **Eine Art, mehrere Varianten.** Lebt eine Art in mehreren Ökosystemen ganz verschieden, bekommt sie dort eigene Varianten mit eigenem Vorbild und eigenem Revier. Werte pro Gebiet gibt es nicht, darum unterscheiden sich die Varianten über die Unterarten. Erstes Beispiel ist der [Megalania](kreaturen/megalania.md): Wüstendrache in der Wüste, Komodo-Drache in Delta und Savanne, Baumdrache in den Tropen.
 - **Drei Jahreszeiten.** Regenzeit, Trockenzeit und Kältezeit, jede mit eigenen Effekten. In der Regenzeit ist jeder Wanderer in seinem eigenen Ökosystem zu Hause und brütet dort. In der Trockenzeit wird das Futter knapp, und die Wanderer ziehen auf Futtersuche über die Karte, nur nicht in die Wüste. In der Kältezeit ziehen sie zurück nach Hause und suchen unterwegs Schutz vor der Kälte.
@@ -62,7 +62,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Tyrannosaurus](kreaturen/tyrannosaurus.md) | Wald, Berge | Apex-Jäger | Grizzlybär |
 | [Eotriceratops](kreaturen/eotriceratops.md) | Wald | Apex-Pflanzenfresser | Bison |
 | [Therizinosaurus](kreaturen/therizinosaurus.md) | Berge | Apex-Pflanzenfresser | Berggorilla |
-| [Anodontosaurus](kreaturen/anodontosaurus.md) | Wald, Berge | Pflanzenfresser, Winterschlaf in Höhlen | offen |
+| [Anodontosaurus](kreaturen/anodontosaurus.md) | Wald, Berge | Pflanzenfresser, Winterschlaf in Höhlen | Dachs, gepanzert wie ein Gürteltier |
 | [Pachycephalosaurus](kreaturen/pachycephalosaurus.md) | Berge | Pflanzenfresser | Steinbock |
 | [Yunnanosaurus](kreaturen/yunnanosaurus.md) | Berge | Pflanzenfresser in Herden | Takin |
 | [Utahraptor](kreaturen/utahraptor.md) | Berge | Jäger | Schneeleopard |
@@ -105,7 +105,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Deinonychus](kreaturen/deinonychus.md) | Wüste | kleiner Jäger, allein, zu zweit oder als Familie | Schabrackenschakal |
 | [Parasaurolophus](kreaturen/parasaurolophus.md) | alle außer Wüste | Wanderer | Gnu |
 | [Barsboldia](kreaturen/barsboldia.md) | alle außer Wüste | Wanderer, Kraftpaket | Kaffernbüffel |
-| [Iguanodon](kreaturen/iguanodon.md) | alle außer Wüste | Wanderer | offen |
+| [Iguanodon](kreaturen/iguanodon.md) | alle außer Wüste | Wanderer | Karibu |
 | [Camptosaurus](kreaturen/camptosaurus.md) | alle außer Wüste | Wanderer | offen |
 | [Struthiomimus](kreaturen/struthiomimus.md) | alle außer Wüste | Wanderer | offen |
 

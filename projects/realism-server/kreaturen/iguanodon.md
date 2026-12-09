@@ -3,12 +3,12 @@
 **Ökosysteme:** alle außer der [Wüste](../oekosysteme/wueste.md), als Wanderer; Zuhause in der Regenzeit: [Wald](../oekosysteme/wald.md) oder [Berge](../oekosysteme/berge.md)
 **Rolle:** Wanderer (Pflanzenfresser in Herden)
 **Gefahr:** die Jäger der Ökosysteme, die du durchziehst
-**Lebt wie:** offen
+**Lebt wie:** ein Karibu
 **Größenklasse:** Megafauna
 **Ernährung:** Herbivore
 **Gebietsart:** Sedentary in der Regenzeit, Nomadic in der Trocken- und Kältezeit
 **Prey:** Cooperative Defense
-**Schedule:** Diurnal
+**Schedule:** Cathemeral
 
 ## Werte: so soll er sich anfühlen
 

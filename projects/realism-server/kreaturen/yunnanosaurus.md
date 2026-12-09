@@ -8,7 +8,7 @@
 **Ernährung:** Herbivore
 **Gebietsart:** Sedentary
 **Prey:** Flighty, Cooperative Defense (die Großen stellen sich vor die Kälber)
-**Schedule:** Cathemeral
+**Schedule:** Crepuscular
 
 ## Werte: so soll er sich anfühlen
 

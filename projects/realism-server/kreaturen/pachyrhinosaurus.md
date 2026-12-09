@@ -8,7 +8,7 @@
 **Ernährung:** Herbivore
 **Gebietsart:** Sedentary
 **Prey:** Cooperative Defense, Aggressive Defense
-**Schedule:** Diurnal
+**Schedule:** Cathemeral
 
 ## Werte: so soll er sich anfühlen
 
