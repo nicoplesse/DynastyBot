@@ -90,7 +90,7 @@ Wer noch ohne feste Klasse ist, steht als Vorschlag drin.
 
 ## Gebietsarten
 
-Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der Jahreszeit oder vom Geschlecht ab, das steht dann im Profil. Beim Tyrannosaurus sind die Männchen territorial, die Weibchen sesshaft.
+Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der Jahreszeit oder vom Geschlecht ab, das steht dann im Profil. Beim Tyrannosaurus sind die Männchen territorial, die Weibchen sesshaft. Beim Giganotosaurus ist das Rudel territorial, junge Männchen ohne Rudel sind sesshaft.
 
 ### Territorial
 
@@ -124,9 +124,16 @@ Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der J
 - **Varianten:** Jede Variante hat ihr eigenes Primary, so wie die drei des [Megalania](kreaturen/megalania.md).
 - **Im Profil:** „(Primary)“ und „(Secondary)“ stehen hinter dem Ökosystem. Das Wort Kerngebiet gibt es dafür nicht mehr.
 
+## Höhlen
+
+- **Nur wenige dürfen hinein.** Höhlen gibt es heute nur in der Wüste. Hinein dürfen Albertaceratops, Citipati, Psittacosaurus, Dryosaurus und Deinonychus. Ihre Profile haben die Zeile Höhlen.
+- **Meist Schatten oder Versteck.** Albertaceratops und Citipati warten dort die Mittagshitze ab, der Psittacosaurus versteckt sich dort.
+- **Ein Revier in der Höhle nur, wo das Vorbild es erklärt.** Der Dryosaurus hat dort sein Core Territory, wie Erdmännchen ihren Bau. Der Deinonychus hat dort seinen Bau, wie der Schakal.
+- **Wo die Höhlen liegen,** ist noch offen.
+
 ## Hunting-Tags
 
-Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann steht die Lage dabei, zum Beispiel „Mobbing (nur gegen Sauropoden)“.
+Jedes Tier kann mehrere Tags haben. Manche gelten nur in bestimmten Lagen, dann steht die Lage dabei, zum Beispiel „Mobbing (als Familie)“.
 
 | Tag | Wer | Regel |
 |---|---|---|
@@ -183,7 +190,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Kreatur | Hunting | Prey | Schedule |
 |---|---|---|---|
 | Achillobator | Ambush | Flighty | Crepuscular, Nocturnal |
-| Albertaceratops | | Aggressive Defense | Cathemeral |
+| Albertaceratops | | Aggressive Defense | Crepuscular |
 | Alioramus | Persistence, Tandem Hunting (als Paar), Mobbing (im Rudel), Scrounging | Flighty | Diurnal, Crepuscular |
 | Allosaurus | Ambush | Flighty | Crepuscular, Nocturnal |
 | Amargasaurus | | Cooperative Defense, Aggressive Defense (alte Bullen allein) | Diurnal |
@@ -196,12 +203,12 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Ceratosaurus | Mobbing, Persistence, Scrounging | Flighty | Crepuscular, Nocturnal |
 | Citipati | | Flighty | Diurnal |
 | Concavenator | Tandem Hunting (als Paar), Mobbing (als Familie) | Flighty | Diurnal |
-| Daspletosaurus | Ambush, Tandem Hunting | Aggressive Defense | Crepuscular, Nocturnal |
-| Deinonychus | Tandem Hunting, Mobbing (als Familie) | Flighty | Crepuscular, Nocturnal |
+| Daspletosaurus | Ambush, Tandem Hunting, Mobbing (als kleine Familie) | Aggressive Defense | Crepuscular, Nocturnal |
+| Deinonychus | Ambush, Tandem Hunting, Mobbing (als Familie), Scrounging | Flighty | Crepuscular, Nocturnal |
 | Deinosuchus | Ambush | Aggressive Defense | Crepuscular, Nocturnal |
-| Dryosaurus | | Flighty | Cathemeral |
+| Dryosaurus | | Flighty | Diurnal |
 | Eotriceratops | | Aggressive Defense, Cooperative Defense (Kühe mit Kälbern) | Diurnal |
-| Giganotosaurus | Ambush, Tandem Hunting und Mobbing (nur gegen Sauropoden) | Aggressive Defense | Crepuscular, Nocturnal |
+| Giganotosaurus | Ambush, Mobbing (das Rudel), Tandem Hunting (zwei Männchen) | Aggressive Defense | Crepuscular, Nocturnal |
 | Hatzegopteryx | Ambush | Flighty | Diurnal |
 | Himalayasaurus | | Flighty | Cathemeral (Vorschlag) |
 | Iguanodon | | Cooperative Defense | Cathemeral |
@@ -209,7 +216,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Lambeosaurus | | Flighty | Diurnal |
 | Lurdusaurus | | Flighty | Crepuscular |
 | Maip | Persistence, Tandem Hunting, Mobbing (zu dritt) | Flighty | Nocturnal |
-| Megalania | Baumdrache: Ambush, Scrounging. Komodo-Drache: Ambush, Persistence, Scrounging. Wüstendrache: Ambush | Flighty | Diurnal |
+| Megalania | Baumdrache: Ambush, Scrounging. Komodo-Drache: Ambush, Persistence, Scrounging. Wüstendrache: Ambush, Scrounging | Flighty | Diurnal |
 | Megalodon | Ambush | Aggressive Defense | Cathemeral (Vorschlag) |
 | Metriacanthosaurus | Persistence, Scrounging | Flighty | Nocturnal |
 | Microraptor | Scrounging | Flighty | Crepuscular, Nocturnal |
@@ -250,8 +257,9 @@ Der Kopf jedes Profils bekommt neue Zeilen:
 - **Ernährung:** z. B. Carnivore
 - **Gebietsart:** z. B. Territorial, Core Territory Medium, Outer Territory Large
 - **Apex:** nur bei den Apex eines Ökosystems, mit dem Ökosystem
-- **Hunting:** z. B. Ambush Predation, Tandem Hunting und Mobbing (nur gegen Sauropoden)
+- **Hunting:** z. B. Ambush Predation, Mobbing (das Rudel), Tandem Hunting (zwei Männchen)
 - **Prey:** z. B. Flighty
 - **Schedule:** z. B. Crepuscular, Nocturnal
+- **Höhlen:** nur bei denen, die hinein dürfen, mit dem Zweck
 
 Die Zeile Ökosysteme nennt Primary und Secondary, bei Nomaden die Route. Territoriale Dinos sagen unter „Dein Revier“, wen sie in welchem Gebiet dulden. Was sich je Season ändert, steht unter „Jahreszeiten“.

@@ -45,8 +45,14 @@ Welche Unterart zu welcher Variante passt, ist ebenfalls ein Vorschlag.
 
 ## Wüstendrache: die Wüste
 
+- **Primary:** Wüste
+- **Gebietsart:** Sedentary
+- **Hunting:** Ambush Predation, Scrounging
+- **Prey:** Flighty
+- **Schedule:** Diurnal
+
 - **Dein Revier ist Dry Fang Canyon.** Fels, Spalten und die drei Oasen Sharptooth Oasis, Helix Pond und Triad Falls. Rockfall Hill ist dein Sonnenfelsen.
-- **Hitze ist deine Stärke.** In der Mittagshitze bist du voll da, wenn andere Schatten suchen. Nachts ziehst du dich in Höhlen und Felsspalten zurück.
+- **Hitze ist deine Stärke.** In der Mittagshitze bist du voll da, wenn andere Schatten suchen. Nachts ziehst du dich in Felsspalten und unter Überhänge zurück. In die Höhlen gehst du nicht.
 - **Lauern an den Oasen und Felsen.** Am liebsten Citipati, dazu Psittacosaurus, Dryosaurus und alles, was unvorsichtig ans Wasser kommt.
 - **Aas gehört dir auch.** Du findest jeden Kadaver in der Wüste, auch die Reste des Daspletosaurus.
 

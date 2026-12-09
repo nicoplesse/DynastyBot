@@ -81,7 +81,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Nasutoceratops](kreaturen/nasutoceratops.md) (Mod: Nasutoceratops) | Tropisch | Pflanzenfresser in kleinen Gruppen | Sumpfhirsch |
 | [Quetzalcoatlus](kreaturen/quetzalcoatlus.md) | Tropisch | Flieger am Boden | Marabu |
 | [Concavenator](kreaturen/concavenator.md) | Tropisch | Jäger am Wasser | Riesenotter |
-| [Giganotosaurus](kreaturen/giganotosaurus.md) | Savanne | Apex-Jäger | Löwe |
+| [Giganotosaurus](kreaturen/giganotosaurus.md) | Savanne | Apex-Jäger im Rudel | Löwe |
 | [Argentinosaurus](kreaturen/argentinosaurus.md) | Savanne, zieht durch die Wüste, Kinderstube in den Tropen | Apex-Pflanzenfresser, Wanderer | Afrikanischer Elefant |
 | [Apatosaurus](kreaturen/apatosaurus.md) | Savanne, zieht durch die Wüste, Kinderstube in den Tropen | Pflanzenfresser, Wanderer | Asiatischer Elefant |
 | [Ceratosaurus](kreaturen/ceratosaurus.md) | Savanne | Jäger und Aasfresser | Tüpfelhyäne |

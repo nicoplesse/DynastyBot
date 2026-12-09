@@ -5,6 +5,13 @@
 **Beute:** am liebsten [Psittacosaurus](psittacosaurus.md) und [Dryosaurus](dryosaurus.md), dazu die Nester der [Citipati](citipati.md) und Aas, das der Wüstenlöwe übrig lässt
 **Gefahr:** [Daspletosaurus](daspletosaurus.md), [Megalania](megalania.md)
 **Lebt wie:** ein Schabrackenschakal: allein, zu zweit oder als Familie
+**Größenklasse:** Mesofauna
+**Ernährung:** Carnivore
+**Gebietsart:** Territorial (Core Territory Small, Outer Territory Medium)
+**Hunting:** Ambush Predation, Tandem Hunting (zu zweit), Mobbing (als Familie), Scrounging
+**Prey:** Flighty
+**Schedule:** Crepuscular, Nocturnal
+**Höhlen:** dein Bau, dein Core Territory
 
 Er spielt hier die Rolle des Velociraptor, des echten Raptors der Gobi-Wüste.
 
@@ -19,9 +26,15 @@ Er spielt hier die Rolle des Velociraptor, des echten Raptors der Gobi-Wüste.
 
 - **Psittacosaurus ist deine Beute.** Du schlägst an den Felsen zu, bevor die Wache die Gruppe warnt.
 - **Allein, zu zweit oder als Familie.** Kleine Beute holst du allein. Ein Paar hält zusammen ein Revier, und die Jungen des Vorjahres bleiben oft als Helfer. Einen Dryosaurus, der größer ist als du, jagt ihr lieber zu zweit.
-- **Dämmerung und Nacht.** Dann bist du unterwegs, mittags liegst du im Schatten.
-- **Reste vom Wüstenlöwen.** Wie Schakale den Löwen folgst du dem Daspletosaurus und holst dir, was er übrig lässt. Halte Abstand, bis er satt ist.
+- **Dämmerung und Nacht.** Dann bist du unterwegs, mittags liegst du in deinem Bau.
+- **Reste vom Wüstenlöwen.** Wie Schakale den Löwen folgst du dem Daspletosaurus und holst dir, was er übrig lässt. Oder du schnappst dir ein Stück, während er frisst. Dafür brauchst du keine Challenge.
 - **Aus dem Weg gehen.** Daspletosaurus und Megalania sind zu groß für dich.
+
+## Dein Revier
+
+- **Core Territory (Small): dein Bau.** Eine Höhle, in der eure Jungen aufwachsen, so wie die Schakale ihre Jungen im Bau großziehen. Hier duldet ihr nur euer Paar und eure Helfer.
+- **Outer Territory (Medium):** Euer Jagdgebiet. Fremde Paare duldet ihr hier nicht.
+- **Keine fremden Reviere:** In eurem Gebiet darf kein anderer Raptor sein Core Territory haben. Auf der Durchreise lasst ihr jeden durch.
 
 ## Hintergrund
 

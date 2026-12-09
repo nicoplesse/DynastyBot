@@ -2,7 +2,7 @@
 
 **Ökosysteme:** als Nomade ohne Primary: zu Hause in der [Savanne](../oekosysteme/savanne.md), zieht durch die [Wüste](../oekosysteme/wueste.md), nistet am Vulkan der [Tropen](../oekosysteme/tropisch.md) und wächst dort bis Subadult auf
 **Rolle:** Pflanzenfresser und Wanderer
-**Gefahr:** [Giganotosaurus](giganotosaurus.md) in kleinen Gruppen, als Jungtier [Tyrannotitan](tyrannotitan.md)
+**Gefahr:** [Giganotosaurus](giganotosaurus.md) im Rudel, als Jungtier [Tyrannotitan](tyrannotitan.md)
 **Lebt wie:** ein Asiatischer Elefant
 **Größenklasse:** Gigafauna
 **Ernährung:** Herbivore

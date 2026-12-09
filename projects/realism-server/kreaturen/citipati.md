@@ -4,6 +4,12 @@
 **Rolle:** Pflanzenfresser
 **Gefahr:** [Daspletosaurus](daspletosaurus.md)
 **Lebt wie:** ein Strauß
+**Größenklasse:** Makrofauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary
+**Prey:** Flighty
+**Schedule:** Diurnal
+**Höhlen:** darf hinein, mittags als Schatten. Das Nest bleibt im Sand
 
 Ein echter Wüstendino: Citipati lebte zwischen den Sanddünen der Gobi.
 
@@ -17,6 +23,7 @@ Ein echter Wüstendino: Citipati lebte zwischen den Sanddünen der Gobi.
 
 - **Weit unterwegs:** Wie der Strauß ziehst du über große Strecken von Futter zu Futter.
 - **Nest im Sand:** Beide Eltern brüten und bewachen das Nest abwechselnd.
+- **Mittags Schatten in der Höhle.** In der größten Hitze ruhst du in einer Höhle. Wer gerade brütet, bleibt beim Nest, der andere geht in den Schatten.
 - **Rennen statt Kämpfen:** Kommt der Daspletosaurus, läufst du davon.
 
 ## Hintergrund

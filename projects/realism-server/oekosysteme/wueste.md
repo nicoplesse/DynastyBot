@@ -24,6 +24,13 @@ Nur an wenigen Stellen, den Oasen der Wüste: Sharptooth Oasis, Helix Pond und T
 - **Ausnahme am Himmel: der Hatzegopteryx.** Er segelt hoch über der Hitze, rastet auf den Klippen von Dry Fang Canyon und kommt nur zum Zustoßen herunter.
 - **Ausnahme: Apatosaurus und Argentinosaurus ab Subadult auf der Durchreise.** Sie halten die Hitze aus, aber nicht den Durst. Sie ziehen von Oase zu Oase und dann wieder hinaus. Bleiben dürfen sie nicht.
 
+## Höhlen
+
+- **Nicht für jeden.** In die Höhlen dürfen nur Albertaceratops, Citipati, Psittacosaurus, Dryosaurus und Deinonychus.
+- **Schatten und Versteck.** Albertaceratops und Citipati warten dort die Mittagshitze ab. Der Psittacosaurus versteckt sich dort.
+- **Baue.** Die Gruppen der Dryosaurus haben in den Höhlen ihre kleinen Reviere, wie Erdmännchen ihren Bau. Der Deinonychus hat dort seinen Bau, in dem die Jungen aufwachsen.
+- **Wo die Höhlen liegen,** ist noch offen.
+
 ## Nahrungskette
 
 | Rang | Kreatur | Auch in |

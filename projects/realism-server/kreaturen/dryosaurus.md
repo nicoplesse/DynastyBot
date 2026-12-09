@@ -4,6 +4,12 @@
 **Rolle:** Kleintier (Pflanzenfresser)
 **Gefahr:** [Deinonychus](deinonychus.md), [Megalania](megalania.md), von oben der [Hatzegopteryx](hatzegopteryx.md)
 **Lebt wie:** ein Erdmännchen
+**Größenklasse:** Mesofauna
+**Ernährung:** Herbivore
+**Gebietsart:** Territorial (Core Territory Small, Outer Territory Small)
+**Prey:** Flighty
+**Schedule:** Diurnal
+**Höhlen:** euer Bau, euer Core Territory
 
 ## Werte: so soll er sich anfühlen
 
@@ -14,7 +20,13 @@
 
 - **Die Gruppe ist alles.** Du lebst in einer großen Gruppe. Wie groß sie sein darf, ist noch offen.
 - **Einer steht Wache.** Während die anderen fressen, schaut einer von erhöhter Stelle aus. Sieht er einen Jäger, ruft er, und alle rennen in Deckung. Auch der Himmel gehört dazu, denn von oben stößt der Hatzegopteryx herab.
-- **Im offenen Gelände, nie weit weg von Deckung.** Du lebst in den offenen Flächen der Wüste, nicht in den Felsen wie der Psittacosaurus. Entfern dich nie weiter von einem Versteck, als du rennen kannst.
+- **Fressen im offenen Gelände, schlafen im Bau.** Du frisst auf den offenen Flächen der Wüste, nicht an den Felsen wie der Psittacosaurus. Euer Bau ist eine Höhle. Entfern dich nie weiter von ihr, als du rennen kannst.
+
+## Dein Revier
+
+- **Core Territory (Small): euer Bau.** Eine Höhle, in der eure Gruppe schläft, die Mittagshitze abwartet und die Jungen großzieht. Hier duldet ihr nur eure eigene Gruppe.
+- **Outer Territory (Small):** Die Futterplätze rund um den Bau. Fremde Gruppen vertreibt ihr, so wie Erdmännchen es tun.
+- **Sicher vor den Großen.** In die Höhlen kommen weder Daspletosaurus noch Wüstendrache noch Hatzegopteryx. Nur der Deinonychus darf hinein.
 
 ## Hintergrund
 
