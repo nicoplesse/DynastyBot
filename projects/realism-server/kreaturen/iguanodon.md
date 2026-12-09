@@ -1,9 +1,14 @@
 # Iguanodon
 
-**Ökosysteme:** alle außer der [Wüste](../oekosysteme/wueste.md), als Wanderer; Zuhause in der Regenzeit: [Wald](../oekosysteme/wald.md) und [Berge](../oekosysteme/berge.md)
+**Ökosysteme:** alle außer der [Wüste](../oekosysteme/wueste.md), als Wanderer; Zuhause in der Regenzeit: [Wald](../oekosysteme/wald.md) oder [Berge](../oekosysteme/berge.md)
 **Rolle:** Wanderer (Pflanzenfresser in Herden)
 **Gefahr:** die Jäger der Ökosysteme, die du durchziehst
-**Lebt wie:** offen
+**Lebt wie:** ein Karibu
+**Größenklasse:** Megafauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary in der Regenzeit, Nomadic in der Trocken- und Kältezeit
+**Prey:** Cooperative Defense
+**Schedule:** Cathemeral
 
 ## Werte: so soll er sich anfühlen
 
@@ -11,9 +16,9 @@ offen
 
 ## So funktionierst du am besten
 
-- **Regenzeit: zu Hause.** Deine Herde wählt den Wald oder die Berge, brütet dort und bleibt (Vorschlag).
-- **Trockenzeit: auf Futtersuche.** Das Futter wird knapp, du ziehst mit der Herde über die Karte, nur nicht in die Wüste.
-- **Kältezeit: zurück nach Hause.** Unterwegs suchst du Schutz vor der Kälte, damit du zur Regenzeit wieder am Nistplatz bist.
+- **Regenzeit: zu Hause.** Deine Herde wählt den Wald oder die Berge, balzt und brütet dort und bleibt.
+- **Trockenzeit: auf Futtersuche.** Das Futter wird knapp, und ihr zieht eure Route über die Karte, nur nicht in die Wüste. Die Route kommt mit der Migrationskarte, die noch offen ist.
+- **Kältezeit: zurück nach Hause.** Unterwegs sucht ihr Schutz vor der Kälte, damit ihr zur Regenzeit wieder am Nistplatz seid.
 
 ## Hintergrund
 

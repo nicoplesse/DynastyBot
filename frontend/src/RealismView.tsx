@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useMemo, useState, type ReactNode } from 'react';
 import {
-  SEASONS, YEAR, analyse, createPlanner, dietLabels, howLabels, isHunterIn, levelLabels, presence, realismApi, stageLabels, statusLabels, tierLabels, yearSummary,
+  SEASONS, YEAR, analyse, createPlanner, dietLabels, howLabels, isHunterIn, levelLabels, presence, realismApi, relationsIn, stageLabels, variantIn, statusLabels, tierLabels, yearSummary,
   type EcoState, type Gap, type How, type Planner, type RBlock, type RCreature, type REcosystem, type RListItem, type RMember, type RRelation, type RealismData, type RealismMap, type Season, type Status, type Tier,
 } from './realism';
 import { ExplorerTopline, PageError, PageLoading, go } from './ui';
@@ -322,7 +322,7 @@ function EcoDetail({ planner, eco, season, withProposals }: { planner: Planner; 
             if (!members.length) return null;
             return <div key={group.title} className="rs-roster-group">
               <h4>{group.title}</h4>
-              {members.map(member => <RosterRow key={member.id} planner={planner} member={member} state={state} ctx={ctx} />)}
+              {members.map(member => <RosterRow key={member.id} planner={planner} ecoId={eco.id} member={member} state={state} ctx={ctx} />)}
             </div>;
           })}
           {eco.openRanks.map(open => <div key={open.rank} className="rs-roster-group"><h4>{open.rank}</h4><div className="rs-roster-row open">offen</div></div>)}
@@ -333,7 +333,7 @@ function EcoDetail({ planner, eco, season, withProposals }: { planner: Planner; 
       <div className="rs-table-wrap"><table className="rs-table rs-hunt-table">
         <thead><tr><th>Jäger</th><th>Stand</th><th>Beute hier</th><th>Lieblingsbeute fehlt</th></tr></thead>
         <tbody>{state.hunters.map(hunter => <tr key={hunter.id}>
-          <td><CreatureLink planner={planner} id={hunter.id} /><small className="rs-muted">{planner.creature.get(hunter.id)?.analog}</small></td>
+          <td><CreatureLink planner={planner} id={hunter.id} /><small className="rs-muted">{variantIn(planner, hunter.id, eco.id) || planner.creature.get(hunter.id)?.analog}</small></td>
           <td><span className={levelClass(hunter.level)}>{levelLabels[hunter.level]}</span></td>
           <td>{hunter.prey.length ? hunter.prey.map((prey, index) => <span key={prey.id} className={`rs-prey ${prey.primary ? 'primary' : ''} ${prey.how === 'passing' ? 'passing' : ''}`}>
             {index > 0 && ', '}{prey.primary && '★ '}<CreatureLink planner={planner} id={prey.id} />{prey.stage && <small> ({stageLabels[prey.stage]})</small>}{prey.how === 'passing' && <small> Durchzug</small>}{prey.how === 'home' && <small> Regenzeit</small>}
@@ -383,8 +383,9 @@ function SeasonBoxes({ member, ctx }: { member: RMember; ctx: { migrants: Set<st
   </span>;
 }
 
-function RosterRow({ planner, member, state, ctx }: { planner: Planner; member: RMember; state: EcoState; ctx: { migrants: Set<string>; hibernators: Set<string> } }) {
+function RosterRow({ planner, ecoId, member, state, ctx }: { planner: Planner; ecoId: string; member: RMember; state: EcoState; ctx: { migrants: Set<string>; hibernators: Set<string> } }) {
   const creature = planner.creature.get(member.id);
+  const variant = variantIn(planner, member.id, ecoId);
   const hunter = state.hunters.find(entry => entry.id === member.id);
   const here = state.here.get(member.id);
   return <div className={`rs-roster-row ${here ? '' : 'away'} ${member.proposed ? 'proposed' : ''}`}>
@@ -394,7 +395,7 @@ function RosterRow({ planner, member, state, ctx }: { planner: Planner; member: 
       {member.tentative && <small className="rs-tag">Platz offen</small>}
       {creature && !creature.hasPage && <small className="rs-tag">ohne Seite</small>}
     </span>
-    <span className="rs-roster-analog" title={member.notes.join(' · ')}>{creature?.analog && !/^offen/.test(creature.analog) ? creature.analog : member.notes[0] || ''}</span>
+    <span className="rs-roster-analog" title={member.notes.join(' · ')}>{variant || (creature?.analog && !/^offen/.test(creature.analog) ? creature.analog : member.notes[0] || '')}</span>
     {hunter && <span className={levelClass(hunter.level)} title={levelLabels[hunter.level]} />}
     <SeasonBoxes member={member} ctx={ctx} />
   </div>;
@@ -447,7 +448,7 @@ function FoodWeb({ planner, state, focus, setFocus }: { planner: Planner; state:
   }, [planner, state]);
 
   const node = new Map(layout.nodes.map(entry => [entry.id, entry]));
-  const relations = planner.data.relations.filter(relation => node.has(relation.from) && node.has(relation.to) && node.get(relation.from)!.present && node.get(relation.to)!.present);
+  const relations = state.relations.filter(relation => node.has(relation.from) && node.has(relation.to) && node.get(relation.from)!.present && node.get(relation.to)!.present);
   const hunted = new Set(relations.filter(relation => relation.kind === 'jagt').map(relation => `${relation.from}|${relation.to}`));
   const edges = relations.filter(relation => relation.kind !== 'gefahr' || !hunted.has(`${relation.from}|${relation.to}`));
   const connected = active ? new Set(edges.filter(edge => edge.from === active || edge.to === active).flatMap(edge => [edge.from, edge.to])) : null;
@@ -513,7 +514,7 @@ function FoodWeb({ planner, state, focus, setFocus }: { planner: Planner; state:
 
 function FocusCard({ planner, id, eco, state, onClose }: { planner: Planner; id: string; eco: REcosystem; state: EcoState; onClose: () => void }) {
   const creature = planner.creature.get(id);
-  const relations = planner.data.relations;
+  const relations = state.relations;
   const here = (other: string) => other.startsWith('food:') || state.here.has(other);
   const hunts = relations.filter(relation => relation.kind === 'jagt' && relation.from === id);
   const huntedBy = relations.filter(relation => (relation.kind === 'jagt' || relation.kind === 'gefahr') && relation.to === id);
@@ -533,11 +534,11 @@ function FocusCard({ planner, id, eco, state, onClose }: { planner: Planner; id:
       <div><strong>{creature?.name || id}</strong>{creature && <StatusBadge status={creature.status} />}{hunter && <span className={levelClass(hunter.level)}>{levelLabels[hunter.level]}</span>}</div>
       <div><a className="rs-button" href={`#/realism/kreaturen/${id}`}>Profil öffnen →</a><button type="button" onClick={onClose} aria-label="Schließen">×</button></div>
     </div>
-    <p className="rs-focus-role">{[creature?.role, creature?.analog && `lebt wie ${creature.analog}`].filter(Boolean).join(' · ')}</p>
+    <p className="rs-focus-role">{[creature?.role, variantIn(planner, id, eco.id) || (creature?.analog && `lebt wie ${creature.analog}`)].filter(Boolean).join(' · ')}</p>
     <dl className="rs-focus-rel">
       {hunts.length > 0 && <><dt>Jagt</dt><dd>{relList(hunts, 'from')}</dd></>}
       <dt>Gejagt von</dt><dd>{relList(huntedBy, 'to')}</dd>
-      {rivals.length > 0 && <><dt>Rivalen</dt><dd>{rivals.map((relation, index) => { const other = relation.from === id ? relation.to : relation.from; return <span key={index}>{index > 0 && ', '}<CreatureLink planner={planner} id={other} />{relation.kind === 'konkurrent' && <small> Konkurrent</small>}</span>; })}</dd></>}
+      {rivals.length > 0 && <><dt>Rivalen</dt><dd>{rivals.map((relation, index) => { const other = relation.from === id ? relation.to : relation.from; return <span key={index} className={`rs-rel ${here(other) ? '' : 'away'}`}>{index > 0 && ', '}<CreatureLink planner={planner} id={other} />{relation.kind === 'konkurrent' && <small> Konkurrent</small>}{!here(other) && <small> nicht in {eco.name}</small>}</span>; })}</dd></>}
     </dl>
   </div>;
 }
@@ -647,9 +648,13 @@ function CreatureDetail({ planner, id, season }: { planner: Planner; id: string;
   const rivals = relations.filter(relation => (relation.kind === 'rivale' || relation.kind === 'konkurrent') && (relation.from === id || relation.to === id));
   // Where the creature finds its prey in the chosen season.
   const ecoStates = creature.ecosystems.map(entry => ({ entry, eco: planner.ecosystem.get(entry.id)!, state: analyse(planner, planner.ecosystem.get(entry.id)!, season, false) })).filter(item => item.eco);
+  const ecoNames = (ids: string[]) => ids.map(eco => planner.ecosystem.get(eco)?.name || eco).join(', ');
+  const sameEcos = (a: string[] = [], b: string[] = []) => [...a].sort().join() === [...b].sort().join();
   const rel = (relation: RRelation, other: string) => <li key={`${relation.kind}-${other}`}>
     {relation.primary && <span className="rs-star" title="Lieblingsbeute">★</span>}<CreatureLink planner={planner} id={other} />
     {relation.stage && <small> {stageLabels[relation.stage]}</small>}{relation.proposed && <small className="rs-tag">Vorschlag</small>}
+    {relation.onlyIn && <small> nur {ecoNames(relation.onlyIn)}</small>}
+    {relation.primary && relation.primaryIn && !sameEcos(relation.primaryIn, relation.onlyIn) && <small> am liebsten in {ecoNames(relation.primaryIn)}</small>}
     <small className="rs-muted"> {relation.sources.join(' + ')}</small>
   </li>;
 
@@ -723,7 +728,7 @@ function MatrixView({ planner, season, withProposals }: { planner: Planner; seas
   const states = ecos.map(eco => ({ eco, state: analyse(planner, eco, season, withProposals) }));
   const presentIds = new Set(states.flatMap(({ state }) => [...state.here.keys()]));
   const inScope = (id: string) => id.startsWith('food:') || presentIds.has(id);
-  const relations = planner.data.relations.filter(relation => (relation.kind === 'jagt' || relation.kind === 'gefahr') && inScope(relation.from) && inScope(relation.to));
+  const relations = (scope === 'alle' ? planner.data.relations : relationsIn(planner, scope)).filter(relation => (relation.kind === 'jagt' || relation.kind === 'gefahr') && inScope(relation.from) && inScope(relation.to));
   const hunterIds = [...new Set(relations.filter(relation => relation.kind === 'jagt').map(relation => relation.from))];
   const ecoIndex = (id: string) => Math.min(...planner.data.ecosystems.map((eco, index) => (eco.members.some(member => member.id === id && !member.tiers.every(tier => tier === 'passing')) ? index : 99)));
   const apexFirst = (id: string) => planner.creature.get(id)?.apex ? 0 : 1;

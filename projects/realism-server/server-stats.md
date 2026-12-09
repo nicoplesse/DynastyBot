@@ -244,7 +244,7 @@ Beim Rex sind es über 100 Werte: Biss, Knochenbrecher-Biss, Schwanz, Bone Snap,
 
 ### Unterarten: `<Art>.Multiplier.<Unterart>.<Wert>`
 
-Auch die Boni der Unterarten sind einstellbar, etwa `Tylosaurus.Multiplier.Nepaeolicus.SwimStaminaCostMultiplier` (0.9) oder `Tylosaurus.Multiplier.Proriger.HealthRecoveryBuff` (0.15). Damit lassen sich Unterarten als Ökotypen nutzen, zum Beispiel Barsboldia aus dem Delta gegen die kleinere Waldform aus dem Twisted Forest.
+Auch die Boni der Unterarten sind einstellbar, etwa `Tylosaurus.Multiplier.Nepaeolicus.SwimStaminaCostMultiplier` (0.9) oder `Tylosaurus.Multiplier.Proriger.HealthRecoveryBuff` (0.15). Damit lassen sich Unterarten als Ökotypen nutzen, zum Beispiel Barsboldia aus dem Delta gegen die kleinere Waldform aus dem Twisted Forest. Beim [Megalania](kreaturen/megalania.md) sind die drei Unterarten seine drei Varianten (Vorschlag): `Megalania.Multiplier.StandardSubSpecies.*` für den Wüstendrachen, `BulkySubSpecies` für den Komodo-Drachen, `SpeedySubSpecies` für den Baumdrachen.
 
 ### Für den ganzen Server: `Global.*` und `Generic.*`
 
@@ -259,7 +259,7 @@ Auch die Boni der Unterarten sind einstellbar, etwa `Tylosaurus.Multiplier.Nepae
 
 ### Kleintiere: `<Kleintier>.Core.<Wert>`
 
-`CombatSetting` (0 flieht, 1 kämpft, 2 kämpft je nach Kampfgewicht, 3 neutral), `FearedCombatWeight`, `IgnoredCombatWeight`, `HitsToKill`, `BodyFoodAmount`, `WalkSpeed`, `RunSpeed`, `Scale`, `GrowthBias`. Damit wird Kleintierjagd für Latenivenatrix, Deinonychus oder Concavenator lohnender oder härter.
+`CombatSetting` (0 flieht, 1 kämpft, 2 kämpft je nach Kampfgewicht, 3 neutral), `FearedCombatWeight`, `IgnoredCombatWeight`, `HitsToKill`, `BodyFoodAmount`, `WalkSpeed`, `RunSpeed`, `Scale`, `GrowthBias`. Damit wird Kleintierjagd für Alioramus, Deinonychus oder Concavenator lohnender oder härter.
 
 ## Admin-Befehle: live, ohne Neustart
 
@@ -300,7 +300,7 @@ So werden die Eigenschaften aus den Kreaturen-Seiten zu Werten.
 | Eigenschaft auf der Seite | Stellschrauben |
 |---|---|
 | **Robust / nicht robust** | `MaxHealth`, `Armor`, `Multiplier.IncomingDamage`. Vorsicht mit `CombatWeight`: Es verschiebt jedes Duell |
-| **Klein / kein Riese** | `CombatWeight`, `MaxHealth`, `BodyFoodAmount` |
+| **Klein / kein Riese** | `CombatWeight`, `MaxHealth`, `BodyFoodAmount`. Beispiel Alioramus: `CombatWeight` 300, 750, 1200, 1500, 1800 statt bis 2400, damit er schwächer bleibt als Achillobator (2800) und Utahraptor (2100) |
 | **Kurze, blutige Kämpfe** | Schaden aller Angriffe hoch oder `MaxHealth` runter, `BleedingHealRate` runter, `Generic.InCombat.HealthRecovery.Multiplier` runter |
 | **Läufer, Ausdauer, weite Wege** | `MaxStamina`, `StaminaRecoveryRate`, `StaminaTrotCostPerSecond`, `StaminaSprintCostMultiplier`, `TrottingSpeedMultiplier` |
 | **Schneller Antritt, keine Ausdauer (Grizzly, Lauerer)** | `SprintingSpeedMultiplier` und `GroundAccelerationMultiplier` hoch, `MaxStamina` runter, `StaminaSprintCostPerSecond` hoch |

@@ -1,9 +1,14 @@
 # Pachycephalosaurus
 
-**Ökosysteme:** [Berge](../oekosysteme/berge.md) (Kerngebiet)
+**Ökosysteme:** [Berge](../oekosysteme/berge.md) (Primary)
 **Rolle:** Pflanzenfresser
 **Gefahr:** [Utahraptor](utahraptor.md), [Tyrannosaurus](tyrannosaurus.md), für Junge der [Hatzegopteryx](hatzegopteryx.md)
 **Lebt wie:** ein Steinbock
+**Größenklasse:** Mesofauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary
+**Prey:** Flighty
+**Schedule:** Diurnal
 
 ## Werte: so soll er sich anfühlen
 

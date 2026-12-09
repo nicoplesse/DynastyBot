@@ -1,9 +1,15 @@
 # Stegosaurus
 
-**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet)
+**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Primary)
 **Rolle:** Apex-Pflanzenfresser
 **Rivale:** [Tyrannotitan](tyrannotitan.md)
-**Lebt wie:** offen, Vorschläge: Panzernashorn oder Gaur
+**Lebt wie:** ein Panzernashorn
+**Größenklasse:** Megafauna
+**Ernährung:** Herbivore
+**Apex:** in den Tropen
+**Gebietsart:** Sedentary
+**Prey:** Aggressive Defense
+**Schedule:** Crepuscular, Nocturnal
 
 ## Werte: so soll er sich anfühlen
 
@@ -14,7 +20,8 @@
 ## So funktionierst du am besten
 
 - **Dreh ihm den Schwanz zu.** Kommt ein Jäger, stellst du dich so, dass der Schwanz zwischen dir und ihm ist.
-- Weiteres folgt, sobald das Vorbild steht.
+- **Allein unterwegs.** Wie das Panzernashorn lebst du als Einzelgänger. Nur Mütter bleiben mit ihren Kälbern zusammen.
+- **Mittags in die Suhle.** Du frisst morgens, abends und nachts. In der Mittagshitze liegst du im Schlamm oder im Wasser.
 
 ## Dein Rivale: Tyrannotitan
 

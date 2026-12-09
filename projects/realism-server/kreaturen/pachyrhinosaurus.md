@@ -1,9 +1,14 @@
 # Pachyrhinosaurus
 
-**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet): Lichtungen und die Senken der Hollow Hills
+**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Primary): Lichtungen und die Senken der Hollow Hills
 **Rolle:** großer Pflanzenfresser in Herden
 **Gefahr:** das Rudel des [Yutyrannus](yutyrannus.md), der [Tyrannosaurus](tyrannosaurus.md), für Kälber auch der [Achillobator](achillobator.md)
 **Lebt wie:** ein Moschusochse
+**Größenklasse:** Megafauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary
+**Prey:** Cooperative Defense, Aggressive Defense
+**Schedule:** Cathemeral
 
 ## Werte: so soll er sich anfühlen
 

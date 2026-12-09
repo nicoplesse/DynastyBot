@@ -1,9 +1,15 @@
 # Quetzalcoatlus
 
-**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet)
+**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Primary)
 **Rolle:** Flieger, der am Boden lebt
 **Beute:** am liebsten junge Sauropoden, die vom Vulkan herunterkommen, dazu Jungtiere und Aas
-**Lebt wie:** ein Marabu (Vorschlag)
+**Lebt wie:** ein Marabu
+**Größenklasse:** Megafauna
+**Ernährung:** Carnivore
+**Gebietsart:** Sedentary
+**Hunting:** Ambush Predation, Scrounging
+**Prey:** Flighty
+**Schedule:** Diurnal
 
 ## Werte: so soll er sich anfühlen
 

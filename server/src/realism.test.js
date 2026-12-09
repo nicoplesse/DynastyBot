@@ -90,6 +90,60 @@ test('turns the Markdown into creatures, ecosystems and hunting relations', asyn
   } finally { await rm(dir, { recursive: true, force: true }); }
 });
 
+test('a hunter with rows in several food chain sections hunts by variant, each row only in its ecosystems', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'realism-variants-'));
+  try {
+    await mkdir(join(dir, 'kreaturen'));
+    await mkdir(join(dir, 'oekosysteme'));
+    await mkdir(join(dir, 'karte'));
+    await writeFile(join(dir, 'README.md'), [
+      '# Eigener Server', '', '## Kreaturen', '', '| Kreatur | Ökosysteme | Rolle | Lebt wie |', '|---|---|---|---|',
+      '| [Rex](kreaturen/rex.md) | Wald | Apex-Jäger | Grizzlybär |',
+      '| [Waran](kreaturen/waran.md) | Wald, Wüste, je nach Variante | Lauerer | Komodowaran oder Perentie |',
+      '| [Hirsch](kreaturen/hirsch.md) | Wald | Pflanzenfresser | Rothirsch |',
+      '| [Maus](kreaturen/maus.md) | Wüste | Kleintier | Wüstenmaus |', '',
+    ].join('\n'));
+    await writeFile(join(dir, 'kreaturen', 'waran.md'), '# Waran\n\n**Rolle:** Lauerer\n**Beute:** je nach Variante, Aas frisst jede\n**Lebt wie:** Komodowaran oder Perentie\n');
+    await writeFile(join(dir, 'oekosysteme', 'wald.md'), [
+      '# Wald', '', '## Nahrungskette', '', '| Rang | Kreatur | Auch in |', '|---|---|---|',
+      '| Apex-Jäger | [Rex](../kreaturen/rex.md) | |', '| Weitere Jäger | [Waran](../kreaturen/waran.md) | Wüste |', '| Weitere Pflanzenfresser | [Hirsch](../kreaturen/hirsch.md) | |',
+    ].join('\n'));
+    await writeFile(join(dir, 'oekosysteme', 'wueste.md'), [
+      '# Wüste', '', '## Nahrungskette', '', '| Rang | Kreatur | Auch in |', '|---|---|---|',
+      '| Weitere Jäger | [Waran](../kreaturen/waran.md) | Wald |', '| Kleintiere | [Maus](../kreaturen/maus.md) | |',
+    ].join('\n'));
+    await writeFile(join(dir, 'nahrungskette.md'), [
+      '# Nahrungskette', '', '## Wald', '', '| Jäger | CW | Jagt wie | Bevorzugte Beute |', '|---|---|---|---|',
+      '| [Rex](kreaturen/rex.md) | 6000 | Grizzly | **Hirsch** das ganze Jahr. |',
+      '| [Waran](kreaturen/waran.md), Komodo-Drache | 2600 | Komodowaran | **Hirsch** und **Aas**. |', '',
+      '## Wüste', '', '| Jäger | CW | Jagt wie | Bevorzugte Beute |', '|---|---|---|---|',
+      '| [Waran](kreaturen/waran.md), Wüstendrache | 2600 | Perentie | **Maus** an den Felsen, dazu Aas. |',
+    ].join('\n'));
+    await writeFile(join(dir, 'catalog.json'), JSON.stringify({ profiles: [] }));
+    await writeFile(join(dir, 'karte', 'zonen-land.json'), JSON.stringify({ zonen: [{ id: 'wald', name: 'Wald', farbe: '#6cc65a', teile: [] }, { id: 'wueste', name: 'Wüste', farbe: '#e0b45a', teile: [] }] }));
+    await writeFile(join(dir, 'karte', 'zonen-wasser.json'), JSON.stringify({ zonen: [] }));
+    const data = await loadRealism(dir, { regionsFile: join(dir, 'none.json'), catalogFile: join(dir, 'catalog.json') });
+    const hunt = (from, to) => data.relations.find(relation => relation.kind === 'jagt' && relation.from === from && relation.to === to);
+
+    // One row only: the relation holds wherever both meet.
+    assert.equal(hunt('rex', 'hirsch').onlyIn, undefined);
+    assert.equal(hunt('rex', 'hirsch').primaryIn, undefined);
+    // Two rows: each variant hunts and prefers its own prey.
+    assert.deepEqual(hunt('waran', 'hirsch').onlyIn, ['wald']);
+    assert.deepEqual(hunt('waran', 'hirsch').primaryIn, ['wald']);
+    assert.deepEqual(hunt('waran', 'maus').onlyIn, ['wueste']);
+    assert.deepEqual(hunt('waran', 'maus').primaryIn, ['wueste']);
+    // Carrion: the page names it without a limit, so every variant eats it, but only the forest one prefers it.
+    const carrion = hunt('waran', 'food:aas');
+    assert.equal(carrion.primary, true);
+    assert.equal(carrion.onlyIn, undefined);
+    assert.deepEqual(carrion.primaryIn, ['wald']);
+    assert.equal(data.creatures.find(creature => creature.id === 'waran').cw, 2600);
+    // Each row names its variant and the ecosystems of its section.
+    assert.deepEqual(data.foodChain.hunters.map(row => [row.id, row.variant, row.ecosystems]), [['rex', null, ['wald']], ['waran', 'Komodo-Drache', ['wald']], ['waran', 'Wüstendrache', ['wueste']]]);
+  } finally { await rm(dir, { recursive: true, force: true }); }
+});
+
 test('reads the real project and its maps', async () => {
   const data = await loadRealism(defaultRealismDir);
   assert.ok(data.creatures.length > 30);

@@ -1,9 +1,15 @@
 # Eotriceratops
 
-**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Kerngebiet)
+**Ökosysteme:** [Wald](../oekosysteme/wald.md) (Primary)
 **Rolle:** Apex-Pflanzenfresser
 **Rivale:** [Tyrannosaurus](tyrannosaurus.md)
 **Lebt wie:** ein Bison
+**Größenklasse:** Gigafauna
+**Ernährung:** Herbivore
+**Apex:** im Wald
+**Gebietsart:** Sedentary
+**Prey:** Aggressive Defense, Cooperative Defense (Kühe mit Kälbern)
+**Schedule:** Diurnal
 
 ## Werte: so soll er sich anfühlen
 

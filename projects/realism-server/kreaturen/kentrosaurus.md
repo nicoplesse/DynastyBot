@@ -1,9 +1,14 @@
 # Kentrosaurus
 
-**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Kerngebiet, vor allem Twisted Forest)
+**Ökosysteme:** [Tropisch](../oekosysteme/tropisch.md) (Primary, vor allem Twisted Forest)
 **Rolle:** Pflanzenfresser in großen Herden
 **Gefahr:** [Suchomimus](suchomimus.md), [Tyrannotitan](tyrannotitan.md), für Junge auch [Concavenator](concavenator.md)
 **Lebt wie:** ein Weißbartpekari
+**Größenklasse:** Makrofauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary
+**Prey:** Cooperative Defense, Flighty (allein)
+**Schedule:** Diurnal
 
 ## Werte: so soll er sich anfühlen
 

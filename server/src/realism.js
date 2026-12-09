@@ -83,7 +83,7 @@ function stageBefore(text) {
   let near = text.slice(-40).split(/[,;(]/).pop();
   const parts = near.split(/\s+und\s+/);
   if (parts.length > 1 && parts.at(-1).trim()) near = parts.at(-1);
-  if (/Nest|Eier/.test(near)) return 'eier';
+  if (/Nest|\bEier/.test(near)) return 'eier';
   if (/[Jj]unge|Jungtier|Kälber|Kälbern|Kalb/.test(near)) return 'jung';
   if (/subadult/i.test(near)) return 'subadult';
   if (/geschwächt/.test(near)) return 'geschwächt';
@@ -309,6 +309,9 @@ function parseEcosystem(id, markdown, names) {
   };
 }
 
+// The land ecosystems a heading names: "Wald und Berge" → wald, berge.
+const landEcosIn = text => [...new Set(Object.entries(LAND_ALIASES).filter(([word]) => new RegExp(`\\b${word}\\b`).test(text)).map(([, eco]) => eco))];
+
 function parseFoodChain(markdown, names, migrants) {
   const parts = sections(markdown);
   const hunters = [];
@@ -318,15 +321,16 @@ function parseFoodChain(markdown, names, migrants) {
     for (const [hunterCell, cw, style, preyCell] of table.rows) {
       const id = linkTarget(hunterCell, 'kreaturen') || slug(plain(hunterCell));
       const prey = mentionsInPrey(preyCell, names, boldPrimary(names), { selfId: id, migrants });
-      hunters.push({ id, section: part.title, cw: Number(String(cw).replace(/\D/g, '')) || null, style: plain(style), text: preyCell, prey: [...prey].map(([target, data]) => ({ target, ...data })) });
+      // "[Megalania](…), Komodo-Drache": the words after the name name the variant of this row.
+      const variant = plain(hunterCell).replace(/^[^,]*,?\s*/, '') || null;
+      hunters.push({ id, section: part.title, ecosystems: landEcosIn(part.title), variant, cw: Number(String(cw).replace(/\D/g, '')) || null, style: plain(style), text: preyCell, prey: [...prey].map(([target, data]) => ({ target, ...data })) });
     }
   }
   const method = parts.find(part => /So ist sie geschätzt/.test(part.title))?.blocks || [];
   const gapsPart = parts.find(part => part.title === 'Lücken');
   const gaps = (gapsPart?.blocks || []).filter(block => block.type === 'list').flatMap(block => block.items).map(item => {
     const head = item.text.match(/^\*\*([^*]+)\*\*/)?.[1] || '';
-    const ecosystems = [...new Set(Object.entries(LAND_ALIASES).filter(([word]) => new RegExp(`\\b${word}\\b`).test(head)).map(([, eco]) => eco))];
-    return { ecosystems, text: item.text };
+    return { ecosystems: landEcosIn(head), text: item.text };
   });
   return { intro: (parts.find(part => !part.title)?.blocks || []).find(block => block.type === 'paragraph')?.text || '', method, hunters, gaps };
 }
@@ -467,14 +471,24 @@ export async function loadRealism(dir = defaultRealismDir, { regionsFile = defau
     if (!creature.page && !creature.status) creature.status = 'vorschlag';
   }
 
-  // Relations.
+  // Relations. Most hold wherever both creatures meet. `data.onlyIn` limits one to some ecosystems:
+  // the relation then carries `onlyIn` (where it holds) and, if preferred, `primaryIn` (where it is
+  // preferred). A relation named without a limit holds, or is preferred, everywhere.
   const relations = [];
   const relationKey = new Map();
+  const union = (a, b) => [...new Set([...a, ...b])];
   const relate = (from, to, kind, data) => {
     if (!from || !to || from === to) return;
     const key = `${from}|${to}|${kind}`;
     const existing = relationKey.get(key);
+    const where = data.onlyIn?.length ? data.onlyIn : null;
     if (existing) {
+      if (data.primary) {
+        if (!where || (existing.primary && !existing.primaryIn)) delete existing.primaryIn;
+        else existing.primaryIn = union(existing.primary ? existing.primaryIn : [], where);
+      }
+      if (existing.onlyIn && where) existing.onlyIn = union(existing.onlyIn, where);
+      else delete existing.onlyIn;
       existing.primary ||= Boolean(data.primary);
       existing.proposed &&= Boolean(data.proposed);
       if (!existing.stage && data.stage) existing.stage = data.stage;
@@ -482,12 +496,23 @@ export async function loadRealism(dir = defaultRealismDir, { regionsFile = defau
       return;
     }
     const relation = { from, to, kind, primary: Boolean(data.primary), proposed: Boolean(data.proposed), stage: data.stage || null, sources: data.source ? [data.source] : [] };
+    if (where) {
+      relation.onlyIn = [...where];
+      if (relation.primary) relation.primaryIn = [...where];
+    }
     relationKey.set(key, relation);
     relations.push(relation);
     if (!to.startsWith('food:')) ensure(to);
   };
   const foodChain = parseFoodChain(await read('nahrungskette.md'), names, migrants);
-  for (const hunter of foodChain.hunters) for (const prey of hunter.prey) relate(hunter.id, prey.target, 'jagt', { ...prey, source: 'Nahrungskette' });
+  // A hunter with rows in several sections lives there as different variants (the Megalania as
+  // desert, Komodo and tree dragon): each row then holds only in the ecosystems of its section.
+  const rowCount = new Map();
+  for (const hunter of foodChain.hunters) rowCount.set(hunter.id, (rowCount.get(hunter.id) || 0) + 1);
+  for (const hunter of foodChain.hunters) {
+    const onlyIn = rowCount.get(hunter.id) > 1 ? hunter.ecosystems : null;
+    for (const prey of hunter.prey) relate(hunter.id, prey.target, 'jagt', { ...prey, source: 'Nahrungskette', onlyIn });
+  }
   for (const page of pages.values()) {
     const prey = page.fields.Beute || page.fields.Nahrung;
     if (prey) for (const [target, data] of mentionsInPrey(prey, names, likedPrimary(prey), { selfId: page.id, migrants })) relate(page.id, target, 'jagt', { ...data, source: 'Profil' });
@@ -602,7 +627,7 @@ export async function loadRealism(dir = defaultRealismDir, { regionsFile = defau
     creatures: out,
     relations,
     foods: Object.fromEntries(Object.entries(FOODS).map(([id, food]) => [`food:${id}`, food.name])),
-    foodChain: { intro: foodChain.intro, method: foodChain.method, gaps: foodChain.gaps, hunters: foodChain.hunters.map(({ id, section, cw, style, text }) => ({ id, section, cw, style, text })) },
+    foodChain: { intro: foodChain.intro, method: foodChain.method, gaps: foodChain.gaps, hunters: foodChain.hunters.map(({ id, section, ecosystems, variant, cw, style, text }) => ({ id, section, ecosystems, variant, cw, style, text })) },
     unplaced,
   };
 }
