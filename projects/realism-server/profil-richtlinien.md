@@ -84,7 +84,7 @@ Ist eine Kreatur ausschließlich Herbivore, Piscivore oder Filterfeeder, sinkt i
 
 - **Unabhängig von Größe und Gebietsart.** Apex sind die Spitzen eines Ökosystems, egal wie groß sie sind. Ein Apex kann territorial, sedentary oder nomadic sein.
 - **Eintragen im Discord.** Wer einen Apex spielt, trägt sich dort ein.
-- **Alter und Tod.** Nach 72 Stunden Spielzeit des Charakters kommt der Dino ins Alter. Nach einer weiteren Stunde Spielzeit stirbt er.
+- **Alter und Tod.** Nach 72 Stunden Spielzeit des Charakters, gezählt ab dem Schlüpfen, kommt der Dino ins Alter. Nach einer weiteren Stunde Spielzeit stirbt er.
 - **Wer Apex ist:** die Apex-Jäger und die Apex-Pflanzenfresser jedes Ökosystems (siehe [README](README.md#ökosysteme)), im Wasser Tylosaurus und Deinosuchus.
 
 ## Gebietsarten
@@ -252,7 +252,3 @@ Der Kopf jedes Profils bekommt neue Zeilen:
 - **Schedule:** z. B. Crepuscular, Nocturnal
 
 Die Zeile Ökosysteme nennt Primary und Secondary, bei Nomaden die Route. Territoriale Dinos sagen unter „Dein Revier“, wen sie in welchem Gebiet dulden. Was sich je Season ändert, steht unter „Jahreszeiten“.
-
-## Noch zu klären
-
-- **Apex:** Zählen die 72 Stunden ab dem Schlüpfen oder ab Adult?
