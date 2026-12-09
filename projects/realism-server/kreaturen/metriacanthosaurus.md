@@ -2,10 +2,16 @@
 
 **Ökosysteme:** [Delta](../oekosysteme/delta.md) (Primary)
 **Rolle:** Aasfresser und Jäger mit Giftbiss
-**Beute:** am liebsten Aas und [Lambeosaurus](lambeosaurus.md), dazu Eier und Nestlinge aus den Nestern von [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md) in der Regenzeit und Pilze. Mit Geduld auch einen [Amargasaurus](amargasaurus.md), den dein Gift geschwächt hat
+**Beute:** am liebsten Aas und [Lambeosaurus](lambeosaurus.md), dazu in der Regenzeit Eier und Nestlinge aus den Nestern von [Parasaurolophus](parasaurolophus.md) und [Barsboldia](barsboldia.md), auch die Eier des [Struthiomimus](struthiomimus.md), und Pilze. Mit Geduld auch einen [Amargasaurus](amargasaurus.md), den dein Gift geschwächt hat
 **Gefahr:** die Rudel des [Torvosaurus](torvosaurus.md). Sie töten dich, aber sie fressen dich nicht.
 **Tabu:** Fressen dürfen dich nur [Maip](maip.md), [Megalania](megalania.md), Deinosuchus und andere Metrias.
 **Lebt wie:** ein Beutelteufel, unter Spielern „die Teufel“
+**Größenklasse:** Makrofauna
+**Ernährung:** Carnivore
+**Gebietsart:** Sedentary
+**Hunting:** Persistence Hunting, Scrounging
+**Prey:** Flighty
+**Schedule:** Nocturnal
 
 ## Werte: so soll er sich anfühlen
 
@@ -23,7 +29,7 @@
 - **Die Reste der anderen.** Nachts ziehst du los. Wo Werwölfe und Vampire gejagt haben, bleibt Aas für dich übrig. Du riechst es von weit her und frisst alles, auch die Knochen.
 - **Beißen und warten.** Was du selbst jagst, beißt du, lässt los und folgst ihm in Ruhe, bis das Gift wirkt.
 - **Das Delta ist dein Pilzwald.** Du suchst den feuchten Boden im Wald am Oberlauf und im Moor nach Pilzen ab.
-- **Nester ausgraben.** In der Regenzeit brüten Parasaurolophus und Barsboldia im Delta. Ihre Eier und Nestlinge holst du, wenn die Eltern nicht aufpassen.
+- **Nester ausgraben.** In der Regenzeit brüten Parasaurolophus, Barsboldia und Struthiomimus im Delta. Ihre Eier und Nestlinge holst du, wenn die Eltern nicht aufpassen.
 - **Allein, aber am Kadaver zusammen.** Ihr lebt jeder für sich. Am Aas trefft ihr euch und streitet laut um die besten Stücke, mit Kreischen, Knurren und weit aufgerissenem Maul. Dabei wird auch gebissen.
 
 ## Hintergrund

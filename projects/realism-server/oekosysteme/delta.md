@@ -29,12 +29,12 @@ Ein Flusslauf von der Quelle bis zur Mündung: oben bewaldet, in der Mitte ein S
 | Weitere Pflanzenfresser | [Lambeosaurus](../kreaturen/lambeosaurus.md) | |
 | Kleintiere & Aasfresser | offen | |
 | Flieger | [Thalassodromeus](../kreaturen/thalassodromeus.md) im Schwarm, der Rabe der Werwölfe; [Rhamphorhynchus](../kreaturen/rhamphorhynchus.md), der Madenhacker der Herde | |
-| Zu Hause in der Regenzeit | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md) | Savanne (Para), Tropisch (Barsboldia) |
+| Zu Hause in der Regenzeit | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Struthiomimus](../kreaturen/struthiomimus.md) | Savanne (Para), Tropisch (Barsboldia) |
 | Durchzug | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Iguanodon](../kreaturen/iguanodon.md), [Camptosaurus](../kreaturen/camptosaurus.md), [Struthiomimus](../kreaturen/struthiomimus.md) | alle außer Wüste |
 
 ## Werwölfe gegen Vampire
 
-- **Die meiste Beute der Karte.** In der Regenzeit brüten Parasaurolophus und Barsboldia im Delta, dazu leben hier Amargasaurus und Lambeosaurus. Darum teilen sich zwei Jäger das Delta, die sich nicht ausstehen können.
+- **Die meiste Beute der Karte.** In der Regenzeit brüten Parasaurolophus, Barsboldia und Struthiomimus im Delta, dazu leben hier Amargasaurus und Lambeosaurus. Darum teilen sich zwei Jäger das Delta, die sich nicht ausstehen können.
 - **Bei Tag die Werwölfe.** Die Rudel des Torvosaurus jagen am Tag und in der Dämmerung.
 - **Bei Nacht die Vampire.** Der Maip ruht tagsüber im Schatten der großen Bäume am Oberlauf und jagt nachts.
 - **Der Rabe der Werwölfe.** Ein Schwarm Thalassodromeus zieht mit den Rudeln, warnt sie vor fremden Rudeln und frisst dafür an ihren Rissen.

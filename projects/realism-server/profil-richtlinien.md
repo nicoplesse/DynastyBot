@@ -197,7 +197,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Anodontosaurus | | Aggressive Defense | Crepuscular, Nocturnal, in der Kältezeit keiner |
 | Apatosaurus | | Aggressive Defense | Cathemeral |
 | Argentinosaurus | | Aggressive Defense | Cathemeral |
-| Austroraptor | | Flighty | Cathemeral |
+| Austroraptor | | Flighty | Crepuscular, Nocturnal |
 | Barsboldia | | Cooperative Defense, Aggressive Defense | Crepuscular, Nocturnal |
 | Camptosaurus | | Flighty | Diurnal |
 | Ceratosaurus | Mobbing, Persistence, Scrounging | Flighty | Crepuscular, Nocturnal |
@@ -228,17 +228,17 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Psittacosaurus | | Flighty | Diurnal |
 | Pycnonemosaurus | Ambush, Tandem Hunting und Mobbing (Männchen) | Flighty | Diurnal |
 | Quetzalcoatlus | Ambush, Scrounging | Flighty | Diurnal |
-| Rhamphorhynchus | | Flighty | Cathemeral |
+| Rhamphorhynchus | | Flighty | Diurnal |
 | Sarcosuchus | Ambush | Flighty (an Land) | Crepuscular, Nocturnal |
 | Spinosaurus | Ambush | Aggressive Defense | Cathemeral |
 | Stegosaurus | | Aggressive Defense | Crepuscular, Nocturnal |
-| Struthiomimus | | Flighty | Cathemeral |
+| Struthiomimus | | Flighty | Diurnal |
 | Styracosaurus | | Cooperative Defense, Flighty (vor dem Clan) | Diurnal |
 | Suchomimus | Ambush | Flighty | Crepuscular, Nocturnal |
 | Tenontosaurus | | Flighty, Aggressive Defense (Kühe mit Kälbern) | Crepuscular |
 | Thalassodromeus | Mobbing (im Schwarm), Scrounging | Flighty | Diurnal |
 | Therizinosaurus | | Aggressive Defense | Diurnal |
-| Torvosaurus | Mobbing, Persistence | Flighty | Diurnal, Crepuscular |
+| Torvosaurus | Persistence, Mobbing (im Rudel), Tandem Hunting (das Elternpaar) | Flighty | Diurnal, Crepuscular |
 | Tropeognathus | | Flighty | Cathemeral |
 | Tyrannosaurus | Ambush | Aggressive Defense | Cathemeral, in der Kältezeit keiner |
 | Tyrannotitan | Ambush | Aggressive Defense | Cathemeral |
@@ -247,7 +247,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Yutyrannus | Mobbing, Persistence | Flighty | Crepuscular, Nocturnal |
 
 - **Hyper-aggressive Defense** hat noch kein Profil. Am nächsten liegt der Deinocheirus, das Flusspferd im Brackwasser.
-- **Barsboldia:** Crepuscular und Nocturnal wie der Kaffernbüffel. Das Profil des Maip, der Herden jagt, „die nachts ruhen“, wird in der Delta-Runde angepasst.
+- **Barsboldia:** Crepuscular und Nocturnal wie der Kaffernbüffel. Der Maip jagt sie nachts in der Herde. Leichter kommt er an den Amargasaurus heran, der nachts ruht.
 
 ## Im Profil (Vorschlag)
 

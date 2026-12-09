@@ -1,10 +1,15 @@
 # Austroraptor
 
-**Ökosysteme:** [Delta](../oekosysteme/delta.md), im Brackwasser von Coastland Swamp und Mudflats
+**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Primary), im Brackwasser von Coastland Swamp und Mudflats
 **Rolle:** Jäger am Wasser, Fischer im Watt
 **Beute:** am liebsten Fisch, dazu Kleintiere am Ufer und Aas
 **Gefahr:** im Wasser der [Spinosaurus](spinosaurus.md) und der Deinosuchus, an Land die Rudel des [Torvosaurus](torvosaurus.md)
 **Lebt wie:** eine Fischkatze
+**Größenklasse:** Makrofauna
+**Ernährung:** Piscivore
+**Gebietsart:** Territorial (Core Territory Small, Outer Territory Medium)
+**Prey:** Flighty
+**Schedule:** Crepuscular, Nocturnal
 
 ## Werte: so soll er sich anfühlen
 
@@ -18,7 +23,14 @@
 - **Das Watt ist dein Revier.** Du fischst in den Prielen der Mudflats und in den Wasserarmen des Coastland Swamp, bis hinaus in die Stonebed Shallows, wo das Delta ins Meer übergeht. Aufs offene Meer gehst du nicht.
 - **Dem Spinosaurus aus dem Weg.** Ihr fischt in denselben Gewässern. Wie die Fischkatze in den Sundarbans dem Tiger ausweicht, gehst du dem Spino aus dem Weg: Wo er fischt, fischst du nicht.
 - **Am Ufer nur kurz.** Kleintiere und Aas holst du dir am Ufer. Halte dich von den Rudeln der Torvosaurus fern.
+- **Dämmerung und Nacht.** Wie die Fischkatze fischst du vor allem in der Dämmerung und nachts. Tagsüber ruhst du im Dickicht am Ufer.
 - **Allein, zur Brutzeit als Paar.**
+
+## Dein Revier
+
+- **Core Territory (Small): dein Lager am Ufer.** Hier duldest du nur deinen Partner zur Brutzeit.
+- **Outer Territory (Medium):** die Priele und Wasserarme, in denen du fischst. Fremde Austroraptoren duldest du hier nicht.
+- **Keine fremden Reviere:** In deinem Gebiet darf kein anderer Raptor sein Core Territory haben. Auf der Durchreise lässt du jeden durch.
 
 ## Hintergrund
 

@@ -1,10 +1,16 @@
 # Maip
 
-**Ökosysteme:** [Delta](../oekosysteme/delta.md)
+**Ökosysteme:** [Delta](../oekosysteme/delta.md) (Primary)
 **Rolle:** Jäger der Nacht
 **Erzfeind:** [Torvosaurus](torvosaurus.md)
-**Beute:** am liebsten große Herdentiere, die nachts ruhen: [Amargasaurus](amargasaurus.md) und [Barsboldia](barsboldia.md), die er ausbluten lässt. Dazu Kälber, [Lambeosaurus](lambeosaurus.md) und [Metriacanthosaurus](metriacanthosaurus.md)
+**Beute:** am liebsten große Herdentiere: [Amargasaurus](amargasaurus.md), der nachts ruht, und [Barsboldia](barsboldia.md), die nachts in der Herde frisst. Er lässt sie ausbluten. Dazu Kälber, [Lambeosaurus](lambeosaurus.md) und [Metriacanthosaurus](metriacanthosaurus.md)
 **Lebt wie:** eine Vampirfledermaus, unter Spielern „die Vampire“
+**Größenklasse:** Megafauna
+**Ernährung:** Carnivore
+**Gebietsart:** Sedentary
+**Hunting:** Persistence Hunting, Tandem Hunting (zu zweit), Mobbing (zu dritt)
+**Prey:** Flighty
+**Schedule:** Nocturnal
 
 ## Werte: so soll er sich anfühlen
 
@@ -14,7 +20,8 @@
 
 ## So funktionierst du am besten
 
-- **Die Nacht gehört dir.** Tagsüber versteckst du dich im Schatten am Oberlauf, nachts jagst du.
+- **Die Nacht gehört dir.** Tagsüber schläfst du unter den großen Bäumen am Oberlauf, wie die Vampire in ihrem Schlafbaum. Nachts jagst du.
+- **Am liebsten an die Schlafenden.** An den ruhenden Amargasaurus kommst du leichter heran. Die Barsboldia ist nachts wach und frisst in der Herde.
 - **Verwunden und folgen.** Ein Hieb, dann bleibst du auf Abstand und folgst der Blutspur, bis die Beute schwach ist.
 - **Kleiner Zirkel (Vorschlag).** Ihr lebt zu zweit oder zu dritt. Wer satt ist, teilt mit dem, der leer ausging.
 - **Erzfeind Torvosaurus.** In der Dämmerung, wenn sich Tag und Nacht überschneiden, trefft ihr auf die Rudel.

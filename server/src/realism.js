@@ -83,7 +83,7 @@ function stageBefore(text) {
   let near = text.slice(-40).split(/[,;(]/).pop();
   const parts = near.split(/\s+und\s+/);
   if (parts.length > 1 && parts.at(-1).trim()) near = parts.at(-1);
-  if (/Nest|Eier/.test(near)) return 'eier';
+  if (/Nest|\bEier/.test(near)) return 'eier';
   if (/[Jj]unge|Jungtier|Kälber|Kälbern|Kalb/.test(near)) return 'jung';
   if (/subadult/i.test(near)) return 'subadult';
   if (/geschwächt/.test(near)) return 'geschwächt';

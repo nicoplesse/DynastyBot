@@ -11,7 +11,7 @@ Ideen und Vorlagen für einen eigenen Path-of-Titans-Realism-Server.
 - **Ökosysteme statt POI-Listen.** Die Karte (Riparia) ist in Ökosysteme aufgeteilt. Jede Kreatur bekommt ihre Ökosysteme und weiß damit sofort: Dort gehöre ich hin, dort bleibe ich.
 - **Jedes Ökosystem hat seine Apex-Jäger und Apex-Pflanzenfresser.**
 - **Jedes Ökosystem hat seinen Flieger, und jeder Flieger hat eine Nische, die zu seinen Fähigkeiten passt.** Der Hatzegopteryx beherrscht den Himmel über Wald, Bergen, Savanne und Wüste und duldet dort keinen anderen Flieger. Die anderen leben, wo er nicht ist: der Quetzalcoatlus in den Tropen, Thalassodromeus und Rhamphorhynchus im Delta, der Tropeognathus über dem Ozean. Siehe [Flieger](#flieger).
-- **Die Ausnahme sind die Wanderer.** Fünf Arten ziehen durch alle Ökosysteme außer der Wüste: Parasaurolophus (wie das Gnu, ein Läufer), Barsboldia (wie der Kaffernbüffel, ein Kämpfer), Iguanodon (wie das Karibu), Camptosaurus und Struthiomimus. In der Regenzeit brüten Parasaurolophus in Delta und Savanne, Barsboldia in den Tropen und im Delta, Iguanodon in Wald und Bergen. Die Sauropoden (Apatosaurus, Argentinosaurus) leben in der Savanne, ziehen durch die Wüste und nisten am Vulkan der Tropen. Ihre Jungen bleiben dort, bis sie Subadult sind.
+- **Die Ausnahme sind die Wanderer.** Fünf Arten ziehen durch alle Ökosysteme außer der Wüste: Parasaurolophus (wie das Gnu, ein Läufer), Barsboldia (wie der Kaffernbüffel, ein Kämpfer), Iguanodon (wie das Karibu), Camptosaurus (wie die Thomson-Gazelle) und Struthiomimus (wie der Emu). In der Regenzeit brüten Parasaurolophus in Delta und Savanne, Barsboldia in den Tropen und im Delta, Iguanodon in Wald und Bergen, Camptosaurus in der Savanne und Struthiomimus im Delta. Die Sauropoden (Apatosaurus, Argentinosaurus) leben in der Savanne, ziehen durch die Wüste und nisten am Vulkan der Tropen. Ihre Jungen bleiben dort, bis sie Subadult sind.
 - **Die Wüste ist anders.** Brutal heiß: Nur angepasste, eher kleinere Tiere leben dort, alle anderen können sie nicht betreten, und die Wüstenbewohner bleiben drin. Nur Apatosaurus und Argentinosaurus ziehen ab Subadult durch, bleiben dürfen sie nicht. Am Himmel ist der Hatzegopteryx die Ausnahme: Er jagt auch über der Wüste.
 - **Eine Art, mehrere Varianten.** Lebt eine Art in mehreren Ökosystemen ganz verschieden, bekommt sie dort eigene Varianten mit eigenem Vorbild und eigenem Revier. Werte pro Gebiet gibt es nicht, darum unterscheiden sich die Varianten über die Unterarten. Erstes Beispiel ist der [Megalania](kreaturen/megalania.md): Wüstendrache in der Wüste, Komodo-Drache in Delta und Savanne, Baumdrache in den Tropen.
 - **Drei Jahreszeiten.** Regenzeit, Trockenzeit und Kältezeit, jede mit eigenen Effekten. In der Regenzeit ist jeder Wanderer in seinem eigenen Ökosystem zu Hause und brütet dort. In der Trockenzeit wird das Futter knapp, und die Wanderer ziehen auf Futtersuche über die Karte, nur nicht in die Wüste. In der Kältezeit ziehen sie zurück nach Hause und suchen unterwegs Schutz vor der Kälte.
@@ -90,7 +90,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Miragaia](kreaturen/miragaia.md) | Savanne | Pflanzenfresser in Familien | Stachelschwein |
 | [Allosaurus](kreaturen/allosaurus.md) | Savanne, lauert im Cedrus Forest | Jäger, Lauerer | Leopard |
 | [Amargasaurus](kreaturen/amargasaurus.md) | Delta | Apex-Pflanzenfresser | Wasserbüffel |
-| [Lambeosaurus](kreaturen/lambeosaurus.md) | Delta | Pflanzenfresser | offen |
+| [Lambeosaurus](kreaturen/lambeosaurus.md) | Delta | Pflanzenfresser | Litschi-Moorantilope |
 | [Torvosaurus](kreaturen/torvosaurus.md) | Delta | Apex-Jäger im Rudel | Wolf, „die Werwölfe“ |
 | [Maip](kreaturen/maip.md) | Delta | Jäger der Nacht | Vampirfledermaus, „die Vampire“ |
 | [Metriacanthosaurus](kreaturen/metriacanthosaurus.md) | Delta | Aasfresser und Jäger mit Giftbiss | Beutelteufel, „die Teufel“ |
@@ -107,7 +107,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Barsboldia](kreaturen/barsboldia.md) | alle außer Wüste | Wanderer, Kraftpaket | Kaffernbüffel |
 | [Iguanodon](kreaturen/iguanodon.md) | alle außer Wüste | Wanderer | Karibu |
 | [Camptosaurus](kreaturen/camptosaurus.md) | alle außer Wüste | Wanderer | Thomson-Gazelle |
-| [Struthiomimus](kreaturen/struthiomimus.md) | alle außer Wüste | Wanderer | offen |
+| [Struthiomimus](kreaturen/struthiomimus.md) | alle außer Wüste | Wanderer | Emu |
 
 ## Wasser-Kreaturen
 
