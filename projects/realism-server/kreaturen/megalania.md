@@ -52,6 +52,12 @@ Welche Unterart zu welcher Variante passt, ist ebenfalls ein Vorschlag.
 
 ## Komodo-Drache: Delta und Savanne
 
+- **Primary:** Delta und Savanne, denn du jagst überall dort
+- **Gebietsart:** Sedentary
+- **Hunting:** Ambush Predation, Persistence Hunting, Scrounging
+- **Prey:** Flighty
+- **Schedule:** Diurnal
+
 - **Dein Revier sind Ufer, Küsten und Sümpfe.** Im Delta Moor, Ufer und Watt, in der Savanne die Küste der Tallbrush Coasts und die Sümpfe der Black Fern Hills.
 - **Du jagst am Tag.** Nachts ruhst du in einer Mulde oder einem selbst gegrabenen Bau. Die Nacht gehört im Delta den Vampiren und den Teufeln.
 - **Der Wasserbüffel des Deltas.** Deine liebste Beute im Delta ist der Amargasaurus. Er muss oft trinken, darum lauerst du an der Tränke. Alte Bullen, die allein ziehen, sind deine beste Chance. Du beißt zu, lässt los und folgst ihm, bis das Gift wirkt. Dazu Lambeosaurus und in der Regenzeit Kälber und Eier von Parasaurolophus und Barsboldia.

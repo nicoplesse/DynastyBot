@@ -1,9 +1,14 @@
 # Parasaurolophus
 
-**Ökosysteme:** alle außer der [Wüste](../oekosysteme/wueste.md), als Wanderer; Zuhause in der Regenzeit: [Delta](../oekosysteme/delta.md) und [Savanne](../oekosysteme/savanne.md)
+**Ökosysteme:** alle außer der [Wüste](../oekosysteme/wueste.md), als Wanderer; Zuhause in der Regenzeit: [Delta](../oekosysteme/delta.md) oder [Savanne](../oekosysteme/savanne.md)
 **Rolle:** Wanderer (Pflanzenfresser in großen Herden)
 **Gefahr:** die Jäger jedes Ökosystems, das du durchziehst
 **Lebt wie:** ein Gnu
+**Größenklasse:** Gigafauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary in der Regenzeit, Nomadic in der Trocken- und Kältezeit
+**Prey:** Flighty
+**Schedule:** Cathemeral
 
 Der Para ist die Ausnahme von der Regel „Ich bleibe dort“: Nur in der Regenzeit ist er zu Hause, sonst zieht er durch die Ökosysteme. Für die Jäger überall ist er die große Beute, die kommt und wieder geht.
 
@@ -16,8 +21,8 @@ Der Para ist die Ausnahme von der Regel „Ich bleibe dort“: Nur in der Regenz
 
 ## So funktionierst du am besten
 
-- **Regenzeit: zu Hause.** Deine Herde wählt das Delta oder die Savanne, brütet dort und bleibt (Vorschlag).
-- **Trockenzeit: auf Futtersuche.** Das Futter wird knapp, du ziehst mit der Herde über die Karte und bleibst nirgends lange.
+- **Regenzeit: zu Hause.** Deine Herde wählt das Delta oder die Savanne, brütet dort und bleibt.
+- **Trockenzeit: auf Futtersuche.** Das Futter wird knapp, du ziehst mit der Herde über die Karte und bleibst nirgends lange. Die Route kommt mit der Migrationskarte, die noch offen ist.
 - **Kältezeit: zurück nach Hause.** Unterwegs suchst du Schutz vor der Kälte, damit du zur Regenzeit wieder am Nistplatz bist.
 - **Die Herde schützt dich.** In der Masse bist du sicher, wer zurückbleibt, wird gefressen.
 - **Am Wasser ist es am gefährlichsten.** An Flussübergängen und Wasserstellen warten die Jäger, wie die Krokodile am Mara-Fluss auf die Gnus.

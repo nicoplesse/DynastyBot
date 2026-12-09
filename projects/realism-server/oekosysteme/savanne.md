@@ -32,7 +32,7 @@ Das Land zwischen Nordküste und Kartenmitte: eine buschige Küste, ein steiler 
 | Weitere Pflanzenfresser | [Apatosaurus](../kreaturen/apatosaurus.md), ab Subadult; [Styracosaurus](../kreaturen/styracosaurus.md) in Herden, Beute für das ganze Jahr; [Miragaia](../kreaturen/miragaia.md), das Stachelschwein | Apatosaurus zieht durch die Wüste, Kinderstube in den Tropen |
 | Kleintiere & Aasfresser | offen | |
 | Flieger | [Hatzegopteryx](../kreaturen/hatzegopteryx.md), Greifvogel, holt Kälber und kleine Wanderer aus dem Grasland | Wald, Berge, Wüste |
-| Zu Hause in der Regenzeit | [Parasaurolophus](../kreaturen/parasaurolophus.md) | Delta |
+| Zu Hause in der Regenzeit | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Camptosaurus](../kreaturen/camptosaurus.md) | Delta (Para) |
 | Durchzug | [Parasaurolophus](../kreaturen/parasaurolophus.md), [Barsboldia](../kreaturen/barsboldia.md), [Iguanodon](../kreaturen/iguanodon.md), [Camptosaurus](../kreaturen/camptosaurus.md), [Struthiomimus](../kreaturen/struthiomimus.md) | alle außer Wüste |
 
 **Löwe, Hyäne und Gepard:** Der Giga ist der Löwe der Savanne, der Ceratosaurus die Hyäne, der Pycnonemosaurus der Gepard. Löwe und Hyäne nehmen sich gegenseitig die Beute ab. Der Gepard ist schneller als alle, aber kein Kämpfer: Kommt ein Clan oder ein Giga an seinen Riss, gibt er ihn ab. Darum jagt er am Tag, wenn die Clans ruhen.

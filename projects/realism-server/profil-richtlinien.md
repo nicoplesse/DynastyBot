@@ -114,13 +114,13 @@ Jede Kreatur hat eine dieser drei Gebietsarten. Bei manchen hängt sie von der J
 - **Die Migrationskarte** mit allen Routen ist noch offen. Bis dahin steht in den Profilen keine Route.
 - **Kein Primary, kein Secondary.** Solange ein Tier nomadisch ist, hat es weder Primary noch Secondary. Wo es nistet und balzt, steht in seinem Profil.
 - **Nomaden auf Zeit.** Die Gebietsart kann mit der Season wechseln. Der Iguanodon ist in der Regenzeit sesshaft und brütet zu Hause, in der Trocken- und Kältezeit zieht er als Nomade.
-- **Heute nomadisch:** die fünf Wanderer (Parasaurolophus, Barsboldia, Iguanodon, Camptosaurus, Struthiomimus). In der Regenzeit sind sie in ihrem Zuhause und brüten dort. Dazu der [Megalodon](kreaturen/megalodon.md), der in der Kältezeit ins Brackwasser zieht.
+- **Heute nomadisch:** die fünf Wanderer (Parasaurolophus, Barsboldia, Iguanodon, Camptosaurus, Struthiomimus). In der Regenzeit sind sie in ihrem Zuhause und brüten dort. Dazu Apatosaurus und Argentinosaurus ab Subadult und der [Megalodon](kreaturen/megalodon.md), der in der Kältezeit ins Brackwasser zieht.
 
 ## Ökosysteme: Primary und Secondary
 
 - **Ein Primary, manchmal ein Secondary.** Territoriale und sesshafte Kreaturen haben genau ein Primary. Manche haben dazu ein Secondary. Nomaden haben keins von beiden.
 - **Nur im Primary:** nisten, balzen und ein Territory beanspruchen.
-- **Ausnahmen stehen im Profil.** Apatosaurus und Argentinosaurus haben die Savanne als Primary und nisten auf Volcano Islands in den Tropen. Der Hatzegopteryx hat sein Primary überall, wo er jagt.
+- **Ausnahmen stehen im Profil.** Der Hatzegopteryx und der Komodo-Drache haben ihr Primary überall, wo sie jagen.
 - **Varianten:** Jede Variante hat ihr eigenes Primary, so wie die drei des [Megalania](kreaturen/megalania.md).
 - **Im Profil:** „(Primary)“ und „(Secondary)“ stehen hinter dem Ökosystem. Das Wort Kerngebiet gibt es dafür nicht mehr.
 
@@ -185,14 +185,14 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Achillobator | Ambush | Flighty | Crepuscular, Nocturnal |
 | Albertaceratops | | Aggressive Defense | Cathemeral |
 | Alioramus | Persistence, Tandem Hunting (als Paar), Mobbing (im Rudel), Scrounging | Flighty | Diurnal, Crepuscular |
-| Allosaurus | Ambush | Flighty | Crepuscular |
+| Allosaurus | Ambush | Flighty | Crepuscular, Nocturnal |
 | Amargasaurus | | Cooperative Defense, Aggressive Defense (alte Bullen allein) | Diurnal |
 | Anodontosaurus | | Aggressive Defense | Crepuscular, Nocturnal, in der Kältezeit keiner |
-| Apatosaurus | | Aggressive Defense | Diurnal |
+| Apatosaurus | | Aggressive Defense | Cathemeral |
 | Argentinosaurus | | Aggressive Defense | Cathemeral |
 | Austroraptor | | Flighty | Cathemeral |
 | Barsboldia | | Cooperative Defense, Aggressive Defense | Crepuscular, Nocturnal |
-| Camptosaurus | | Flighty | Nocturnal |
+| Camptosaurus | | Flighty | Diurnal |
 | Ceratosaurus | Mobbing, Persistence, Scrounging | Flighty | Crepuscular, Nocturnal |
 | Citipati | | Flighty | Diurnal |
 | Concavenator | Tandem Hunting (als Paar), Mobbing (als Familie) | Flighty | Diurnal |
@@ -217,7 +217,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Nasutoceratops | | Aggressive Defense | Crepuscular |
 | Pachycephalosaurus | | Flighty | Diurnal |
 | Pachyrhinosaurus | | Cooperative Defense, Aggressive Defense | Cathemeral |
-| Parasaurolophus | | Flighty | Diurnal |
+| Parasaurolophus | | Flighty | Cathemeral |
 | Psittacosaurus | | Flighty | Diurnal |
 | Pycnonemosaurus | Ambush, Tandem Hunting und Mobbing (Männchen) | Flighty | Diurnal |
 | Quetzalcoatlus | Ambush, Scrounging | Flighty | Diurnal |
@@ -226,7 +226,7 @@ Abgeleitet aus Vorbild und Profil. Was schon in einem Profil steht, gilt, die Ta
 | Spinosaurus | Ambush | Aggressive Defense | Cathemeral |
 | Stegosaurus | | Aggressive Defense | Crepuscular, Nocturnal |
 | Struthiomimus | | Flighty | Cathemeral |
-| Styracosaurus | | Cooperative Defense, Flighty (vor dem Clan) | Cathemeral |
+| Styracosaurus | | Cooperative Defense, Flighty (vor dem Clan) | Diurnal |
 | Suchomimus | Ambush | Flighty | Crepuscular, Nocturnal |
 | Tenontosaurus | | Flighty, Aggressive Defense (Kühe mit Kälbern) | Crepuscular |
 | Thalassodromeus | Mobbing (im Schwarm), Scrounging | Flighty | Diurnal |

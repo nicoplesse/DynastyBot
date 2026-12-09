@@ -83,7 +83,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Concavenator](kreaturen/concavenator.md) | Tropisch | Jäger am Wasser | Riesenotter |
 | [Giganotosaurus](kreaturen/giganotosaurus.md) | Savanne | Apex-Jäger | Löwe |
 | [Argentinosaurus](kreaturen/argentinosaurus.md) | Savanne, zieht durch die Wüste, Kinderstube in den Tropen | Apex-Pflanzenfresser, Wanderer | Afrikanischer Elefant |
-| [Apatosaurus](kreaturen/apatosaurus.md) | Savanne, zieht durch die Wüste, Kinderstube in den Tropen | Pflanzenfresser, Wanderer | offen |
+| [Apatosaurus](kreaturen/apatosaurus.md) | Savanne, zieht durch die Wüste, Kinderstube in den Tropen | Pflanzenfresser, Wanderer | Asiatischer Elefant |
 | [Ceratosaurus](kreaturen/ceratosaurus.md) | Savanne | Jäger und Aasfresser | Tüpfelhyäne |
 | [Pycnonemosaurus](kreaturen/pycnonemosaurus.md) | Savanne | Jäger, Sprinter | Gepard |
 | [Styracosaurus](kreaturen/styracosaurus.md) | Savanne | Pflanzenfresser in Herden | Rappenantilope |
@@ -106,7 +106,7 @@ Alles, was ein Serverbesitzer einstellen kann (Game.ini, Werte pro Art und Wachs
 | [Parasaurolophus](kreaturen/parasaurolophus.md) | alle außer Wüste | Wanderer | Gnu |
 | [Barsboldia](kreaturen/barsboldia.md) | alle außer Wüste | Wanderer, Kraftpaket | Kaffernbüffel |
 | [Iguanodon](kreaturen/iguanodon.md) | alle außer Wüste | Wanderer | Karibu |
-| [Camptosaurus](kreaturen/camptosaurus.md) | alle außer Wüste | Wanderer | offen |
+| [Camptosaurus](kreaturen/camptosaurus.md) | alle außer Wüste | Wanderer | Thomson-Gazelle |
 | [Struthiomimus](kreaturen/struthiomimus.md) | alle außer Wüste | Wanderer | offen |
 
 ## Wasser-Kreaturen

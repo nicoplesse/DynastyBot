@@ -6,12 +6,24 @@
 **Beute:** am liebsten [Struthiomimus](struthiomimus.md) und [Camptosaurus](camptosaurus.md) auf dem Durchzug, dazu Kälber des [Parasaurolophus](parasaurolophus.md) in der Regenzeit und junge [Styracosaurus](styracosaurus.md), siehe [Nahrungskette](../nahrungskette.md)
 **Gefahr:** [Giganotosaurus](giganotosaurus.md)
 **Lebt wie:** ein Gepard
+**Größenklasse:** Megafauna
+**Ernährung:** Carnivore
+**Gebietsart:** Männchen Territorial (Core Territory Small, Outer Territory Medium, die Brüder halten es gemeinsam), Weibchen Sedentary
+**Hunting:** Ambush Predation, Tandem Hunting und Mobbing (Männchen)
+**Prey:** Flighty
+**Schedule:** Diurnal
 
 ## Werte: so soll er sich anfühlen
 
 - **Der schnellste Sprint, aber kurz:** Auf kurze Strecke holt er alles ein, auch Struthiomimus und Camptosaurus. Nach wenigen Sekunden ist er ausgepumpt.
 - **Kein Kämpfer:** Ein Kampf gegen einen Ceratosaurus-Clan oder einen Giga kostet ihn mehr, als die Beute wert ist.
 - **Schnell fressen:** Er frisst zügig, bevor die Konkurrenz kommt.
+
+## Dein Revier
+
+- **Nur Männchen.** Weibchen haben kein Revier und ziehen allein umher.
+- **Core Territory (Small):** Hier duldest du nur deine Brüder.
+- **Outer Territory (Medium):** Darin duldest du Weibchen, aber keine fremden Männchen.
 
 ## So funktionierst du am besten
 

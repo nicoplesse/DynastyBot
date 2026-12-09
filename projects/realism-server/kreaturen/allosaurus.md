@@ -1,11 +1,17 @@
 # Allosaurus
 
-**Ökosysteme:** [Savanne](../oekosysteme/savanne.md), lauert im Cedrus Forest
+**Ökosysteme:** [Savanne](../oekosysteme/savanne.md) (Primary), lauert im Cedrus Forest
 **Rolle:** Jäger, Lauerer
 **Rivale:** [Miragaia](miragaia.md)
 **Beute:** am liebsten [Miragaia](miragaia.md), an den sich sonst keiner wagt, und [Styracosaurus](styracosaurus.md), dazu [Camptosaurus](camptosaurus.md) und [Struthiomimus](struthiomimus.md) auf dem Durchzug
 **Gefahr:** [Giganotosaurus](giganotosaurus.md) und die Clans der [Ceratosaurus](ceratosaurus.md), die ihm den Riss abnehmen
 **Lebt wie:** ein Leopard
+**Größenklasse:** Megafauna
+**Ernährung:** Carnivore
+**Gebietsart:** Territorial (Core Territory Medium, Outer Territory Large)
+**Hunting:** Ambush Predation
+**Prey:** Flighty
+**Schedule:** Crepuscular, Nocturnal
 
 ## Werte: so soll er sich anfühlen
 
@@ -15,8 +21,8 @@
 
 ## Dein Revier
 
-- **Core Territory:** Der Cedrus Forest mit deinem Lager, deinen Lauerplätzen am Waldrand und an den Wasserläufen und den Stellen, an die du deine Beute bringst. Hier ziehen Weibchen ihre Jungen auf.
-- **Outer Territory:** Es reicht vom Wald hinaus in die Savanne, so weit du jagst. Das Gebiet eines Männchens überschneidet sich mit denen mehrerer Weibchen. Andere Männchen duldest du nicht, und Weibchen halten Abstand zu anderen Weibchen, außer zu ihren Töchtern.
+- **Core Territory (Medium):** Ein Stück Cedrus Forest mit deinem Lager, deinen Lauerplätzen am Waldrand und an den Wasserläufen und den Stellen, an die du deine Beute bringst. Hier ziehen Weibchen ihre Jungen auf. Außer deinen Jungen duldest du hier niemanden.
+- **Outer Territory (Large):** Es reicht vom Wald hinaus in die Savanne, so weit du jagst. Das Gebiet eines Männchens überschneidet sich mit denen mehrerer Weibchen. Andere Männchen duldest du nicht, und Weibchen halten Abstand zu anderen Weibchen, außer zu ihren Töchtern.
 - **Rufe statt Treffpunkte:** Begegnen wollt ihr euch nicht. Du zeigst, dass das Revier besetzt ist. Leoparden setzen Duftmarken, kratzen an Bäumen und „sägen“: Ihr rauer, rhythmischer Ruf sagt den Nachbarn, wer hier lebt. Im Spiel rufst du an den Rändern deines Reviers. Wer dich hört, weicht aus.
 - **Jagen allein:** Gejagt wird allein. Nur Mütter ziehen ein bis anderthalb Jahre mit ihren Jungen umher.
 

@@ -5,6 +5,11 @@
 **Rivale:** [Allosaurus](allosaurus.md)
 **Gefahr:** die Clans des [Ceratosaurus](ceratosaurus.md) und hungrige [Giganotosaurus](giganotosaurus.md), aber nur, wenn sie an deinen Kopf kommen
 **Lebt wie:** ein Stachelschwein
+**Größenklasse:** Makrofauna
+**Ernährung:** Herbivore
+**Gebietsart:** Sedentary
+**Prey:** Aggressive Defense
+**Schedule:** Nocturnal
 
 ## Werte: so soll er sich anfühlen
 
