@@ -34,7 +34,7 @@
 - **Allein, mit Revier.** Große Männchen halten ein Revier in den tiefen Kanälen.
 - **Am Tag in der Sonne.** Du liegst am Ufer und wärmst dich auf. Gejagt wird erst in der Dämmerung.
 - **Die Wanderer sind deine große Zeit.** Wenn sie in Trocken- und Kältezeit über die Flüsse ziehen, wird an den Mündungen gefressen.
-- **Teufel darfst du fressen.** Den giftigen Metriacanthosaurus fressen sonst nur Maip, Megalania und seine eigene Art.
+- **Teufel darfst du fressen.** Den giftigen Metriacanthosaurus fressen sonst nur Maip, Megalania, Megalodon und seine eigene Art. Dasselbe gilt für den Riesensalamander.
 
 ## Dein Revier
 

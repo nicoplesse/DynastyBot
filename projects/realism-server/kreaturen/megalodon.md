@@ -37,6 +37,7 @@
 
 ## So funktionierst du am besten
 
+- **Teufel und Riesensalamander darfst du fressen.** Den giftigen Metriacanthosaurus und den Riesensalamander mit seinem scharfen Schleim fressen sonst nur Maip, Megalania und Deinosuchus. Im Brackwasser der Kältezeit triffst du auf die Teufel.
 - **Allein.** Weiße Haie sind Einzelgänger und treffen sich nur, wo es viel Futter gibt. Eine Gruppe seid ihr nicht.
 - **Der Ozean ist dein Zuhause.** Kelp Vale, Abyssal Depths und Stonebed Shoal, dort, wo die Leedsichthys fressen und die Himalayas fischen.
 - **In der Kältezeit ziehst du nach Süden.** Wird dir das Meer im Norden zu kalt, ziehst du über Stonebed Shoal ins wärmere Brackwasser im Süden: in die Mudflats, den Coastland Swamp und weiter bis Stillwater Bog. Dort warten die Wanderer, die in der Kältezeit heimwärts über die Flüsse ziehen. Mit der Regenzeit kehrst du in den Ozean zurück. Solange du unterwegs bist, hast du kein Primary. Das Brackwasser ist dann dein Secondary. Die genaue Route kommt mit der Migrationskarte, die noch offen ist.

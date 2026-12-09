@@ -3,8 +3,8 @@
 **Ökosysteme:** Süßwasser (Primary): überall, am liebsten in schmalen Bächen und sehr kleinen Tümpeln
 **Rolle:** ruhiger Lauerer am Grund
 **Nahrung:** Fisch, Krebse und Insekten, dazu Aas
-**Gefahr:** [Deinosuchus](deinosuchus.md), [Maip](maip.md) und [Megalania](megalania.md)
-**Tabu:** Fressen dürfen dich nur [Deinosuchus](deinosuchus.md), [Maip](maip.md) und [Megalania](megalania.md).
+**Gefahr:** [Deinosuchus](deinosuchus.md), [Maip](maip.md), [Megalania](megalania.md) und [Megalodon](megalodon.md)
+**Tabu:** Fressen dürfen dich nur [Deinosuchus](deinosuchus.md), [Maip](maip.md), [Megalania](megalania.md) und [Megalodon](megalodon.md).
 **Lebt wie:** ein Japanischer Riesensalamander
 **Mod:** Japanese Giant Salamander von Divine Beasts (Werte mit `TGBSalamander.`)
 **Größenklasse:** Mesofauna
@@ -18,7 +18,7 @@
 - **Ein schneller Saugbiss:** Du liegst reglos und schnappst blitzschnell zu, wenn etwas vorbeikommt.
 - **Feine Sinne statt guter Augen:** Du siehst schlecht, spürst aber jede Bewegung im Wasser.
 - **Lange ohne Futter:** Du lebst langsam und kommst lange ohne Beute aus.
-- **Scharfer Schleim:** Bei Gefahr sondert deine Haut einen klebrigen, scharf riechenden Schleim ab. Darum fressen dich nur Deinosuchus, Maip und Megalania.
+- **Scharfer Schleim:** Bei Gefahr sondert deine Haut einen klebrigen, scharf riechenden Schleim ab. Darum fressen dich nur Deinosuchus, Maip, Megalania und Megalodon.
 - **Kein Kämpfer:** Gegen die großen Jäger hast du keine Chance.
 
 ## So funktionierst du am besten
